@@ -211,7 +211,7 @@
 [Dialog]
 [Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
 [Blocker(a=0.7, r=0, g=0, b=0, fadetime=2, block=true)]
-[Subtitle(text="The Ægir came from the ocean. Why would they drown in the ocean?", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Эгир пришли из океана. Почему они тонут в океане?", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
 [subtitle]
 [Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
 [Image(image="27_i29",x=100, y=120, xScale=1.1, yScale=1.1, fadetime=0)]

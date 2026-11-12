@@ -390,9 +390,9 @@
 [name="Джорди"]  Взглянуть... в море? Дядя Тиаго водил меня на берег, но...
 [Dialog]
 [Blocker(a=0.8, r=0, g=0, b=0, fadetime=1, block=true)]
-[Subtitle(text="The sea was dark. The wind tugged at his hair, and the waves roared.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
-[Subtitle(text="The meaning of a 'hometown' varies from person to person. It might be the aroma of wheat, the angle of the shadow cast across an alley, or the sound of wheels rolling over mud and snow.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
-[Subtitle(text="But at that moment, Jordi knew that his life in Gran Faro had already been paid for in advance, with his hometown.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Море было тёмным. Ветер трепал его волосы, и волны ревели.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Значение слова «родина» у каждого своё. Это может быть аромат пшеницы, угол тени, падающей в переулке, или звук колёс, катящихся по грязи и снегу.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Но в тот момент Джорди знал, что за его жизнь в Гран Фаро уже заплачено заранее — его родиной.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
 [Subtitle]
 [Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
 [Character(name="avg_4042_lumen_1#11$1",name2="avg_npc_453_1#1$1",focus=2)]

@@ -335,7 +335,7 @@
 [character(fadetime=0)]
 [stopmusic(fadetime=0.5)]
 [Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
-[Subtitle(text="Who defiles my Iberia? Heathens...", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Кто оскверняет мою Иберию? Язычники...", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
 [Subtitle]
 [PlaySound(key="$bigbell")]
 [Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]

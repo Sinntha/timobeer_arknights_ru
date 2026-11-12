@@ -303,7 +303,7 @@
 [character]
 [dialog]
 [Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
-[Subtitle(text="Yvangelista XI's speech on March 18th, 1099, later known as the 'Lateran Declaration,' is quoted on the first page of every edition of the International Summit Handbook.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="Речь Ивангелисты XI от 18 марта 1099 года, позже известная как «Латеранская декларация», цитируется на первой странице каждого издания «Справочника Международного саммита».", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
 [Subtitle]
 [Dialog]
 [stopmusic(fadetime=3)]
