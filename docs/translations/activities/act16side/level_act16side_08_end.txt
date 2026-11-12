@@ -1,0 +1,313 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Background(image="26_g10_laterano_roof",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$exciting_intro", key="$exciting_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[character(name="avg_npc_351_1#2$1")]
+[name="Андоэйн"]  Одержимость, значит?
+[character(name="avg_npc_351_1#6$1")]
+[name="Андоэйн"]  Это твоя одержимость.
+[character(name="avg_300_phenxi_1#7$1")]
+[name="Фиамметта"]  Что плохого в небольшой одержимости?
+[character(name="avg_300_phenxi_1#7$1")]
+[name="Фиамметта"]  Мне плевать, иррационально это, бессмысленно или тщетно, — когда я решаю что-то сделать, я это делаю!
+[character(name="avg_300_phenxi_1#7$1")]
+[name="Фиамметта"]  Почему, по-твоему, мы сражаемся?
+[character(name="avg_300_phenxi_1#2$1")]
+[name="Фиамметта"]  Твои пустые банальности — думаешь, они не были формой одержимости?
+[character(name="avg_300_phenxi_1#2$1")]
+[name="Фиамметта"]  Почему каждый из нас здесь, если не ради собственных одержимостей?
+[dialog]
+[character]
+[playsound(key="$p_atk_rifle_s")]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=1,g=1, b=1, fadetime=0.3, block=true)]
+[Character]
+[Image(image="26_i14",xScale=1, yScale=1)]
+[ImageTween(xScaleTo=0.8, yScaleTo=0.8, duration=20, block=false)]
+[PlaySound(key="$swordtsing1", volume=1)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[dialog]
+Раздаётся выстрел.
+Однако цель была не Андоэйн.
+Прежде чем он осознаёт это, его ружьё уже покинуло его руку.
+[dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Image]
+[Blocker(a=0, fadetime=1, block=true)]
+Но он чувствует покой.
+Ибо его ружьё навсегда останется в Латерано.
+Он, может, никогда этого не скажет, но как можно не любить Латерано?
+Те мирные дни, те радостные времена, те счастливые мгновения.
+Но из-за этой «любви» у него были сожаления, вина, стыд и сомнения.
+Возможно, он никогда не станет настоящим латеранцем.
+Но в этот момент, когда он думает о том, что его ружьё останется здесь навсегда...
+В этот самый момент, под пристальными взглядами обращённых к нему лиц...
+Своего рода покой всплывает на поверхность, как пузырь, и лопается.
+Он прошёл десять тысяч миль по пути веры и сомнения.
+От одного пути к другому.
+Он думал, что блуждает по пустоши, вдали от своих корней.
+Но, возможно, это было не так.
+Во многих смыслах.
+Он прошептал слово благодарности.
+Никто и никогда его не услышит — ни в прошлом, ни в настоящем, ни в будущем.
+Но этого было достаточно.
+[dialog]
+[Delay(time=1)]
+[character(name="avg_213_mostma_1#7$1")]
+[name="Мостима"]  Наконец-то. Я думала, ты, может, задремала.
+[dialog]
+[character]
+[playsound(key="$d_gen_transmissionget")]
+[delay(time=1)]
+[name="Лемуэн"]  Да ладно, будь ко мне помягче. Хорошую снайперскую позицию найти непросто.
+[character(name="avg_300_phenxi_1#7$1")]
+[name="Фиамметта"]  Вот и всё, Андоэйн. Руки вверх—
+[character(name="avg_npc_351_1#2$1")]
+[name="Андоэйн"]  (Шёпотом) Здесь... из одержимости...
+[character(name="avg_213_mostma_1#3$1")]
+[name="Мостима"]  Берегись!
+[character]
+[dialog]
+[character(name="avg_npc_351_1#6$1")]
+[CameraShake(duration=1.7, xstrength=20, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_avg_originiumcast", volume=1)]
+[PlaySound(key="$d_gen_explo_n")]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.3, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=3, block=false)]
+[delay(time=1)]
+[character]
+[CameraShake(duration=1, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=1, block=false)]
+[dialog]
+[Delay(time=1)]
+[character(name="avg_213_mostma_1#3$1")]
+[name="Мостима"]  Откуда у него ещё хватает сил на искусства?!
+[character(name="avg_npc_351_1#6$1")]
+[name="Андоэйн"]  Как можно обрести спасение в одиночку?
+[name="Андоэйн"]  Нет, не спасение, а жизнь с достоинством.
+[character(name="avg_npc_351_1#6$1")]
+[name="Андоэйн"]  Ты стоишь передо мной из-за своего чувства справедливости, а я пришёл сюда из-за своего.
+[character(name="avg_npc_351_1#8$1")]
+[name="Андоэйн"]  Всё сводится к мифу, к одержимости, к в конечном счёте тщетному переходу... путь всегда был у меня под ногами.
+[character(name="avg_npc_351_1#8$1")]
+[name="Андоэйн"]  Почему мы возлагаем надежды на спасение? То, что мы сделали, не ради спасения.
+[character(name="avg_npc_351_1#8$1")]
+[name="Андоэйн"]  А чтобы спасти себя.
+[character(name="avg_300_phenxi_1#1$1")]
+[name="Фиамметта"]  Ты пришёл в себя, Андоэйн? Тогда посмотри мне в глаза — у меня было чувство, будто я стреляю в тренировочный манекен.
+[character(name="avg_npc_351_1#2$1")]
+[name="Андоэйн"]  Я пройду свой путь, будет ли это моей миссией или нет.
+[character(name="avg_npc_351_1#1$1")]
+[name="Андоэйн"]  Я должен поблагодарить тебя, Фиамметта.
+[character(name="avg_300_phenxi_1#7$1")]
+[name="Фиамметта"]  Не за что. Я обязательно расскажу твоим друзьям об этом прозрении на твоих похоронах.
+[character(name="avg_300_phenxi_1#7$1")]
+[name="Фиамметта"]  А что до прямо сейчас, ты—
+[character]
+[name="???"]  Боюсь, для этого ещё не время. Он мне ещё нужен.
+[dialog]
+[PlaySound(key="$grenade_launcher_shot")]
+[delay(time=1)]
+[CameraShake(duration=1, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$grenade_explosion")]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=1, block=true)]
+[delay(time=0.51)]
+[CameraShake(duration=2, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_avg_rockfall")]
+[Delay(time=1)]
+[character(name="avg_213_mostma_1#4$1")]
+[name="Мостима"]  Кто-то взорвал одну из опорных балок. Нам нужно уходить!
+[character(name="avg_300_phenxi_1#2$1")]
+[name="Фиамметта"]  Кто, чёрт—?!
+[dialog]
+[character]
+[playsound(key="$d_gen_walk_n")]
+[character(name="avg_npc_355_1#4$1",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Орен"]  Взрыв был согласован. Я лично подал заявку и сам поставил печать.
+[character(name="avg_300_phenxi_1#2$1")]
+[name="Фиамметта"]  Орен! Ах ты—!
+[dialog]
+[character]
+[character(name="avg_npc_361_1#5$1",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Веллив"]  Что ты делаешь, Орен? Ты для этого пришёл?
+[character(name="avg_npc_355_1#1$1")]
+[name="Орен"]  Что ж, тайное стало явным.
+[character(name="avg_npc_355_1#3$1")]
+[name="Орен"]  (Иди, Андоэйн. Я найду тебя позже.)
+[character(name="avg_npc_351_1#1$1")]
+[name="Андоэйн"]  ......
+[character(name="avg_npc_351_1#1$1")]
+[name="Андоэйн"]  Фиамметта, Мостима... возможно, мы ещё встретимся.
+[character(name="avg_npc_351_1#6$1")]
+[name="Андоэйн"]  Где бы это ни было, давайте держаться за свои одержимости.
+[character(name="avg_npc_351_1#6$1")]
+[name="Андоэйн"]  Ибо, как ты говоришь, именно они — причина нашего существования.
+[dialog]
+[character]
+[CameraShake(duration=1, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=1, block=false)]
+[dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[Character]
+[Background(image="26_g9_laterano_street",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$drift_intro", key="$drift_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="avg_npc_367_1#1$1")]
+[name="Управляющий отелем"]  Прошу, мисс, мне придётся попросить вас спуститься с вывески.
+[Character(name="avg_npc_367_1#1$1")]
+[name="Управляющий отелем"]  Мне придётся позвать стражу, если вы не подчинитесь.
+[Character(name="avg_npc_367_1#1$1")]
+[name="Управляющий отелем"]  Но раз уж мы об этом, мне просто необходимо узнать.
+[Character(name="avg_npc_367_1#1$1")]
+[name="Управляющий отелем"]  Как, чёрт возьми, вы забрались туда в инвалидной коляске?
+[character(name="avg_npc_353_1#10$1")]
+[name="Лемуэн"]  Где есть воля, есть и путь.
+[Character(name="avg_npc_367_1#1$1")]
+[name="Управляющий отелем"]  Это облако пыли... ещё один взрыв? В последнее время их слишком много. Начинает казаться, что это скорее фейерверк, чем конференция.
+[character(name="avg_npc_353_1#9$1")]
+[name="Лемуэн"]  Эм, прошу прощения? Не могли бы вы помочь мне?
+[character(name="avg_npc_353_1#10$1")]
+[name="Лемуэн"]  Иногда подняться легче, чем спуститься.
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="26_g2_laterano_cathedralhall",screenadapt="showall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[delay(time=1)]
+[playMusic(intro="$ponder_intro", key="$ponder_loop", volume=0.4)]
+[Character(name="avg_npc_222")]
+[name="Разгневанный посол"]  Вы, должно быть, шутите! Что не так с управлением кризисами в Латерано? Этот взрыв повредил мою коллекцию! Я требую объяснений!
+[Character(name="avg_npc_165")]
+[name="Нетерпеливый посол"]  Латеранские колокола звонят впервые за тысячу лет? Это Его Святейшество подготовил как особое приветствие для нас?
+[Character(name="avg_npc_175")]
+[name="Нерешительный посол"]  Находиться среди вас, варваров, невыносимо. Если бы не моё уважение к Его Святейшеству, я бы—
+[Character(name="avg_npc_176")]
+[name="Элегантный посол"]  Скажите повару приготовить ужин. Я отказываюсь посещать ещё один латеранский банкет.
+[dialog]
+[character]
+[playsound(key="$d_gen_walk_n")]
+[character(name="avg_npc_361_1#1$1",name2="avg_npc_356_1#9$1",fadetime=1)]
+[delay(time=2)]
+[character(name="avg_npc_361_1#1$1")]
+[name="Веллив"]  Неужели эти люди действительно способны принести перемены? Большинство из них в лучшем случае оппортунисты.
+[Character(name="avg_npc_356_1#1$1")]
+[name="Папа"]  Да. Это под силу только Латерано — городу чудес, вечно справедливому и праведному.
+[character(name="avg_npc_361_1#4$1")]
+[name="Веллив"]  Ваше Святейшество... я буду молиться за нас.
+[Character(name="avg_npc_356_1#9$1")]
+[name="Папа"]  Редко вижу тебя такой нервной, Веллив.
+[Character(name="avg_npc_356_1#9$1")]
+[name="Папа"]  Я слишком стар для фокусов. Всё, что я могу, — продолжать идти так далеко, как смогу.
+[Character(name="avg_npc_369_1#1$1")]
+[name="Монах"]  Ваше Святейшество, трансляция готова.
+[Character(name="avg_npc_356_1#10$1")]
+[name="Папа"]  Благодарю.
+[Character(name="avg_npc_356_1#2$1")]
+[name="Папа"]  Пусть мои слова и дела чтят моё имя и титул.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="26_g2_laterano_cathedralhall",screenadapt="showall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="avg_npc_356_1#1$1")]
+[name="Ивангелиста XI"]  Приветствую, уважаемые гости. Я Ивангелиста XI и приветствую вас от имени Латерано.
+[Character(name="avg_npc_356_1#1$1")]
+[name="Ивангелиста XI"]  Мы стоим перед великим вызовом, который угрожает не только Латерано, но и всем странам Терры.
+[Character(name="avg_npc_356_1#1$1")]
+[name="Ивангелиста XI"]  Как вы знаете, наши страны построены на спинах кочевых городов.
+[Character(name="avg_npc_356_1#1$1")]
+[name="Ивангелиста XI"]  Действительно, появление таких городов установило само понятие современного национального государства.
+[Character(name="avg_npc_356_1#2$1")]
+[name="Ивангелиста XI"]  В прошлом государство было просто собранием людей со схожим образом жизни, сбившихся вместе ради безопасности перед лицом Катастрофы. «Государственные границы» были просто тем, что лежало в пределах их видимости.
+[Character(name="avg_npc_356_1#2$1")]
+[name="Ивангелиста XI"]  Всё это изменилось с рождением кочевых городов.
+[Character(name="avg_npc_356_1#1$1")]
+[name="Ивангелиста XI"]  Как это свойственно человеческой природе, конфликты начали возникать, когда эти государства стали взаимодействовать.
+[Character(name="avg_npc_356_1#1$1")]
+[name="Ивангелиста XI"]  Возможно, даже слово «конфликт» — это слабо сказано.
+[Character(name="avg_npc_356_1#6$1")]
+[name="Ивангелиста XI"]  Я своими глазами видел падение Галлии.
+[Character(name="avg_npc_356_1#6$1")]
+[name="Ивангелиста XI"]  «Столица мира» пала за одну ночь. Бронированные линкоры замолчали, а Старый авангард Галлии обратился в пепел.
+[Character(name="avg_npc_356_1#6$1")]
+[name="Ивангелиста XI"]  Но в ту ночь пала не только Галлия. Пала сама цивилизация.
+[Character(name="avg_npc_356_1#6$1")]
+[name="Ивангелиста XI"]  Вся мощь галльского императора и его легионов не смогла спасти империю, что когда-то гордо стояла в центре всех земель.
+[Character(name="avg_npc_356_1#8$1")]
+[name="Ивангелиста XI"]  Что же тогда может сохранить нашу собственную цивилизацию, которую народы Терры с таким трудом строили по крупицам под тёмной тучей Катастрофы?
+[Character(name="avg_npc_356_1#2$1")]
+[name="Ивангелиста XI"]  Латерано много отдало за войну, охватившую весь континент. Наши Вестники пересекали и пустоши, и королевские дворы, создавая репутацию Латерано.
+[name="Ивангелиста XI"]  Санкты услышали ваши призывы к миру.
+[Character(name="avg_npc_356_1#1$1")]
+[name="Ивангелиста XI"]  Но наши земли видели слишком много оттенков этого так называемого мира, скапливавшегося в тёмных углах замков, дворцов и шатров.
+[name="Ивангелиста XI"]  Мы видели рождение секретов, предназначенных лишь для избранных, которые таятся, чтобы подорвать мир и порядок, когда их меньше всего ждут.
+[Character(name="avg_npc_356_1#1$1")]
+[name="Ивангелиста XI"]  Старые завоевательные войны, возможно, стали далёким воспоминанием, но на их месте — молчаливые договорённости и тайные сделки, что вершат судьбы людей и стран из-за кулис.
+[Character(name="avg_npc_356_1#1$1")]
+[name="Ивангелиста XI"]  Но сегодня пришло Откровение.
+[Character(name="avg_npc_356_1#1$1")]
+[name="Ивангелиста XI"]  Я надеюсь, что процесс построения мира будет прозрачным с самого начала. Что мы все отвергнем тайные соглашения между избранными.
+[Character(name="avg_npc_356_1#1$1")]
+[name="Ивангелиста XI"]  Есть вопросы, которые должен задать каждый, кто не держится за прошлое, кто обеспокоен будущим этой земли.
+[Character(name="avg_npc_356_1#2$1")]
+[name="Ивангелиста XI"]  Как нам обеспечить выживание цивилизации?
+[Character(name="avg_npc_356_1#2$1")]
+[name="Ивангелиста XI"]  Сколько людей оказывается в опасности, когда миру угрожают?
+[Character(name="avg_npc_356_1#2$1")]
+[name="Ивангелиста XI"]  Что означает безопасность одной страны для безопасности других стран?
+[Character(name="avg_npc_356_1#1$1")]
+[name="Ивангелиста XI"]  Цивилизация — ключ к выживанию. Мир нужно делить с другими, а не копить для себя.
+[Character(name="avg_npc_356_1#1$1")]
+[name="Ивангелиста XI"]  Поэтому я призываю к заключению соглашения о взаимных гарантиях между странами.
+[Character(name="avg_npc_356_1#10$1")]
+[name="Ивангелиста XI"]  У нас гораздо больше общих интересов, чем многие могут вообразить.
+[Character(name="avg_npc_356_1#10$1")]
+[name="Ивангелиста XI"]  Терра должна стоять вместе — или пасть вместе.
+[character]
+[dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Subtitle(text="Yvangelista XI's speech on March 18th, 1099, later known as the 'Lateran Declaration,' is quoted on the first page of every edition of the International Summit Handbook.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle]
+[Dialog]
+[stopmusic(fadetime=3)]
+[Dialog]
+[Character]
+[Image]
+

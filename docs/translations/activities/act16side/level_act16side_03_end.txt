@@ -1,0 +1,389 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="26_g9_laterano_street",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[playMusic(intro="$exciting_intro", key="$exciting_loop", volume=0.4)]
+[character(name="avg_4036_forcer_1#2$1")]
+[name="Эзелл"]  *пых*... *пых*...
+[name="Эзелл"]  Они пытаются сбежать!
+[character(name="avg_300_phenxi_1#2$1")]
+[name="Фиамметта"]  Не в мою смену!
+[dialog]
+[character]
+[delay(time=0.51)]
+[character(name="avg_npc_362_1#1$1",name2="avg_npc_364_1#1$1")]
+[PlaySound(key="$d_sp_ballista", volume=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[CameraShake(duration=1.7, xstrength=20, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[character]
+[delay(time=0.51)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[character(name="avg_npc_362_1#1$1",name2="avg_npc_364_1#1$1",focus=2)]
+[name="Весёлая торговка"]  ......!!
+[character(name="avg_npc_362_1#1$1",name2="avg_npc_364_1#1$1",focus=1)]
+[name="Безмятежный торговец"]  Ургх... Я прикрою, беги!
+[dialog]
+[playsound(key="$rungeneral")]
+[character(fadetime=1)]
+[delay(time=1.5)] 
+[character(name="avg_300_phenxi_1#7$1")]
+[name="Фиамметта"]  Интересно, перро заслоняет собой сарказку... Никто из вас не уйдёт.
+[character(name="avg_300_phenxi_1#7$1")]
+[name="Фиамметта"]  Эзелл, стой на месте. Даже не думай—
+[character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  Никаких глупостей, я знаю. Терминал включён, мисс Фиамметта.
+[name="Эзелл"]  Поверьте, я забочусь только о безопасности Сесилии.
+[character(name="avg_300_phenxi_1#6$1")]
+[name="Фиамметта"]  Планы меняются. Ты не можешь здесь оставаться. Отведи Сесилию в Базилику прямо сейчас.
+[character(name="avg_300_phenxi_1#7$1")]
+[name="Фиамметта"]  Для нас опаснее оставаться на открытом месте.
+[dialog]
+[playsound(key="$rungeneral")]
+[character(fadetime=1)]
+[delay(time=1.5)] 
+[character(name="avg_4036_forcer_1#9$1")]
+[name="Эзелл"]  ......
+[name="Эзелл"]  Идём, Сесилия.
+[character(name="avg_npc_352_1#5$1")]
+[name="Сесилия"]  А? Разве мы не шли к большой статуе? Это не та дорога.
+[character(name="avg_4036_forcer_1#7$1")]
+[name="Эзелл"]  Мы немного отклонимся от пути.
+[character(name="avg_npc_352_1#12$1")]
+[name="Сесилия"]  Что такое «отклонимся»?
+[character(name="avg_4036_forcer_1#6$1")]
+[name="Эзелл"]  Это значит, что сейчас мы идём в другое место...
+[name="Эзелл"]  В Экклезию Реквиетум.
+[stopmusic(fadetime=2)]
+[Dialog]
+[character]
+[delay(time=2)]
+[Background(image="bg_black",screenadapt="coverall",fadetime=1.5)]
+[playMusic(intro="$drift_intro", key="$drift_loop", volume=0.4)]
+[Delay(time=2)]
+[Subtitle(text="A Sarkaz.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="I planned to ask Miss Fiammetta for a favor after we reached the Basilica.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="To have a high-ranking executor look after her, or the Pontifica Cohors to protect her...", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="And confirm that Cecelia poses no threat to Laterano...", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="To let Cecelia see her mother Feoria one more time before she's interred.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="But, a Sarkaz.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="If Cecelia's father is a Sarkaz... then she should also be a Sarkaz.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="And yet she still has a halo...", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="...I might be dreaming.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="If Cecelia was nothing more than another 'exception'...", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="But she is a Sarkaz...", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="How could a Sarkaz with a halo be allowed to leave the Basilica?", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="Even if... even if the worst doesn't befall her...", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="How would she ever be allowed to leave?", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="......", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="Even if this gets me expelled from the Notarial Hall, I have to try.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="I must bring Cecelia to the Ecclesia Requietum.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="And at least let her say goodbye.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Background(image="26_g11_laterano_alley",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$exciting_intro", key="$exciting_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[character(name="avg_300_phenxi_1#2$1")]
+[name="Фиамметта"]  Тебе не убежать.
+[character(name="avg_npc_362_1#1$1",name2="avg_npc_364_1#1$1",focus=2)]
+[name="Весёлая торговка"]  Она нас нагоняет...
+[character(name="avg_npc_362_1#1$1",name2="avg_npc_364_1#1$1",focus=1)]
+[name="Безмятежный торговец"]  Что делать? Что делать? Мы не можем от неё оторваться.
+[dialog]
+[Character(name="avg_300_phenxi_1#7$1")]
+[CameraShake(duration=0.4, xstrength=20, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$grenade_launcher_shot", volume=1)]
+[delay(time=0.51)]
+[character]
+[delay(time=0.51)]
+[PlaySound(key="$grenade_explosion", volume=1)]
+[PlaySound(key="$d_sp_ballista", volume=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[CameraShake(duration=1.7, xstrength=20, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[character]
+[delay(time=0.51)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[dialog]
+[character(name="avg_npc_364_1#1$1")]
+[delay(time=0.51)]
+[character]
+[PlaySound(key="$d_avg_singleblunt", volume=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.2, block=true)]
+[character(name="avg_300_phenxi_1#7$1")]
+[characteraction(name="middle", type="move", xpos=-100, fadetime=0.5,block=false)]
+[delay(time=0.8)]
+[characteraction(name="middle", type="move", xpos=100, fadetime=1,block=false)]
+[delay(time=1.5)]
+[character(name="avg_npc_362_1#1$1",name2="avg_npc_364_1#1$1",focus=2)]
+[name="Весёлая торговка"]  Это всё моя вина... Та либери не даст нам уйти. Беги! Я её задержу!
+[character(name="avg_npc_362_1#1$1",name2="avg_npc_364_1#1$1",focus=1)]
+[name="Безмятежный торговец"]  Но...
+[character(name="avg_npc_362_1#1$1",name2="avg_npc_364_1#1$1",focus=2)]
+[name="Весёлая торговка"]  Быстрее!
+[dialog]
+[character]
+[name="???"]  Отойди.
+[dialog]
+[CameraShake(duration=1.7, xstrength=20, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_avg_originiumcast", volume=1)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.3, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=3, block=true)]
+[character(name="avg_300_phenxi_1#3$1")]
+[name="Фиамметта"]  ......
+[character(name="avg_300_phenxi_1#7$1")]
+[name="Фиамметта"]  Ан...до...эйн...
+[name="Фиамметта"]  На этот раз ты не уйдёшь.
+[character(name="avg_300_phenxi_1#2$1")]
+[CameraShake(duration=1, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Фиамметта"]  ПОКАЖИСЬ НЕМЕДЛЕННО!
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[Character]
+[Background(image="26_g4_laterano_cathedralliving",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$sjoyasorrow_intro", key="$sjoyasorrow_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[character(name="avg_npc_361_1#3$1",name2="avg_213_mostma_1#1$2",focus=1)]
+[name="Веллив"]  Я правда не могу понять, почему Его Святейшество занимает такую... отстранённую позицию по отношению к Заблудшим.
+[character(name="avg_npc_361_1#5$1",name2="avg_213_mostma_1#1$2",focus=1)]
+[name="Веллив"]  Можешь объяснить, Мостима, раз вы двое хорошо знакомы?
+[character(name="avg_npc_361_1#5$1",name2="avg_213_mostma_1#7$2",focus=2)]
+[name="Мостима"]  Не собираюсь говорить с тобой об этом.
+[character(name="avg_npc_361_1#5$1",name2="avg_213_mostma_1#7$2",focus=1)]
+[name="Веллив"]  Это очень мелочно с твоей стороны.
+[character(name="avg_npc_361_1#5$1",name2="avg_213_mostma_1#7$2",focus=2)]
+[name="Мостима"]  Мне удалось не дать ему убить меня, только чтобы ты почти добила меня.
+[character(name="avg_npc_361_1#5$1",name2="avg_213_mostma_1#2$2",focus=2)]
+[name="Мостима"]  Такое трудно забыть.
+[character(name="avg_npc_361_1#6$1",name2="avg_213_mostma_1#2$2",focus=1)]
+[name="Веллив"]  И поэтому ты всегда носишь шляпу при мне? Разве это не неудобно?
+[character(name="avg_npc_361_1#6$1",name2="avg_213_mostma_1#7$2",focus=2)]
+[name="Мостима"]  Я уже столько времени легат. Это всего лишь шляпа.
+[character(name="avg_npc_361_1#6$1",name2="avg_213_mostma_1#5$2",focus=2)]
+[name="Мостима"]  А что до тебя, лучше не буди спящих зверей.
+[character(name="avg_npc_361_1#5$1",name2="avg_213_mostma_1#5$2",focus=1)]
+[name="Веллив"]  Ты обижена на меня, Мостима?
+[character(name="avg_npc_361_1#5$1",name2="avg_213_mostma_1#2$2",focus=2)]
+[name="Мостима"]  Латерано всегда нуждалась в Латеранской курии, чтобы всё работало, и это всегда кому-то не нравилось. Так что мне всё равно.
+[character(name="avg_npc_361_1#6$1",name2="avg_213_mostma_1#2$2",focus=1)]
+[name="Веллив"]  Думаю, мы немного недопонимаем друг друга. То, что в Церкви осталось мало падших ангелов, связано не с самой Церковью, а с природой санктов у этих падших ангелов.
+[character(name="avg_npc_361_1#5$1",name2="avg_213_mostma_1#2$2",focus=1)]
+[name="Веллив"]  Моё отношение может быть несколько своеобразным, но... разве ты не считаешь себя аномалией?
+[character(name="avg_npc_361_1#5$1",name2="avg_213_mostma_1#5$2",focus=2)]
+[name="Мостима"]  Судя по тому, как ты со мной говоришь, ты не боишься, что я стану одним из тех «обычных падших ангелов»?
+[character(name="avg_npc_361_1#5$1",name2="avg_213_mostma_1#5$2",focus=1)]
+[name="Веллив"]  Если бы это было возможно, я бы изначально не «говорила с тобой так».
+[character(name="avg_npc_361_1#5$1",name2="avg_213_mostma_1#8$2",focus=2)]
+[name="Мостима"]  Ладно. Сначала о деле. Когда переведут Фиамметту?
+[character(name="avg_npc_361_1#5$1",name2="avg_213_mostma_1#9$2",focus=2)]
+[name="Мостима"]  Ничего хорошего из того, что она держится меня, не выйдет.
+[character(name="avg_npc_361_1#6$1",name2="avg_213_mostma_1#9$2",focus=1)]
+[name="Веллив"]  Разве тебе не стоит спросить её?
+[character(name="avg_npc_361_1#6$1",name2="avg_213_mostma_1#10$2",focus=2)]
+[name="Мостима"]  Уже поднимала. Бесполезно.
+[character(name="avg_npc_361_1#6$1",name2="avg_213_mostma_1#10$2",focus=1)]
+[name="Веллив"]  И ты думаешь, у меня получится лучше?
+[character(name="avg_npc_361_1#6$1",name2="avg_213_mostma_1#7$2",focus=2)]
+[name="Мостима"]  По-моему, удобство власти в том, что можно игнорировать чужие желания.
+[character(name="avg_npc_361_1#1$1",name2="avg_213_mostma_1#7$2",focus=1)]
+[name="Веллив"]  За это приходится платить... Так что рассказывай. Почему ты хочешь перевести Фиамметту?
+[character(name="avg_npc_361_1#1$1",name2="avg_213_mostma_1#7$2",focus=2)]
+[name="Мостима"]  Она сказала, что она мой конвой. Вам не любопытно, что именно нужно сопровождать?
+[character(name="avg_npc_361_1#1$1",name2="avg_213_mostma_1#7$2",focus=2)]
+[name="Мостима"]  Конечно, есть те, кто считает её надзирателем или тюремщиком при такой падшей, как я.
+[character(name="avg_npc_361_1#1$1",name2="avg_213_mostma_1#2$2",focus=2)]
+[name="Мостима"]  И они совершенно не знают Фиамметту.
+[character(name="avg_npc_361_1#1$1",name2="avg_213_mostma_1#7$2",focus=2)]
+[name="Мостима"]  Я всего лишь приманка, которой она пользуется, чтобы добраться до Андоэйна.
+[character(name="avg_npc_361_1#6$1",name2="avg_213_mostma_1#7$2",focus=1)]
+[name="Веллив"]  Уверена, она была бы ужасно задета, услышав такое.
+[character(name="avg_npc_361_1#6$1",name2="avg_213_mostma_1#5$2",focus=2)]
+[name="Мостима"]  Ладно, скажу иначе... приманка — это Замок и Ключ, которые я несу на спине.
+[character(name="avg_npc_361_1#5$1",name2="avg_213_mostma_1#5$2",focus=1)]
+[name="Веллив"]  И? Что плохого в том, чтобы Фиамметта делала что хочет? Если она сможет избавиться от Андоэйна или даже схватить его и привести в Базилику, я буду очень довольна.
+[character(name="avg_npc_361_1#6$1",name2="avg_213_mostma_1#5$2",focus=1)]
+[name="Веллив"]  Или ты говоришь, что даже вдвоём вы не сможете поймать Андоэйна?
+[character(name="avg_npc_361_1#6$1",name2="avg_213_mostma_1#7$2",focus=2)]
+[name="Мостима"]  Не обязательно. Пока Андоэйн всё ещё одержим Замком и Ключом, ему не сбежать.
+[character(name="avg_npc_361_1#6$1",name2="avg_213_mostma_1#1$2",focus=2)]
+[name="Мостима"]  Но... дай подумать.
+[character(name="avg_npc_361_1#6$1",name2="avg_213_mostma_1#9$2",focus=2)]
+[name="Мостима"]  А если Андоэйн уже нашёл другой путь?
+[character(name="avg_npc_361_1#6$1",name2="avg_213_mostma_1#6$2",focus=2)]
+[name="Мостима"]  Самое паршивое: я уже двинулась дальше. Лемуэн двинулась дальше. Может, даже Андоэйн двинулся дальше... А Фиамметта всё ещё заперта в той дождливой ночи восемь лет назад.
+[name="Мостима"]  Я ни за что не смогу заговорить об этом с Фиамметтой.
+[name="Мостима"]  И вот в такие моменты я начинаю скучать по той самой доброй эмпатии...
+[character(name="avg_npc_361_1#6$1",name2="avg_213_mostma_1#1$2",focus=2)]
+[name="Мостима"]  Ах да, Фиамметта ведь либери. Мне бы это всё равно не помогло.
+[dialog]
+[character]
+[playsound(key="$d_gen_walk_n")]
+[character(name="avg_npc_356_1#10$1",fadetime=1.5)]
+[delay(time=2)]
+[name="Папа"]  Этот разговор навевает воспоминания.
+[character(name="avg_213_mostma_1#7$2")]
+[name="Мостима"]  Что, пришёл поделиться мудростью того, кто прошёл этот путь?
+[character(name="avg_npc_356_1#9$1")]
+[name="Папа"]  Если позволишь мне воспользоваться правом старшего.
+[character(name="avg_213_mostma_1#5$2")]
+[name="Мостима"]  Разумеется.
+[character(name="avg_npc_356_1#1$1")]
+[name="Папа"]  Ты помнишь, что сказала мне восемь лет назад?
+[character(name="avg_213_mostma_1#2$2")]
+[name="Мостима"]  Не хочу портить наш момент, но...
+[character(name="avg_213_mostma_1#9$2")]
+[name="Мостима"]  Простите, Ваше Святейшество. Не могу сказать, что помню.
+[character(name="avg_npc_361_1#3$1",name2="avg_213_mostma_1#9$2",focus=1)]
+[name="Веллив"]  Это было: «Нет... у меня ещё есть дела и люди, которых нужно защищать».
+[character(name="avg_npc_361_1#3$1",name2="avg_213_mostma_1#11$2",focus=2)]
+[name="Мостима"]  От того, как Веллив меня передразнивает, у меня мурашки по коже.
+[character(name="avg_npc_361_1#5$1",name2="avg_213_mostma_1#11$2",focus=1)]
+[name="Веллив"]  ......
+[character(name="avg_npc_356_1#6$1")]
+[name="Папа"]  Ты не позволила мне выбрать за тебя. Так почему теперь тебе нужно выбирать за Фиамметту?
+[character(name="avg_npc_356_1#1$1")]
+[name="Папа"]  Каждый должен найти свой путь. Она должна найти его и пройти.
+[name="Папа"]  Вел, тебе мой ответ тот же.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Background(image="26_g5_laterano_chapelout",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$drift_intro", key="$drift_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Delay(time=2)]	
+[character(name="avg_4036_forcer_1#1$1",name2="avg_npc_352_1#9$1",focus=1)]
+[name="Эзелл"]  Мы почти на месте, Сесилия.
+[character(name="avg_4036_forcer_1#1$1",name2="avg_npc_352_1#9$1",focus=2)]
+[name="Сесилия"]  Простите, что я такая медленная, мистер Эзелл... Солнце уже скоро скроется за горой.
+[character(name="avg_4036_forcer_1#8$1",name2="avg_npc_352_1#9$1",focus=1)]
+[name="Эзелл"]  Ты отлично справляешься! Хотя мы не можем пользоваться общественным транспортом, мы почти выбрались. Если бы я был так же силён, как мисс Фиамметта, тебе не пришлось бы так стараться.
+[character(name="avg_4036_forcer_1#8$1",name2="avg_npc_352_1#10$1",focus=2)]
+[name="Сесилия"]  Всё в порядке! Вообще, мама однажды выводила меня, и мы ушли куда-то далеко-далеко от дома... прямо как здесь.
+[character(name="avg_4036_forcer_1#8$1",name2="avg_npc_352_1#12$1",focus=2)]
+[name="Сесилия"]  Но разве мисс Фиамметта не узнает, что мы сбежали сюда?
+[character(name="avg_4036_forcer_1#7$1",name2="avg_npc_352_1#12$1",focus=1)]
+[name="Эзелл"]  Если она ищет только сигнал моего терминала... надеюсь, это даст мне немного времени.
+[name="Эзелл"]  Главное, что мы здесь.
+[character(name="avg_4036_forcer_1#7$1",name2="avg_npc_352_1#12$1",focus=2)]
+[name="Сесилия"]  Сюда ушла мама?
+[character(name="avg_4036_forcer_1#5$1",name2="avg_npc_352_1#12$1",focus=1)]
+[name="Эзелл"]  Сесилия... Я долго думал, как тебе это объяснить.
+[name="Эзелл"]  Феория, твоя мама... здесь. Но одновременно её здесь нет.
+[name="Эзелл"]  Я не могу дать тебе снова увидеть маму, но хотя бы здесь ты сможешь с ней попрощаться.
+[character(name="avg_4036_forcer_1#5$1",name2="avg_npc_352_1#9$1",focus=2)]
+[name="Сесилия"]  Мистер Эзелл... Кажется, я не понимаю... что вы говорите...
+[character(name="avg_4036_forcer_1#5$1",name2="avg_npc_352_1#12$1",focus=2)]
+[name="Сесилия"]  Если она здесь, но её здесь нет, значит... она ушла куда-то ещё?
+[name="Сесилия"]  Куда она ушла?
+[character(name="avg_4036_forcer_1#1$1",name2="avg_npc_352_1#12$1",focus=1)]
+[name="Эзелл"]  Сначала войдём.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="26_g6_laterano_chapelin",screenadapt="showall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[character(name="avg_npc_368_1#1$1",name2="avg_npc_369_1#1$1",focus=1)]
+[name="Латеранский горожанин"]  Перед смертью мой отец всегда надеялся, что на его похоронах будут только улыбки. Что мы не будем плакать. Но я...
+[character(name="avg_npc_368_1#1$1",name2="avg_npc_369_1#1$1",focus=2)]
+[name="Приветливая настоятельница"]  Позвольте заметить, я полагаю, ваш уважаемый отец на самом деле желал, чтобы вы не погружались в горе из-за его смерти.
+[name="Приветливая настоятельница"]  Слезами или смехом — если это ваш способ проводить его... уверена, он с радостью примет ваши чувства.
+[character(name="avg_npc_368_1#1$1",name2="avg_npc_369_1#1$1",focus=1)]
+[name="Латеранский горожанин"]  Спасибо... синьора настоятельница...
+[character(name="avg_npc_368_1#1$1",name2="avg_npc_369_1#1$1",focus=2)]
+[name="Приветливая настоятельница"]  Позвольте мне проводить вас по цветочным полям снаружи.
+[dialog]
+[playsound(key="$d_gen_walk_n")]
+[character(fadetime=1.5)]
+[delay(time=2)] 
+[character(name="avg_4036_forcer_1#1$1",name2="avg_npc_352_1#9$1",focus=2)]
+[name="Сесилия"]  Мистер Эзелл, та леди тоже сказала, что её отец «ушёл»...
+[character(name="avg_4036_forcer_1#1$1",name2="avg_npc_352_1#9$1",focus=1)]
+[name="Эзелл"]  Да... Все, кто уходит, приходят сюда.
+[name="Эзелл"]  Живые приходят, чтобы их проводить... А после этого они исполняют волю ушедших и продолжают жить.
+[character(name="avg_4036_forcer_1#1$1",name2="avg_npc_352_1#12$1",focus=2)]
+[name="Сесилия"]  А что с теми, кто ушёл? Что делают они?
+[character(name="avg_4036_forcer_1#7$1",name2="avg_npc_352_1#12$1",focus=1)]
+[name="Эзелл"]  Может быть... они смотрят на нас сверху, с неба.
+[character(name="avg_4036_forcer_1#7$1",name2="avg_npc_352_1#9$1",focus=2)]
+[name="Сесилия"]  Значит, мы больше не сможем их увидеть, потому что они ушли на небо?
+[character(name="avg_4036_forcer_1#5$1",name2="avg_npc_352_1#9$1",focus=1)]
+[name="Эзелл"]  ......
+[character(name="avg_4036_forcer_1#1$1",name2="avg_npc_352_1#9$1",focus=1)]
+[name="Эзелл"]  Сесилия, это тебе.
+[character(name="avg_4036_forcer_1#1$1",name2="avg_npc_352_1#5$1",focus=2)]
+[name="Сесилия"]  Это... мамино защитное ружьё?
+[character(name="avg_4036_forcer_1#1$1",name2="avg_npc_352_1#5$1",focus=1)]
+[name="Эзелл"]  Да.
+[name="Эзелл"]  Мои мама и папа оба были экзекуторами Нотариальной палаты. В детстве я редко их видел... и меня вырастил нонно.
+[character(name="avg_4036_forcer_1#8$1",name2="avg_npc_352_1#5$1",focus=1)]
+[name="Эзелл"]  Нонно очень любил своё ружьё и каждый раз, когда чистил его, рассказывал мне истории о своей молодости.
+[name="Эзелл"]  Он рассказывал о битвах, в которых участвовал, о друзьях, о том, как познакомился с моей нонной, и о том, какие неловкие вещи мой папа делал в детстве...
+[name="Эзелл"]  Когда я видел ружьё нонно, я вспоминал его истории.
+[character(name="avg_4036_forcer_1#5$1",name2="avg_npc_352_1#5$1",focus=1)]
+[name="Эзелл"]  Позже нонно умер. Я был лишь немного старше, чем ты сейчас.
+[name="Эзелл"]  Пришёл экзекутор из Нотариальной палаты и забрал его защитное ружьё.
+[name="Эзелл"]  Так же, как я должен был забрать ружьё твоей мамы.
+[stopmusic(fadetime=2)]
+[dialog]
+[character]
+[delay(time=3)]
+[playMusic(intro="$distressed_intro", key="$distressed_loop", volume=0.4)]
+Эзелл медленно опускается на корточки и вкладывает ружьё Феории в руку Сесилии.
+Она опускает голову и смотрит на личное оружие матери.
+Эзелл мягко сжимает руку Сесилии.
+Тёплые капли падают на выгравированный цветочный узор рукояти личного оружия, собираясь в маленькую лужицу на ладонях девочки.
+[dialog]
+[delay(time=0.51)]
+[character(name="avg_4036_forcer_1#1$1",name2="avg_npc_352_1#5$1",focus=2)]
+[name="Сесилия"]  Мистер Эзелл... Почему я плачу...?
+[character(name="avg_4036_forcer_1#7$1",name2="avg_npc_352_1#5$1",focus=1)]
+[name="Эзелл"]  Каждую неделю я поливал растения во дворе, как учил меня нонно. Когда они зацвели, я очень обрадовался и позвал его посмотреть.
+[character(name="avg_4036_forcer_1#5$1",name2="avg_npc_352_1#5$1",focus=1)]
+[name="Эзелл"]  Но только когда я позвал его, я понял, что его больше нет.
+[name="Эзелл"]  Я больше никогда не увижу нонно и его ружьё.
+[name="Эзелл"]  Смерть — это последнее прощание, которое ты говоришь кому-то.
+[character(name="avg_npc_352_1#7$1")]
+[name="Сесилия"]  ......
+[dialog]
+[character]
+[delay(time=1)]
+[character(name="avg_npc_351_1#1$1",blackstart=0.2,blackend=0.7,fadetime=2)]
+[playsound(key="$d_gen_walk_n")]
+[name="???"]  Но попрощаться — значит преодолеть смерть.
+[name="???"]  Чтобы было «прощание», живые должны идти вперёд, а мёртвые остаются позади.
+[name="???"]  «Прощание» — это тоска живых по мёртвым. Доказательство того, что мёртвые жили.
+[dialog]
+[character]
+[delay(time=1)]
+[character(name="avg_npc_351_1#1$1",fadetime=1)]
+[delay(time=1)]
+[name="Монах"]  И потому мы должны прощаться.
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[Dialog]
+[Character]
+[Image]
+

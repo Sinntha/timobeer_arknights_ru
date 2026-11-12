@@ -1,0 +1,477 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[playMusic(intro="$loneliness_intro", key="$loneliness_loop", volume=0.6)]
+[delay(time=1)]
+[PlaySound(key="$d_avg_footstep_stonestep", volume=1)]
+[Subtitle(text="The bell tower's corridors are narrow, and the stone steps below my feet are slippery and wet. The stone walls are rough and feel so cold to the touch... just like the trees in that forest.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="My footsteps echo in the hallway. What is there up ahead?", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="I'm the child of a Sankta and a Sarkaz. They all said that they have on me their...", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="I don't know. It was a word I've never heard.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="But I remember how Rosella looked.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="She looked down at me with a smile on her face. Her hands were clasped together like she was holding onto a treasure.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="What did they... What did everyone want me to do? I still don't get it.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="But now, I understand what it is that I should do the most and what it is that I want to do.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="It doesn't matter if I'm a Sankta or a Sarkaz.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="I'm Cecelia.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="Just Cecelia.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="......", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="Goodbye, Mamma... Will you keep watching over me?", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle]
+[stopmusic(fadetime=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="26_g11_laterano_alley",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[delay(time=1)]
+[CameraShake(duration=1, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_gen_explo_n")]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=1, block=true)]
+[playMusic(intro="$exciting_intro", key="$exciting_loop", volume=0.4)]
+[delay(time=2)]
+[character(name="char_279_excu_4")]
+[name="Федерико"]  Эзелл, у тебя на одиннадцать часов.
+[character(name="avg_4036_forcer_1#2$1")]
+[name="Эзелл"]  Нгх!
+[dialog]
+[character]
+[CameraShake(duration=1, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_gen_explo_n")]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=3, block=false)]
+[delay(time=1)]
+[character(name="avg_4036_forcer_1#2$1",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Эзелл"]  Чуть не задело!
+[character(name="avg_npc_355_1#1$1")]
+[name="Орен"]  Да ладно, драка нас ни к чему не приведёт. Может, закончим?
+[dialog]
+[character]
+[PlaySound(key="$rungeneral", volume=1)]
+[Character(name="char_279_excu_4",name2="avg_npc_355_1#1$1",enter="left",fadetime=0.7,block=true)]
+[CameraShake(duration=0.4, xstrength=0, ystrength=0, vibrato=0, randomness=0, fadeout=true, block=true)]
+[characteraction(name="left", type="move", xpos=100, power=0, times=1, fadetime=0.1, block=true)]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.05, block=true)]
+[characteraction(name="left", type="move", xpos=-30, power=0, times=1, fadetime=1, block=false)]
+[characteraction(name="right", type="move", xpos=80, power=0, times=1, fadetime=1, block=true)]
+[CameraShake(duration=0.4, xstrength=0, ystrength=0, vibrato=0, randomness=0, fadeout=true, block=true)]
+[delay(time=1)]
+[character(name="avg_npc_355_1#5$1")]
+[name="Орен"]  Ты правда не умеешь слушать, а?
+[character(name="avg_npc_355_1#4$1")]
+[name="Орен"]  Эзелл, я думал, ты правда волнуешься о Сесилии. Может, со мной она будет в большей безопасности, знаешь?
+[character(name="avg_4036_forcer_1#2$1")]
+[name="Эзелл"]  Ты думаешь, я в это поверю?
+[character(name="avg_npc_355_1#1$1")]
+[name="Орен"]  Я никогда не лгу.
+[character(name="avg_4036_forcer_1#2$1")]
+[name="Эзелл"]  Даже если ты говоришь правду, если Сесилия этого не хочет, то никак нельзя!
+[character(name="avg_npc_355_1#5$1")]
+[name="Орен"]  Иногда мне правда кажется, что Андоэйн взвалил на меня гораздо больше, чем я рассчитывал.
+[character(name="avg_4036_forcer_1#3$1")]
+[name="Эзелл"]  !!
+[character(name="char_279_excu_4")]
+[name="Федерико"]  Не отвлекайся, Эзелл.
+[character(name="avg_4036_forcer_1#2$1")]
+[name="Эзелл"]  Нет... Федерико!
+[character(name="avg_4036_forcer_1#2$1")]
+[name="Эзелл"]  Ты это чувствуешь?
+[character(name="avg_npc_355_1#3$1")]
+[name="Орен"]  Ну надо же...
+[stopmusic(fadetime=2)]
+[character]
+[dialog]
+[Blocker(a=0.5, r=0, g=0, b=0, fadetime=1, block=true)]
+[Subtitle(text="The air is trembling.", x=300, y=370, alignment="middle", size=24, delay=0.04, width=700)]
+[Subtitle(text="As though something is manifesting from nothingness.", x=300, y=370, alignment="middle", size=24, delay=0.04, width=700)]
+[Subtitle(text="A surge of power, pure power, nothing like any Originium Arts known to man.", x=300, y=370, alignment="middle", size=24, delay=0.04, width=700)]
+[Subtitle(text="An ancient construction is being awakened.", x=300, y=370, alignment="middle", size=24, delay=0.04, width=700)]
+[Subtitle(text="A forgotten sound is about to ring out far and wide.", x=300, y=370, alignment="middle", size=24, delay=0.04, width=700)]
+[Subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[character(name="char_279_excu_4")]
+[name="Федерико"]  Эзелл, новое распоряжение: проверь колокольню.
+[character(name="char_279_excu_4")]
+[name="Федерико"]  Легата-предателя оставь мне.
+[dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[character]
+[Background(image="26_g4_laterano_cathedralliving",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[character(name="avg_npc_361_1#4$1")]
+[name="Веллив"]  Ваше Святейшество, что происходит?!
+[Character(name="avg_npc_356_1#1$1")]
+[name="Папа"]  Тш—
+[Character(name="avg_npc_356_1#8$1")]
+[name="Папа"]  Веллив, перекрой центральное святилище и останови все встречи.
+[character(name="avg_npc_361_1#1$1")]
+[name="Веллив"]  Что происходит?
+[Character(name="avg_npc_356_1#8$1")]
+[name="Папа"]  ......
+[Character(name="avg_npc_356_1#1$1")]
+[name="Папа"]  Ты знала? Мой предшественник, прошлый Папа, интересовался историей.
+[character(name="avg_npc_361_1#1$1")]
+[name="Веллив"]  Нет...
+[Character(name="avg_npc_356_1#1$1")]
+[name="Папа"]  Не виню тебя. Он был в этой области любителем. Его труды изобиловали ошибками и вряд ли заслуживали похвалы.
+[name="Папа"]  Скорее, не изучение истории, а использование её для полёта воображения — вот что его интересовало.
+[Character(name="avg_npc_356_1#1$1")]
+[name="Папа"]  Он особенно любил некоторые... романтические метафоры в своих трудах. Возможно, для исторической работы это несколько вольно, но они действительно производили впечатление на читателей.
+[Character(name="avg_npc_356_1#1$1")]
+[name="Папа"]  Он говорил: «История — это музыкальная пьеса, написанная бесформенным титаном множеством голосов».
+[Character(name="avg_npc_356_1#1$1")]
+[name="Папа"]  Судя по его аналогии, наш титан-музыкант, похоже, начал писать следующий такт.
+[dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[character]
+[PlaySound(key="$rungeneral", volume=1)]
+......
+Я выдыхаю весь воздух из лёгких, прежде чем сделать новый вдох.
+Я спотыкаюсь и падаю на землю, затем поднимаюсь и снова бегу вперёд.
+Я чувствую, что что-то назревает.
+За дверью на вершине колокольни — Сесилия.
+Я открываю дверь—
+[dialog]
+[PlaySound(key="$d_avg_gateopen", volume=1)]
+[playMusic(intro="$dignified_intro", key="$dignified_loop", crossfade=3,volume=0.6)]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=1, block=true)]
+[character]
+[Image(image="26_i12",xScaleTo=1, yScaleTo=1,x=-30,y=40)]
+[ImageTween(xScaleTo=0.8, yScaleTo=0.8,xTo=0,yTo=0,duration=40, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=4, block=false)]
+Хрупкая девочка поёт.
+Древнюю сарказскую народную песню.
+Она поёт от всего сердца, так нежно, со всем чувством.
+Я могу лишь стоять, изо всех сил стараясь затаить дыхание, чтобы не нарушить поток её пения.
+В какой-то момент я понимаю, что больше ничего не слышу.
+Остаётся только звук колоколов, словно звенящих сквозь время.
+[dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[character]
+[Image]
+[Background(image="26_g4_laterano_cathedralliving",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[character(name="avg_npc_361_1#4$1")]
+[name="Веллив"]  Колокола... с Башни Откровений...? Это невозможно!
+[character(name="avg_npc_361_1#4$1")]
+[name="Веллив"]  Этот колокол никогда не звонил!
+[character(name="avg_npc_361_1#7$1")]
+[name="Веллив"]  Кроме... кроме как когда...
+[Character(name="avg_npc_356_1#8$1")]
+[name="Папа"]  Когда первый святой ещё ходил по земле.
+[character(name="avg_npc_361_1#7$1")]
+[name="Веллив"]  ......
+[Character(name="avg_npc_356_1#2$1")]
+[name="Папа"]  «Днём санкты поднимали взгляд к небу и видели тьму, затмившую даже солнце. Ночью пришло войско дьявола и вырезало бесчисленных санктов. Санкты лишились большей части своего сияния».
+[character(name="avg_npc_361_1#1$1")]
+[name="Веллив"]  «Святые сказали: следуйте за мной. И они поднялись. Святые сказали: слушайте меня. И колокола зазвонили».
+[dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[character]
+[Background(image="26_g9_laterano_street",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[character(name="avg_npc_368_1#1$1")]
+[name="Возмущённый горожанин"]  «Колокола разнеслись по пустоши, объединив всех санктов».
+[character(name="avg_npc_365_1#1$1")]
+[name="Благочестивый горожанин"]  «Это откровение. Это наставление».
+[character(name="avg_npc_368_1#1$1")]
+[name="Возмущённый горожанин"]  «Свет будет весь день, и его больше никогда не затмят».
+[character(name="avg_npc_365_1#1$1")]
+[name="Благочестивый горожанин"]  «Святые сказали: постройте город. Он станет раем санктов».
+[dialog]
+[character]
+[dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[character]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[character(name="avg_npc_351_1#2$1")]
+[name="Андоэйн"]  «Святые сказали: этот город будет называться Латерано».
+[Character(name="avg_npc_357_1#7$1")]
+[name="Патия"]  Как...?
+[character(name="avg_npc_351_1#1$1")]
+[name="Андоэйн"]  Башня Откровений — одно из древнейших сооружений Латерано. Нет, согласно текстам, Башня Откровений была здесь ещё до того, как появилось Латерано.
+[Character(name="avg_npc_357_1#1$1")]
+[name="Патия"]  И теперь священные колокола снова звонят...
+[character(name="avg_npc_351_1#7$1")]
+[name="Андоэйн"]  Для нашей маленькой Сесилии.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[character]
+[Background(image="26_g4_laterano_cathedralliving",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[character(name="avg_npc_361_1#7$1")]
+[name="Веллив"]  Но... почему?
+[Character(name="avg_npc_356_1#2$1")]
+[name="Папа"]  Возможно, бесформенный титан-музыкант захотел крещендо в своей музыке и выбрал латеранские колокола для аранжировки, потому что ему понравился звук.
+[Character(name="avg_npc_356_1#2$1")]
+[name="Папа"]  Кардинал Веллив, мы с тобой стоим в этой церкви в этот момент. Интересно, хорошо это или плохо.
+[character(name="avg_npc_361_1#1$1")]
+[name="Веллив"]  Ваше Святейшество, мы должны немедленно узнать, почему звонят священные колокола... Нет, каков бы ни был ответ, объяснить почему и как это случилось — обязанность Церкви.
+[character(name="avg_npc_361_1#1$1")]
+[name="Веллив"]  Поскольку в Латерано собрались посланники стран, все присутствующие представители теперь свидетели этого события. Это может быть возможностью.
+[Character(name="avg_npc_356_1#1$1")]
+[name="Папа"]  Иди, Веллив. Сообщи посланникам, что латеранские колокола звонят впервые за тысячелетия, и это предвещает перемены. Мы должны объединиться и подготовиться к будущему.
+[character(name="avg_npc_361_1#1$1")]
+[name="Веллив"]  А что тогда с Башней Откровений...?
+[Character(name="avg_npc_356_1#8$1")]
+[name="Папа"]  Мы ждали достаточно долго. Приступим к работе.
+[dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[character]
+[Background(image="26_g9_laterano_street",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="avg_npc_357_1#7$1")]
+[name="Патия"]  Проводник, ты... ты знал, что это произойдёт? Что такое Сесилия на самом деле...? О-Она метиска, но... есть ли в ней какой-то другой секрет?
+[character(name="avg_npc_351_1#1$1")]
+[name="Андоэйн"]  Нет, конечно нет. Она та Сесилия, которую знаем и ты, и я. У неё может быть необычное происхождение, но в ней нет никакой тайны.
+[character(name="avg_npc_351_1#6$1")]
+[name="Андоэйн"]  Просто, возможно, само Латерано жаждет перемен, а Сесилия... просто оказалась в нужном месте в нужное время.
+[character(name="avg_npc_351_1#6$1")]
+[name="Андоэйн"]  Или, возможно, именно она положит конец тысячелетнему конфликту между сарказами и санктами, и потому пришло Откровение и зазвонили колокола.
+[character(name="avg_npc_351_1#1$1")]
+[name="Андоэйн"]  Конечно, это может быть просто недоразумение, совпадение, своего рода чёрный юмор в ходе истории.
+[character(name="avg_npc_351_1#2$1")]
+[name="Андоэйн"]  Но мы оба знаем, что правда никогда не была главным.
+[Character(name="avg_npc_357_1#2$1")]
+[name="Патия"]  Хм... Как бы то ни было, это возможность. Если уж говорить, это может быть даже доказательством, что мы действительно благословенны.
+[Character(name="avg_npc_357_1#1$1")]
+[name="Патия"]  Скорее всего, сейчас Церковь сосредоточила всё внимание на посланниках и Башне Откровений...
+[Character(name="avg_npc_357_1#1$1")]
+[name="Патия"]  Мы проложим тебе путь вперёд. Тебе останется только пройти по нему.
+[dialog]
+[character]
+[playsound(key="$d_gen_transmissionget")]
+[delay(time=1)]
+[name="Лемуэн"]  Андоэйн... колокола начали звонить.
+[character(name="avg_npc_351_1#1$1")]
+[name="Андоэйн"]  Эти колокола принадлежат ребёнку, который вот-вот начнёт свой путь.
+[character]
+[name="Лемуэн"]  О?
+[name="Лемуэн"]  Ты звучишь очень спокойно. Ты принял решение.
+[character(name="avg_npc_351_1#1$1")]
+[name="Андоэйн"]  Моё решение никогда не менялось.
+[character]
+[name="Лемуэн"]  Даже если придётся отказаться от всего?
+[character(name="avg_npc_351_1#1$1")]
+[name="Андоэйн"]  Даже если придётся отказаться от всего.
+[character]
+[name="Лемуэн"]  Есть ли в этом смысл?
+[character(name="avg_npc_351_1#2$1")]
+[name="Андоэйн"]  Смысл... Смысл не существует сам по себе. Все наши выборы лишь зачинают его, формируют и дают ему шанс снизойти на нас.
+[character]
+[name="Лемуэн"]  Теперь я понимаю.
+[name="Лемуэн"]  Надеюсь, ты найдёшь свой покой.
+[dialog]
+[playsound(key="$d_gen_transmissionget")]
+[delay(time=1)]
+[character(name="avg_npc_351_1#1$1")]
+[name="Андоэйн"]  Патия, то, что ты только что сказала, противоречит нашей изначальной цели.
+[name="Андоэйн"]  Все люди — краеугольные камни, и дороги, которые мы прокладываем, мостят для тех, кто идёт за нами.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="26_g2_laterano_cathedralhall",screenadapt="showall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Delay(time=2)]	
+[character(name="avg_npc_358_1#1$1")]
+[name="Апостольский рыцарь"]  Мне нужно немедленно увидеть Его Святейшество!
+[character(name="avg_npc_369_1#1$1")]
+[name="Монах"]  Рыцарь-стрелок Талвадор, Его Святейшество сейчас молится. Никто не может его видеть.
+[character(name="avg_npc_358_1#1$1")]
+[name="Апостольский рыцарь"]  Но!
+[character(name="avg_npc_369_1#1$1")]
+[name="Монах"]  Прошу понять.
+[dialog]
+[character]
+[CameraShake(duration=1, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_gen_explo_n",volume=0.3)]
+[delay(time=2)]
+[character(name="avg_npc_358_1#1$1")]
+[name="Апостольский рыцарь"]  Взрыв?
+[character(name="avg_npc_369_1#1$1")]
+[name="Монах"]  Вероятно, очередная шалость горожан.
+[character(name="avg_npc_358_1#1$1")]
+[name="Апостольский рыцарь"]  Нет! Взрыв произошёл в деревне посланников. Мы перестали выдавать разрешения на взрывные работы там!
+[dialog]
+[character]
+[playsound(key="$d_gen_transmissionget")]
+[delay(time=1)]
+[name="Понтифика Кохорс"]  Р...Рыцарь-стрелок Талвадор, деревня посланников подверглась нападению, и по всему городу множество пожаров и взрывов!
+[character(name="avg_npc_358_1#1$1")]
+[name="Апостольский рыцарь"]  Это Заблудшие! Не могут усидеть на месте, раз зазвонили священные колокола, да?
+[character]
+[name="Понтифика Кохорс"]  В деревне посланников расквартированы Рыцари-стрелки, но... после засады и взрывов посланники начали требовать больше Рыцарей-стрелков для защиты.
+[character(name="avg_npc_358_1#1$1")]
+[name="Апостольский рыцарь"]  Понял.
+[dialog]
+[playsound(key="$d_gen_transmissionget")]
+[delay(time=1)]
+[character(name="avg_npc_358_1#1$1")]
+[name="Апостольский рыцарь"]  Чёрт, почему именно сейчас?!
+[dialog]
+[character]
+[playsound(key="$d_gen_walk_n")]
+[character(name="avg_npc_361_1#1$1",fadetime=1,block=true)]
+[delay(time=2)]
+[character(name="avg_npc_358_1#1$1")]
+[name="Апостольский рыцарь"]  Кардинал Веллив!
+[character(name="avg_npc_361_1#1$1")]
+[name="Веллив"]  Колокола Башни Откровений звонят. Это святейший момент в истории Латерано. Мы даже можем разделить его с первым «Саммитом Наций» и посланниками всех земель. Как радостно.
+[character(name="avg_npc_361_1#1$1")]
+[name="Веллив"]  И всё же остатки еретиков пользуются случаем, чтобы посеять хаос. Они замышляют сорвать конференцию и затмить сияние Латерано.
+[name="Веллив"]  Рыцарь-стрелок Талвадор, по приказу самого Апостола, Папы, вы должны отправиться в деревню посланников и защитить их вместе с тамошними Рыцарями-стрелками, обеспечив начало Саммита Наций по плану.
+[character(name="avg_npc_361_1#1$1")]
+[name="Веллив"]  Я поеду с вами.
+[character(name="avg_npc_358_1#1$1")]
+[name="Апостольский рыцарь"]  Хорошо. Ваше Высокопреосвященство, если позволите...
+[character(name="avg_npc_358_1#1$1")]
+[name="Апостольский рыцарь"]  Уверен, вы тоже это заметили, но энергия, исходящая от Башни Откровений...
+[character(name="avg_npc_361_1#1$1")]
+[name="Веллив"]  Следите за словами, преподобный Рыцарь-стрелок.
+[character(name="avg_npc_361_1#3$1")]
+[name="Веллив"]  Это сама слава.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=3)]
+[Character]
+[Background(image="26_g7_laterano_ward",screenadapt="showall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[playMusic(intro="$ponder_intro", key="$ponder_loop", volume=0.4)]
+[PlaySound(key="$d_gen_dooropen", volume=1)]
+[Delay(time=2)]	
+[character(name="avg_300_phenxi_1#2$1")]
+[name="Фиамметта"]  Лемуэн, это он сделал?!
+[character(name="avg_npc_353_1#2$2")]
+[name="Лемуэн"]  Может быть...
+[character(name="avg_300_phenxi_1#6$1")]
+[name="Фиамметта"]  Ты всё ещё собираешься его прикрывать?!
+[character(name="avg_npc_353_1#1$2")]
+[name="Лемуэн"]  Фиамметта, иди сюда.
+[character(name="avg_300_phenxi_1#7$1")]
+[name="Фиамметта"]  Зачем?
+[character(name="avg_npc_353_1#1$2")]
+[name="Лемуэн"]  Иди сюда.
+[dialog]
+[playsound(key="$d_gen_walk_n")]
+[character(name="avg_npc_353_1#1$2",name2="avg_300_phenxi_1#1$1")]
+[characteraction(name="right", type="move", xpos=-80, power=0, times=1, fadetime=1, block=true)]
+[delay(time=1.5)]
+[character(name="avg_npc_353_1#1$2",name2="avg_300_phenxi_1#1$1")]
+[name="Фиамметта"]  ......?
+[dialog]
+[playsound(key="$bodyfalldown2",volume=0.4)]
+[characteraction(name="left", type="move", xpos=100, power=0, times=1, fadetime=0.5, block=true)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=10, vibrato=10, randomness=10, fadeout=true, block=false)]
+[delay(time=1)]
+[character(name="avg_npc_353_1#1$2",name2="avg_300_phenxi_1#1$1",focus=2)]
+[name="Фиамметта"]  ......?!
+[character(name="avg_npc_353_1#1$2",name2="avg_300_phenxi_1#1$1",focus=1)]
+[name="Лемуэн"]  Прости.
+[name="Лемуэн"]  Я не должна была говорить того, что сказала на днях.
+[character(name="avg_300_phenxi_1#6$1")]
+[name="Фиамметта"]  Отпусти меня...
+[character(name="avg_npc_353_1#1$2")]
+[name="Лемуэн"]  Не отпущу, пока не простишь.
+[character(name="avg_300_phenxi_1#6$1")]
+[name="Фиамметта"]  Я И ЕСТЬ зла на тебя.
+[character(name="avg_300_phenxi_1#4$1")]
+[name="Фиамметта"]  Но есть кое-что, что злит меня ещё сильнее.
+[character(name="avg_300_phenxi_1#8$1")]
+[name="Фиамметта"]  И, возможно, дело только во мне.
+[dialog]
+[character]
+[playsound(key="$bodyfalldown2",volume=0.4)]
+[delay(time=2)]
+[character(name="avg_npc_353_1#1$2")]
+[name="Лемуэн"]  Я хочу, чтобы ты доверилась мне в одном, Фиамметта.
+[character(name="avg_npc_353_1#7$2")]
+[name="Лемуэн"]  Если бы он действительно хотел навредить Латерано... я бы никогда его не простила.
+[character(name="avg_300_phenxi_1#1$1")]
+[name="Фиамметта"]  Тогда чего он пытается добиться?
+[character(name="avg_npc_353_1#1$2")]
+[name="Лемуэн"]  Может быть... Он просто задаёт вопрос.
+[character(name="avg_300_phenxi_1#1$1")]
+[name="Фиамметта"]  Кому?
+[character(name="avg_npc_353_1#1$2")]
+[name="Лемуэн"]  Его Святейшеству.
+[character(name="avg_300_phenxi_1#3$1")]
+[name="Фиамметта"]  И что он ему задаёт?
+[character(name="avg_npc_353_1#2$2")]
+[name="Лемуэн"]  Вопрос, который санкта никогда не должна задавать.
+[character(name="avg_300_phenxi_1#6$1")]
+[name="Фиамметта"]  Ты не можешь сказать точнее?
+[character(name="avg_npc_353_1#6$2")]
+[name="Лемуэн"]  Я и сама не совсем уверена, видишь ли... Этот вопрос, вероятно, давно мучает его в глубине души... Он никогда не говорил мне о нём. У меня просто предчувствие.
+[character(name="avg_npc_353_1#1$2")]
+[name="Лемуэн"]  Но это правда. То, что случилось восемь лет назад, связано с этим вопросом.
+[character(name="avg_300_phenxi_1#2$1")]
+[name="Фиамметта"]  Погоди... значит, Мостима, ты знала об этом?
+[dialog]
+[character]
+[character(name="avg_213_mostma_1#1$1",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Мостима"]  Конечно нет. Я не Лемуэн.
+[character(name="avg_213_mostma_1#2$1")]
+[name="Мостима"]  Она могла его понимать. А я? Я просто не считала его достойным, вот и всё.
+[character(name="avg_213_mostma_1#9$1")]
+[name="Мостима"]  По-моему, он бедняга. И у меня есть дела поважнее, так что оставим это.
+[character(name="avg_300_phenxi_1#6$1")]
+[name="Фиамметта"]  Почему мне кажется, что ты бесишь меня даже сильнее, чем Лемуэн?
+[character(name="avg_213_mostma_1#2$1")]
+[name="Мостима"]  Мы с тобой разные. Я сделала всё, что могла. А ты... подозреваю, ты предпочла бы, чтобы это была я, верно?
+[character(name="avg_300_phenxi_1#6$1")]
+[name="Фиамметта"]  ......
+[character(name="avg_300_phenxi_1#1$1")]
+[name="Фиамметта"]  Лемуэн, что ещё ты знаешь? Скажи мне.
+[character(name="avg_npc_353_1#9$2")]
+[name="Лемуэн"]  Я думала, ты не хочешь ничего этого слышать?
+[character(name="avg_300_phenxi_1#2$1")]
+[name="Фиамметта"]  Мне нужно услышать, чтобы узнать.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=3)]
+[Character]
+[Background(image="26_g10_laterano_roof",screenadapt="showall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[character(name="avg_npc_358_1#1$1")]
+[name="Апостольский рыцарь"]  ......
+[character(name="avg_npc_358_1#1$1")]
+[name="Апостольский рыцарь"]  Сесилия Ла Порта, по приказу самого Апостола, Папы, я здесь, чтобы защитить тебя.
+[character(name="avg_npc_352_1#5$1")]
+[name="Сесилия"]  Потому что зазвонили колокола?
+[character(name="avg_npc_352_1#5$1")]
+[name="Сесилия"]  Они звонят из-за меня?
+[character(name="avg_npc_358_1#1$1")]
+[name="Апостольский рыцарь"]  Не могу сказать.
+[name="Апостольский рыцарь"]  Прошу немедленно проследовать со мной в Базилику.
+[character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  ......
+[character(name="avg_npc_352_1#2$1")]
+[name="Сесилия"]  Всё в порядке, мистер Эзелл. Не волнуйтесь.
+[character(name="avg_npc_352_1#4$1")]
+[name="Сесилия"]  Идёмте.
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[Dialog]
+[Character]
+[Image]
+

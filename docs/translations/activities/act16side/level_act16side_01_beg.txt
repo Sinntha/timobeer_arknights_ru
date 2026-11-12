@@ -1,0 +1,389 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="26_g3_laterano_cathedralballroom",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[playMusic(intro="$m_dia_street_intro", key="$m_dia_street_loop", volume=0.4)]
+[character(name="avg_npc_263_1#1$1",name2="avg_npc_262_1#2$1",fadetime=1,block=true)]
+[delay(time=1)]
+[character(name="avg_npc_263_1#1$1",name2="avg_npc_262_1#2$1",focus=2)]
+[name="Скиурус"]  Юкатан... тебя хотя бы немного не раздражает латеранская еда...?
+[character(name="avg_npc_263_1#7$1",name2="avg_npc_262_1#2$1",focus=1)]
+[name="Юкатан"]  Вкус здесь действительно слаще, чем в Кьерваге.
+[character(name="avg_npc_263_1#1$1",name2="avg_npc_262_1#2$1",focus=1)]
+[name="Юкатан"]  Но ты ведь любишь сладкое, Рус?
+[character(name="avg_npc_263_1#1$1",name2="avg_npc_262_1#8$1",focus=2)]
+[name="Скиурус"]  Это не значит, что я готова есть всё сладкое подряд!
+[character(name="avg_npc_263_1#1$1",name2="avg_npc_262_1#9$1",focus=2)]
+[name="Скиурус"]  *Вздох* Я уже начинаю скучать по Кьервагу.
+[name="Скиурус"]  Это всё из-за этой стервы Рататос: «хватай любую возможность восстановить положение нашего клана»... А сама даже не приехала, бросила меня тут под сани.
+[character(name="avg_npc_263_1#1$1",name2="avg_npc_262_1#9$1",focus=1)]
+[name="Юкатан"]  Это показывает доверие Матриарха к тебе. После того случая мы оказались на краю, и именно ваши с ней совместные усилия позволили Бурым Хвостам удержаться.
+[character(name="avg_npc_263_1#1$1",name2="avg_npc_262_1#10$1",focus=2)]
+[name="Скиурус"]  А тебя отодвинули в сторону. Ты ведь просто обожаешь оставаться в тени, да?
+[character(name="avg_npc_263_1#8$1",name2="avg_npc_262_1#10$1",focus=1)]
+[name="Юкатан"]  Лично для меня видеть, как ты сияешь, — уже достаточное удовлетворение, Рус.
+[character(name="avg_npc_263_1#8$1",name2="avg_npc_262_1#4$1",focus=2)]
+[name="Скиурус"]  О-о, когда ты научился так красиво говорить?
+[character(name="avg_npc_263_1#8$1",name2="avg_npc_262_1#4$1",focus=1)]
+[name="Юкатан"]  Как бы то ни было, мадам, эта конференция может оказаться плодотворнее, чем мы ожидали.
+[name="Юкатан"]  Мы не думали, что здесь будет столько стран. Похоже, мы недооценили влияние Латерано.
+[character(name="avg_npc_263_1#8$1",name2="avg_npc_262_1#3$1",focus=2)]
+[name="Скиурус"]  Да, пожалуй, так и есть... но не меняй тему!
+[dialog]
+[character(name="avg_npc_262_1#3$1",name2="avg_npc_175")]
+[delay(time=0.51)]
+[characteraction(name="right", type="move", xpos=-80, fadetime=1,block=false)]
+[delay(time=1)]
+[characteraction(name="right", type="move", xpos=-100, fadetime=0.3,block=false)]
+[PlaySound(key="$bodyfalldown1",volume=0.4)] 
+[stopmusic(fadetime=1)]
+[characteraction(name="right", type="move", xpos=50, fadetime=0.5,block=false)]
+[characteraction(name="left", type="move", xpos=-50, fadetime=0.5,block=false)]
+[CameraShake(duration=0.9, ystrength=20, vibrato=30, randomness=50, fadeout=true, block=false)]
+[PlaySound(key="$bodyfalldown2",volume=0.8)] 
+[Delay(time=1.3)]
+[Dialog]
+[Character]
+[playMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.4)]
+[character(name="avg_npc_175")]
+[name="Язвительная лейтанка"]  (на лейтанском) Да у тебя что, глаз нет?!
+[character(name="avg_npc_262_1#4$1",name2="avg_npc_175",focus=1)]
+[name="Скиурус"]  (на лейтанском) Кажется, это вы в меня врезались.
+[character(name="avg_npc_262_1#4$1",name2="avg_npc_175",focus=2)]
+[name="Язвительная лейтанка"]  Твой лейтанский — позор. Из какого захолустья ты выползла?
+[character(name="avg_npc_262_1#7$1",name2="avg_npc_175",focus=1)]
+[name="Скиурус"]  Я из Кьервага, и это уж точно не «захолустье».
+[character(name="avg_npc_262_1#7$1",name2="avg_npc_175",focus=2)]
+[name="Язвительная лейтанка"]  Кьерваг?
+[name="Язвительная лейтанка"]  Что это ещё за место?
+[character(name="avg_npc_175",name2="avg_npc_360_1#1$1",focus=2)]
+[name="Весёлый легат"]  Леди Шэрон, Кьерваг — это страна Снежного Царства в буферной зоне между Викторией, Колумбией и Казимежем.
+[character(name="avg_npc_175")]
+[name="Язвительная лейтанка"]  В тех горах есть страна? Ха, само определение захолустья!
+[name="Язвительная лейтанка"]  Ты думаешь, посланник жалкого ледяного государства имеет право дерзить мне, герцогине?
+[character(name="avg_npc_262_1#7$1",name2="avg_npc_175",focus=1)]
+[name="Скиурус"]  Мадам, во-первых, я должна ещё раз подчеркнуть: Кьерваг — не какое-то там «захолустье», как вы повторяете. Скажите спасибо своему узкому кругозору, что вы никогда не слышали о моей стране.
+[name="Скиурус"]  Во-вторых, это вы в меня врезались. Вы должны извиниться.
+[character(name="avg_npc_262_1#7$1",name2="avg_npc_175",focus=2)]
+[name="Язвительная лейтанка"]  Да как ты смеешь!
+[character(name="avg_npc_175",name2="avg_npc_360_1#1$1",focus=2)]
+[name="Весёлый легат"]  Леди Шэрон, мы в Базилике...
+[dialog]
+[character]
+[playsound(key="$d_gen_walk_n")]
+[Character(name="avg_npc_355_1#9$1",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Орен"]  Леди Шэрон, позвольте напомнить: вы находитесь в Латерано, а не в своих лейтанских владениях.
+[character(name="avg_npc_355_1#9$1",name2="avg_npc_175",focus=2)]
+[name="Язвительная лейтанка"]  И кто вы такой?
+[character(name="avg_npc_355_1#9$1",name2="avg_npc_175",focus=1)]
+[name="Орен"]  Латеранский легат.
+[character(name="avg_npc_355_1#9$1",name2="avg_npc_175",focus=2)]
+[name="Язвительная лейтанка"]  Что вы пытаетесь мне сказать, легат? Это Базилика? Вы намерены объявить, что Латерано как хозяин встаёт на сторону этого провинциального существа?
+[character(name="avg_npc_355_1#9$1",name2="avg_npc_175",focus=1)]
+[name="Орен"]  Латерано на стороне порядка. Поэтому, леди Шэрон, вам следует извиниться перед мадам Скиурус.
+[character(name="avg_npc_262_1#4$1",name2="avg_npc_355_1#9$1",focus=1)]
+[name="Скиурус"]  Вы знаете моё имя?
+[character(name="avg_npc_355_1#1$1")]
+[name="Орен"]  Полагается знать имена всех дипломатических посланников, верно?
+[character(name="avg_npc_355_1#1$1",name2="avg_npc_175",focus=2)]
+[name="Язвительная лейтанка"]  О? Тогда вы должны прекрасно знать, кто я.
+[character(name="avg_npc_355_1#9$1",name2="avg_npc_175",focus=1)]
+[name="Орен"]  Конечно, герцогиня Фрэнсис из Лейтании.
+[name="Орен"]  Но позвольте напомнить ещё раз: это Латерано, герцогиня.
+[name="Орен"]  В Латерано вас просят чтить Заповеди и мирно подчиняться закону. Какие бы привилегии вы ни имели в Лейтании, здесь они не существуют и не применяются.
+[character(name="avg_npc_355_1#9$1",name2="avg_npc_175",focus=2)]
+[name="Язвительная лейтанка"]  Так Латерано обращается со своими гостями?
+[character(name="avg_npc_355_1#9$1",name2="avg_npc_175",focus=1)]
+[name="Орен"]  Если вы готовы быть «гостьей Латерано», Латерано всем сердцем ответит вам тем же.
+[Dialog]
+[Character]
+[Delay(time=0.51)]
+[playsound(key="$d_gen_walk_n")]
+[character(name="avg_npc_361_1#1$1",fadetime=1.5)]
+[delay(time=2)]
+[character(name="avg_npc_361_1#3$1")]
+[name="Веллив"]  —Орен, с каких пор ты стал заступаться за Латерано, а?
+[character(name="avg_npc_355_1#3$1",name2="avg_npc_361_1#3$1",focus=1)]
+[name="Орен"]  Как латеранский легат, разве я не имею права?
+[character(name="avg_npc_355_1#3$1",name2="avg_npc_361_1#1$1",focus=2)]
+[name="Веллив"]  Не в Базилике.
+[character(name="avg_npc_361_1#5$1")]
+[name="Веллив"]  Леди Шэрон, прошу вас унять гнев.
+[character(name="avg_npc_175")]
+[name="Язвительная лейтанка"]  Хм. Вам не кажется, что успокаивать меня уже поздновато, кардинал?
+[character(name="avg_npc_361_1#5$1")]
+[name="Веллив"]  Ваша светлость, прошу вашего понимания. Легат, который вам возразил, понесёт надлежащее наказание. И будьте уверены в доброжелательности Латеранской курии во время вашего пребывания в гостевом доме.
+[name="Веллив"]  Мадам Скиурус, прошу и вашего прощения. Вина за это мелкое недоразумение лежит на наших недостатках. Если вы будете столь великодушны, что примете мои извинения, я надеюсь вскоре пригласить вас в боковые комнаты для разговора.
+[Dialog]
+[character(name="avg_npc_262_1#7$1",name2="avg_npc_263_1#1$1")]
+[Delay(time=0.51)]
+Скиурус смотрит на Юкатана, и Юкатан едва заметно кивает.
+[Dialog]
+[Character]
+[character(name="avg_npc_175")]
+[name="Язвительная лейтанка"]  Ха, латеранцы. Ну-ну.
+[character(name="avg_npc_361_1#6$1")]
+[name="Веллив"]  Алессоэ, Маттина, пожалуйста, позаботьтесь об этих трёх важнейших гостях вместо меня.
+[character(name="avg_npc_355_1#3$1",name2="avg_npc_361_1#1$1",focus=2)]
+[name="Веллив"]  Орен, пойдём со мной.
+[character(name="avg_npc_355_1#10$1",name2="avg_npc_361_1#1$1",focus=1)]
+[name="Орен"]  Вот и наказание. Ладно, ладно...
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[Character]
+[Background(image="26_g7_laterano_ward",screenadapt="showall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Delay(time=2)]	
+[playsound(key="$d_gen_transmissionget")]
+[character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  Да, умершая в пагусе Стевонус не оставила завещания и не регистрировала его заранее. Я скоро вернусь в Нотариальную палату и подам на двойную проверку.
+[character(name="avg_4036_forcer_1#9$1")]
+[name="Эзелл"]  Сейчас? Я в Центральной больнице пагуса Стевонус... Нет, нет, со мной всё в порядке, я просто нашёл девочку, пострадавшую при падении, сейчас везу её на осмотр...
+[name="Эзелл"]  Нет, я не попадал в аварию...
+[character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  Нет, родителей с ней нет. Она всё ещё без сознания, и пока мы не можем подтвердить её семейные обстоятельства. Как только она проснётся, я отвезу её к опекунам.
+[name="Эзелл"]  Да, и если она скоро не очнётся, возможно, мне придётся воспользоваться полномочиями Нотариальной палаты, чтобы...
+[character(name="avg_4036_forcer_1#3$1")]
+[name="Эзелл"]  ...Прошу прощения? Я могу считать это одним из своих практических заданий...? Хорошо, я заполню все документы после.
+[stopmusic(fadetime=2)]
+[playsound(key="$transmission")]
+[Dialog]
+[Character]
+[delay(time=1)]
+[playMusic(intro="$path_intro", key="$path_loop", volume=0.4)]
+[character(name="avg_4036_forcer_1#1$1",name2="avg_npc_368_1#1$1",focus=1)]
+[name="Эзелл"]  А... простите, я закончил.
+[character(name="avg_4036_forcer_1#1$1",name2="avg_npc_368_1#1$1",focus=2)]
+[name="Болтливая санитарка"]  Всё в порядке! Осмотр врача завершён. Никаких ран, на голове ничего, так что, вероятно, это не удар по мозгам.
+[name="Болтливая санитарка"]  Но у девочки небольшая температура. Скорее всего, она была больна. Ей ещё нужно сдать несколько анализов, прежде чем мы поймём, отчего она потеряла сознание, но ничего слишком страшного.
+[name="Болтливая санитарка"]  Доктор положил её в палату 2127. Там можете дождаться результатов обследования.
+[name="Болтливая санитарка"]  Она твоя сестра? Ты на дежурстве? Зачем ты притащил младшую сестру на смену экзекутора? Я тут в Стевонусе экзекуторов почти не вижу!
+[character(name="avg_4036_forcer_1#1$1",name2="avg_npc_368_1#1$1",focus=1)]
+[name="Эзелл"]  Она мне не сестра.
+[character(name="avg_4036_forcer_1#1$1",name2="avg_npc_368_1#1$1",focus=2)]
+[name="Болтливая санитарка"]  Тогда зачем ты её привёл? Она твоя цель? О небеса, неужели экзекуторы правда настолько безжалостны? Ты бы казнил такую маленькую девочку? Что она сделала?
+[character(name="avg_4036_forcer_1#6$1",name2="avg_npc_368_1#1$1",focus=1)]
+[name="Эзелл"]  Я просто встретил её на улице. Она не моя цель. Скорее всего, она живёт поблизости.
+[character(name="avg_4036_forcer_1#6$1",name2="avg_npc_368_1#1$1",focus=2)]
+[name="Болтливая санитарка"]  Правда? Значит, она, наверное, новенькая.
+[name="Болтливая санитарка"]  Это единственная больница в Стевонусе, так что все дети приходят сюда на осмотр, когда болеют... видел бы ты, что творится в педиатрическом кабинете при смене сезонов. Это выматывает!
+[name="Болтливая санитарка"]  Хорошо, что на следующей неделе я на смене в реабилитации. Ты слышал о нашем отделении реабилитации? Оно знаменито!
+[name="Болтливая санитарка"]  Гонки на инвалидных колясках со стрельбой в прошлом году — о небеса, я никогда не видела, чтобы ружья стреляли так быстро, до сих пор подозреваю, что это был Рыцарь-стрелок... правда, молодоват для этого.
+[name="Болтливая санитарка"]  Что за взгляд? Я же говорила, что реабилитация знаменита? У нас там поправляются несколько человек из Базилики!
+[character(name="avg_4036_forcer_1#3$1",name2="avg_npc_368_1#1$1",focus=1)]
+[name="Эзелл"]  Ты только что сказала... что девочка, которую я привёл, недавно переехала в Стевонус?
+[character(name="avg_4036_forcer_1#3$1",name2="avg_npc_368_1#1$1",focus=2)]
+[name="Болтливая санитарка"]  Я её раньше не видела, вот почему. Если она не твоя сестра, то такой маленький ребёнок не мог ведь прибежать из другого пагуса, верно?
+[name="Болтливая санитарка"]  Ну, конечно, есть вероятность, что я просто никогда её не встречала чисто случайно. Но я могу сказать, что такие девочки болеют день за днём... Я видела их слишком много!
+[name="Болтливая санитарка"]  На чём я остановилась? Осмотр в педиатрии? Слушай, на прошлой неделе...
+[character]
+[name="Серьёзная медсестра"]  Опять сплетничаешь с родственниками, Элиза. Врач просит тебя в лабораторию за результатами.
+[character(name="avg_npc_368_1#1$1")]
+[name="Болтливая санитарка"]  Есть—
+[dialog]
+[playsound(key="$rungeneral")]
+[character(fadetime=1)]
+[delay(time=1.5)] 
+[character(name="avg_4036_forcer_1#4$1")]
+[name="Эзелл"]  ......
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[character]
+[delay(time=1)]
+[playMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]
+[character(name="avg_npc_366_1#1$1")]
+[name="Добросовестный врач"]  Ты уверена, что принесла правильный отчёт?
+[character(name="avg_npc_368_1#1$1")]
+[name="Болтливая санитарка"]  Д-да. Что-то не так?
+[character(name="avg_npc_366_1#1$1")]
+[name="Добросовестный врач"]  Я никогда не видел такого странного анализа крови.
+[name="Добросовестный врач"]  Как сделаешь копию, отправь оригинал в кабинет главврача вместе с моей запиской.
+[name="Добросовестный врач"]  Мне нужно зайти в реабилитацию.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="26_g10_laterano_roof",screenadapt="showall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[character(name="avg_npc_365_1#1$1")]
+[name="Латеранский горожанин?"]  Хм, этот санитар направился в кабинет главврача. Что теперь, Патия?
+[character(name="avg_npc_357_1#1$1",blackstart=0.2,blackend=0.7)]
+[name="Патия"]  Выдели двоих, чтобы задержать курьера с отчётом. Не перегибайте. Просто задержите, выиграйте немного времени, и всё.
+[name="Патия"]  А что с тем врачом?
+[character(name="avg_npc_365_1#1$1")]
+[name="Латеранский горожанин?"]  Похоже, он ушёл в реабилитацию. Но не в то крыло, где Сесилия.
+[character(name="avg_npc_357_1#1$1",blackstart=0.2,blackend=0.7)]
+[name="Патия"]  Хм? Подходит. Так экзекутор пока останется в неведении.
+[name="Патия"]  Все остальные, за мной. Отвлечём экзекутора и вытащим Сесилию до того, как сюда доберутся больничные.
+[name="Патия"]  Помните: действуйте быстро, но с Сесилией не грубо.
+[name="Патия"]  Она наша спутница.
+[name="Патия"]  Не заставляйте её нас возненавидеть.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Background(image="bg_black",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$distressed_intro", key="$distressed_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[Subtitle(text="Mamma, why do we need to go so far every time we meet Daddy? It's really dark now...", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="Because... Daddy's not able to come to Lateran City. He can't live with us.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="Why?", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="Because he's different from us.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="Then can't we stay with Daddy?", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="Daddy wouldn't want you to stay with him, Cecelia. You'll understand when you're older...", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="Why...? Does Daddy not like me? Is it because I'm not good enough?\nIf I'm a good girl, can Daddy be with us all the time?", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="Cecelia... you have to trust Daddy. He loves you, even if he can't be by our side.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background]
+[Image(image="26_i01",screenadapt="showall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[name="Сесилия"]  М-м... нн...
+[name="Сесилия"]  Мама...
+[name="Эзелл"]  Ты очнулась!
+[name="Сесилия"]  Кто... Где я...?
+[name="Эзелл"]  Ты в больнице, мисс. Ты упала в обморок на улице, и я привёл тебя сюда, потому что не смог найти твоих родителей.
+[name="Сесилия"]  Больница... это больница?
+[name="Сесилия"]  Нет... вы— вы в форме, мама говорила...
+[name="Сесилия"]  ......
+[name="Эзелл"]  Твоя мама что-то тебе говорила?
+[name="Эзелл"]  (Кстати, когда я впервые её увидел, она ведь пряталась от меня...?)
+[name="Эзелл"]  Всё в порядке, мисс, я могу помочь тебе найти маму. Я хороший.
+[name="Сесилия"]  Вы можете помочь мне найти маму? Ма— маму забрали люди в халатах!
+[name="Эзелл"]  (Это может быть похищение! Поэтому она была там совсем одна?)
+[name="Эзелл"]  Хорошо, маленькая мисс, успокойся. Я экзекутор Нотариальной палаты. Я помогу тебе найти маму. Как её забрали?
+[name="Сесилия"]  Вы из Нотариальной палаты...
+[name="Эзелл"]  Верно, я из Нотариальной палаты. Меня зовут Эзелл. Смотри, вот мой именной значок.
+[name="Сесилия"]  ......
+[name="Сесилия"]  Вы правда поможете мне найти маму?
+[name="Эзелл"]  Конечно. Как тебя зовут?
+[name="Сесилия"]  ...Я Сесилия.
+[name="Сесилия"]  ...Нн...
+[Dialog]
+[Blocker(a=1, r=255, g=255, b=255, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$flashback", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.2, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$flashback", volume=0.4)]
+[Image(image="26_i15",screenadapt="showall",fadetime=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=false)]
+[Delay(time=2)]
+[name="Эзелл"]  А?! Что с... твоим ореолом...?
+[name="Эзелл"]  (Что это значит...? Даже в самом унылом настроении ореолы санктов не тускнеют так.)
+[name="Эзелл"]  (Если только...)
+[name="Эзелл"]  (Но у такого маленького ребёнка ещё не может быть личного оружия. Чем это объяснить...?)
+[name="Сесилия"]  ...Нн-х...
+[name="Эзелл"]  (Нет. Помимо этого...)
+[name="Эзелл"]  Сесилия, как ты себя чувствуешь? Твой ореол...?
+[name="Сесилия"]  Иногда... так бывает... Мама говорит, я больна... скоро пройдёт...
+[name="Эзелл"]  ......
+Эзелл кое-что понял.
+Среди её нынешней боли Сесилия тревожится и о пропавшей матери.
+Но он не чувствует ни её боли, ни тревоги, которые должны передаваться от неё.
+Сесилия... несомненно, санкта.
+Как это возможно?
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Image]
+[Background(image="26_g7_laterano_ward",screenadapt="showall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[character(name="avg_4036_forcer_1#3$1")]
+[name="Эзелл"]  Сесилия, ты...
+[dialog]
+[character]
+[PlaySound(key="$doorknockquite",volume=0.8)] 
+[delay(time=1)]
+[playsound(key="$d_gen_walk_n")]
+[character(name="avg_npc_365_1#1$1",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Сдержанный санитар"]  Ты родственник этой девочки?
+[character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  Можно сказать и так.
+[character(name="avg_npc_365_1#1$1")]
+[name="Сдержанный санитар"]  Идём со мной. У неё несколько особый случай, и врач сказал, что должен поговорить с тобой наедине.
+[character(name="avg_4036_forcer_1#7$1")]
+[name="Эзелл"]  ......
+[name="Эзелл"]  Только что был сильный сквозняк. Я закрою окно, чтобы она не простудилась.
+[character(name="avg_npc_365_1#1$1")]
+[name="Сдержанный санитар"]  Хм? Конечно.
+[character]
+[Dialog]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1)]
+[character(name="avg_4036_forcer_1#8$1")]
+[name="Эзелл"]  Хорошо. Сесилия, просто отдохни, я скоро вернусь.
+[character(name="avg_npc_367_1#1$1")]
+[name="Приветливый санитар"]  Не волнуйся, Сесилия. Мы составим тебе компанию.
+[character(name="avg_4036_forcer_1#9$1")]
+[name="Эзелл"]  ......
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Image]
+[Background(image="26_g10_laterano_roof",screenadapt="showall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  Крыша.
+[name="Эзелл"]  Ты сказал, у Сесилии особый случай. Насколько особый?
+[character(name="avg_npc_365_1#1$1")]
+[name="Сдержанный санитар"]  Ну... мы пока не можем сказать точно. Нужно дождаться диагноза. Врач скоро будет. Потерпи, и мы посмотрим, что он скажет.
+[character(name="avg_4036_forcer_1#6$1")]
+[name="Эзелл"]  Я уже сообщил о ситуации с Сесилией в Нотариальную палату. Мои коллеги уже спешат.
+[playMusic(intro="$nervous_intro", key="$nervous_loop", volume=0.4)]
+[character(name="avg_npc_365_1#1$1")]
+[CameraShake(duration=0.5, ystrength=40, vibrato=30, randomness=50, fadeout=true, block=false)]
+[name="Сдержанный санитар"]  Что?!
+[character(name="avg_4036_forcer_1#6$1")]
+[name="Эзелл"]  Скажи мне, кто ты.
+[character(name="avg_npc_365_1#1$1")]
+[name="Сдержанный санитар"]  Я санитар, разве нет? О чём ты? Врач сейчас придёт.
+[character(name="avg_4036_forcer_1#6$1")]
+[name="Эзелл"]  Разве обычный санитар занервничает, услышав слова «Нотариальная палата»?
+[character(name="avg_npc_365_1#1$1")]
+[name="Сдержанный санитар"]  Значит, меня провели... Мне ведь всего лишь нужно было задержать тебя ненадолго. На твоём месте не стоило бы искать проблем.
+[name="Сдержанный санитар"]  Патия сказала быть помягче с Сесилией... но не с тобой.
+[character(name="avg_4036_forcer_1#2$1")]
+[name="Эзелл"]  «Патия», значит?
+[character(name="avg_npc_365_1#1$1")]
+[name="Сдержанный санитар"]  Тебе лучше забыть это имя.
+[name="Сдержанный санитар"]  Выходите. Дадим нашему человеку из Нотариальной палаты немного передохнуть.
+[Dialog]
+[PlaySound(key="$whistle_long",volume=0.8)] 
+[delay(time=1)]
+[stopmusic(fadetime=2)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[Dialog]
+[Character]
+[Image]
+

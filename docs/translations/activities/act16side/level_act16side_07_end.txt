@@ -1,0 +1,452 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="26_g11_laterano_alley",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$exciting_intro", key="$exciting_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[PlaySound(key="$d_sp_ballista",volume=1.0)]
+[CameraShake(duration=2,xstrength=5,ystrength=3,vibrato=30,randomness=90,fadeout=true,block=false)]
+[Blocker(a=1, r=100, g=100, b=100, fadetime=0.1,block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=false)]
+[delay(time=3)]
+[Character(name="avg_npc_357_1#6$1")]
+[name="Патия"]  Ургх...
+[Character(name="avg_300_phenxi_1#1$1")]
+[name="Фиамметта"]  ......
+[Character(name="avg_300_phenxi_1#8$1")]
+[name="Фиамметта"]  Хватит, Патия.
+[Character(name="avg_npc_357_1#6$1")]
+[name="Патия"]  Это... ещё не конец...
+[Character(name="avg_213_mostma_1#10$2")]
+[name="Мостима"]  Патия, верно?
+[Character(name="avg_213_mostma_1#10$2")]
+[name="Мостима"]  Большинство Рыцарей-стрелков переброшены в деревню посланников. Твоя миссия окончена.
+[Character(name="avg_npc_357_1#2$1")]
+[name="Патия"]  ......
+[dialog]
+[playsound(key="$bodyfalldown2",volume=0.4)]
+[character(fadetime=1,block=true)]
+[delay(time=2)]
+[stopmusic(fadetime=2)]
+[Character(name="avg_213_mostma_1#1$2")]
+[name="Мостима"]  Правда, я не совсем понимаю. Андоэйн ведь знает, кто самый влиятельный человек в Базилике... Зачем весь этот спектакль?
+[Character(name="avg_300_phenxi_1#1$1")]
+[name="Фиамметта"]  Вероятно, он хотел обеспечить себе аудиенцию у Его Святейшества.
+[Character(name="avg_213_mostma_1#4$2")]
+[name="Мостима"]  Хм? Ты всё-таки слушала Лемуэн?
+[Character(name="avg_300_phenxi_1#8$1")]
+[name="Фиамметта"]  Это здесь ни при чём.
+[name="Фиамметта"]  Он волен сводить свои счёты.
+[name="Фиамметта"]  Но это не значит, что я позволю ему уйти.
+[Character(name="avg_213_mostma_1#10$2")]
+[name="Мостима"]  Конечно. Пойдём?
+[Character(name="avg_300_phenxi_1#1$1")]
+[name="Фиамметта"]  Как только устроим Патию.
+[Character(name="avg_213_mostma_1#7$2")]
+[name="Мостима"]  Верно.
+[stopmusic(fadetime=2)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="26_g2_laterano_cathedralhall",screenadapt="showall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=4, block=true)]
+[Delay(time=2)]	
+[playMusic(intro="$ponder_intro", key="$ponder_loop", volume=0.4)]
+[Character(name="avg_npc_356_1#2$1")]
+[name="Папа"]  Как нам встретить это Откровение? Эти таинственные, неописуемые мгновения; эти двусмысленные, ещё не объяснённые порывы; эти необъяснимые, эзотерические предчувствия...
+[name="Папа"]  Куда оно нас приведёт? Какой выбор оно хочет, чтобы мы сделали? Или, возможно, это всего лишь галлюцинация, вызванная усталостью от жизни?
+[name="Папа"]  Но Откровение называется так только потому, что мы добровольно верим в него или нам велели в него верить.
+[name="Папа"]  Можно даже сказать, что если бы мы знали, что оно абсолютно временно, даже если бы разложили его на ледяную объективную логику...
+[name="Папа"]  Увы, человек всё равно прольёт духовный свет на «Откровение».
+[character]
+[name="???"]  Итак, когда эта жестокая реальность обрушивается на нас, трусы могут указывать пальцем на двусмысленность Откровения, а благочестивые — каяться в недостаточном понимании. В любом случае мы можем по крайней мере убедиться, что сами не являемся первопричиной всего.
+[dialog]
+[playsound(key="$d_gen_walk_n")]
+[character(name="avg_npc_351_1#1$1",fadetime=1,block=true)]
+[delay(time=2)]
+[Character(name="avg_npc_356_1#10$1")]
+[name="Папа"]  А, Андоэйн. Я тебя ждал.
+[character(name="avg_npc_351_1#1$1")]
+[name="Андоэйн"]  Ты ничуть не удивлён.
+[Character(name="avg_npc_356_1#10$1")]
+[name="Папа"]  Не скажу, что это результат каких-то особых манипуляций. Величайший урок, который я усвоил в жизни: люди всегда пересекаются, каковы бы ни были их намерения.
+[character(name="avg_npc_351_1#1$1")]
+[name="Андоэйн"]  Но в конце концов у всех нас свои цели.
+[character(name="avg_npc_351_1#1$1")]
+[name="Андоэйн"]  Хранитель, блюститель и исполнитель высшего закона.
+[name="Андоэйн"]  Одиннадцатый, принявший имя Ивангелиста, святой покровитель Жертвенности и Единства, стоящий во главе Латеранской курии как Апостол, Его Святейшество Папа.
+[Character(name="avg_npc_356_1#1$1")]
+[name="Ивангелиста XI"]  Зачем перечислять все эти титулы, в которые ты не веришь?
+[Character(name="avg_npc_356_1#1$1")]
+[name="Ивангелиста XI"]  Девочка не останется в твоих руках.
+[character(name="avg_npc_351_1#1$1")]
+[name="Андоэйн"]  Она ещё молода. Ей ещё многое предстоит пережить.
+[Character(name="avg_npc_356_1#2$1")]
+[name="Ивангелиста XI"]  А мы стары. Настолько стары, что знаем толк в заговорах, политических интригах и внутренних распрях.
+[character(name="avg_npc_351_1#1$1")]
+[name="Андоэйн"]  Что ты теперь сделаешь? Используешь на ней этот прекрасный дар, который готовил десятилетиями?
+[Character(name="avg_npc_356_1#2$1")]
+[name="Ивангелиста XI"]  Я не настолько глуп, чтобы вставать на пути у маленькой девочки.
+[character(name="avg_npc_351_1#1$1")]
+[name="Андоэйн"]  Даже если она вызвала некое «чудо»?
+[Character(name="avg_npc_356_1#1$1")]
+[name="Ивангелиста XI"]  Нет, это чудо принадлежит Латерано. Только Латерано. Божья благодать снизошла на нас. И больше ничего.
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Background(image="26_g3_laterano_cathedralballroom",screenadapt="showall")]
+[Delay(time=1)]
+[playsound(key="$d_gen_walk_n")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="avg_npc_356_1#10$1")]
+[name="Ивангелиста XI"]  Ты любишь историю? Я люблю историю. Чтобы история стала историей, обычно нужна отправная точка, а когда вводится некая переменная, чтобы взболтать воду и создать рябь, — эта рябь и есть история.
+[name="Ивангелиста XI"]  А что тогда с предметом, который изначально бросили в воду? Возможно, истории до него нет дела.
+[name="Ивангелиста XI"]  И мне тоже.
+[name="Ивангелиста XI"]  Девочка по имени Сесилия пойдёт куда захочет и будет делать что захочет. Когда-нибудь в будущем имя Сесилия, возможно, станет известно повсюду — а может, навсегда останется в безвестности.
+[name="Ивангелиста XI"]  Но это не имеет отношения ни к тебе, ни ко мне.
+[Character(name="avg_npc_356_1#1$1")]
+[name="Ивангелиста XI"]  Это не имеет отношения ни к одному из нас. Мы ведь понимаем друг друга в этом, не так ли?
+[character(name="avg_npc_351_1#5$1")]
+[name="Андоэйн"]  Ты говоришь так, будто добрый дедушка провожает внучку.
+[name="Андоэйн"]  Это не более чем получение того, что ты ищешь. Теперь ты можешь объяснить это чудо. В обмен Сесилия получила право покинуть это место.
+[character(name="avg_npc_351_1#5$1")]
+[name="Андоэйн"]  Это даже нельзя назвать сделкой. У неё никогда не было права выбирать.
+[Character(name="avg_npc_356_1#1$1")]
+[name="Ивангелиста XI"]  Нет, я никогда не хотел ничего с ней делать. Латерано стоит тысячелетиями и не должно и не будет колебаться из-за какой-то девочки со смешанной кровью.
+[character(name="avg_npc_351_1#5$1")]
+[name="Андоэйн"]  Я лишь надеюсь, что апостолы до и после тебя думают так же, и что те вычеркнутые имена были стёрты не напрасно.
+[Character(name="avg_npc_356_1#1$1")]
+[name="Ивангелиста XI"]  Мы не можем просить слишком многого. Грехи всегда останутся грехами. Только время может их изгладить.
+[character(name="avg_npc_351_1#6$1")]
+[name="Андоэйн"]  И оно изглаживает их до того, что никто уже не помнит, что это когда-то были грехи.
+[Character(name="avg_npc_356_1#2$1")]
+[name="Ивангелиста XI"]  Я не могу винить осторожность наших предков. Однако я не стану и принимать эти грехи, чтобы их скрыть.
+[character(name="avg_npc_351_1#6$1")]
+[name="Андоэйн"]  Пока наше взаимопонимание сохраняется, я прав?
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Background(image="26_g4_laterano_cathedralliving",screenadapt="showall")]
+[Delay(time=1)]
+[playsound(key="$d_gen_walk_n")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="avg_npc_356_1#9$1")]
+[name="Ивангелиста XI"]  Хм... как я и говорил, стареть очень скучно. Из-за всего, что мы пережили в прошлом, мы всегда боимся и сомневаемся почти во всём.
+[Character(name="avg_npc_356_1#9$1")]
+[name="Ивангелиста XI"]  У стариков нет роскоши «возможности», Андоэйн. У нас нет выбора, кроме как продолжать идти по уже проложенному пути.
+[character(name="avg_npc_351_1#1$1")]
+[name="Андоэйн"]  По уже проложенному пути...
+[Character(name="avg_npc_356_1#10$1")]
+[name="Ивангелиста XI"]  Это касается и тебя. Я знаю о твоём пути.
+[character(name="avg_npc_351_1#1$1")]
+[name="Андоэйн"]  Мой путь...
+[character(name="avg_npc_351_1#2$1")]
+[name="Андоэйн"]  Верно, я когда-то странствовал... и слышал чистейшие молитвы и самые злобные проклятия.
+[name="Андоэйн"]  Я входил в роскошные дворцы и вытаскивал ботинки из кровавых пятен.
+[name="Андоэйн"]  Я видел, как бесстыдные грешники молили о пощаде, и закрывал простейшие гробы с невинными детьми.
+[name="Андоэйн"]  Всё было всегда одинаково. Их крики всегда стихали, их слёзы всегда высыхали, а я... я всегда стоял рядом, пытаясь их утешить.
+[name="Андоэйн"]  Я говорил им, что спасение придёт, если мы будем верить.
+[character(name="avg_npc_351_1#1$1")]
+[name="Андоэйн"]  Но нет, ничего не происходило. Даже мимолётного взгляда.
+[character(name="avg_npc_351_1#1$1")]
+[name="Андоэйн"]  Святой город Латерано выдержал все бури, что обрушивались на него. Откуда святому, сидящему в мягком кресле, и санктам, умеющим лишь петь хвалу собственному достоинству, знать, что за пределами этих земель существует нужда?
+[character(name="avg_npc_351_1#1$1")]
+[name="Андоэйн"]  Все безнадёжные покаяния, увядшие утешения и оглушительная тишина.
+[character(name="avg_npc_351_1#5$1")]
+[name="Андоэйн"]  Знаешь, как тяжело тишина давит на моё сердце?
+[character(name="avg_npc_351_1#5$1")]
+[name="Андоэйн"]  Я ищу лишь ответ.
+[character(name="avg_npc_351_1#5$1")]
+[name="Андоэйн"]  Мы никогда не обретём спасение, верно?
+[Character(name="avg_npc_356_1#2$1")]
+[name="Ивангелиста XI"]  «Спасение». Я часто слышу это слово от верующих, будто некое непостижимое снисхождение, будто ковчег, который спасёт всех тонущих.
+[Character(name="avg_npc_356_1#6$1")]
+[name="Ивангелиста XI"]  Взгляни на наш великий и славный Латеранский город. Он так роскошен и великолепен, торжественен и изыскан, и в его воздухе вечно витает аромат ванили и сахара.
+[Character(name="avg_npc_356_1#2$1")]
+[name="Ивангелиста XI"]  Всё это — награда за соблюдение законов. Всё это — доказательство нашего спасения.
+[Character(name="avg_npc_356_1#8$1")]
+[name="Ивангелиста XI"]  И всё же этот рай — рай лишь благодаря суровости пустошей за его пределами.
+[character(name="avg_npc_351_1#5$1")]
+[name="Андоэйн"]  Мы могли бы стать звездой в бесплодных землях, факелом в холодной ночи!
+[name="Андоэйн"]  Не смей говорить, что я ошибаюсь! Латерано — не какое-то древнее понятие, витающее лишь в писаниях! Оно стоит прямо здесь и сейчас! Латерано может спасти всех!
+[Character(name="avg_npc_356_1#3$1")]
+[name="Ивангелиста XI"]  Оно не может.
+[character(name="avg_npc_351_1#4$1")]
+[name="Андоэйн"]  И почему же?
+[Character(name="avg_npc_356_1#3$1")]
+[name="Ивангелиста XI"]  Потому что мы — только «мы». Потому что мы санкты Латерано.
+[name="Ивангелиста XI"]  А «они» — не «мы». «Они». Они скрывают, они разочаровываются, они смиряются, они отчаиваются, они борются и ненавидят.
+[name="Ивангелиста XI"]  Они сами лепят и создают своих врагов. Пожирающего людей монстра похоти и позора, скрывающего в сердце пламя уничтожения.
+[name="Ивангелиста XI"]  Почему, по-твоему, эти земли видели бесчисленные династии и народы, исчезавшие в пламени войны, а чудотворное Латерано выдержало испытание временем?
+[Character(name="avg_npc_356_1#3$1")]
+[name="Ивангелиста XI"]  Андоэйн, они и есть Инферно.
+[Character(name="avg_npc_356_1#3$1")]
+[name="Ивангелиста XI"]  А ты выбрал покинуть «нас». Ты оставил добродетели, что сформировали нас, из упрямой веры в то, что твоя вода сможет погасить пламя Инферно, а твоя свеча — осветить ночь.
+[Character(name="avg_npc_356_1#3$1")]
+[name="Ивангелиста XI"]  Зачем искать мой ответ? Ты сам давно выбрал отчаяние.
+[character(name="avg_npc_351_1#1$1")]
+[name="Андоэйн"]  Трижды я посещал Латерано. Всю оставшуюся жизнь я скитался по землям за его пределами.
+[character(name="avg_npc_351_1#1$1")]
+[name="Андоэйн"]  Я встречал многих мужчин и женщин, и мне не нужен латеранский Папа, чтобы рассказывать, насколько тёмными могут быть их сердца. Но в них есть и луч света. Сияющий, ослепительный свет, который я никогда не забуду.
+[character(name="avg_npc_351_1#2$1")]
+[name="Андоэйн"]  Который я никогда не забуду.
+[character(name="avg_npc_351_1#1$1")]
+[name="Андоэйн"]  Этот свет зажёг меня. Возможно, огонь обречён погаснуть в тот же миг, как загорится, но я уже никогда не смогу вернуться в вечно сияющее Латерано.
+[character(name="avg_npc_351_1#1$1")]
+[name="Андоэйн"]  И всё же это вечное сияние холодно и далеко. Свет Латерано озаряет лишь избранных, а его мощь существует лишь для того, чтобы проецировать образ выдуманной славы.
+[character(name="avg_npc_351_1#5$1")]
+[name="Андоэйн"]  В таком случае я лучше буду факелом, что горит у ног тех, кто замерзает насмерть.
+[character(name="avg_npc_351_1#5$1")]
+[name="Андоэйн"]  Даже если его пламя скоро погаснет.
+[Character(name="avg_npc_356_1#7$1")]
+[name="Ивангелиста XI"]  Андоэйн, пламя обречено гаснуть. Ты хочешь превратить этот вечный свет в пламя, и однажды пламя встретит свою судьбу. Когда это случится, света больше не будет — даже холодного и далёкого.
+[Character(name="avg_npc_356_1#7$1")]
+[name="Ивангелиста XI"]  Если ты разобьёшь две луны в небе, те, кто борется в холодной ночи, будут делать это в темноте. Им останется лишь закрыть глаза. Свет в конечном счёте станет фантазией, ложью мечты. Назовёшь ли ты вечную ночь милостью?
+[Character(name="avg_npc_356_1#7$1")]
+[name="Ивангелиста XI"]  Ты презираешь малые размеры этого рая.
+[Character(name="avg_npc_356_1#7$1")]
+[name="Ивангелиста XI"]  Но знаешь ли ты, как трудно маленькому раю удержаться на этих землях?
+[Character(name="avg_npc_356_1#7$1")]
+[name="Ивангелиста XI"]  Ты презираешь его малые размеры, но думал ли ты, что есть те, кто пытается жить честно? Какое право ты имеешь превращать этот рай в растопку для своего пожара, которому суждено погаснуть?
+[Character(name="avg_npc_356_1#7$1")]
+[name="Ивангелиста XI"]  Этот мир враждебен красоте. Знаешь ли ты, сколько латеранцам, бесчисленным латеранцам, поколениям латеранцев пришлось пожертвовать, чтобы эта красота сохранилась навсегда?
+[Character(name="avg_npc_356_1#7$1")]
+[name="Ивангелиста XI"]  Андоэйн, кто ты такой, чтобы так легко отрицать всё это парой пустых слов?
+[character(name="avg_npc_351_1#5$1")]
+[name="Андоэйн"]  Нелепо.
+[character(name="avg_npc_351_1#5$1")]
+[name="Андоэйн"]  В Латерано есть те, кто пытается жить честно, но разве от этого жизни тех, кто снаружи, становятся менее реальными?!
+[character(name="avg_npc_351_1#1$1")]
+[name="Андоэйн"]  Они хранят надежду несмотря на тяготы, они следуют писаниям и законам, они верят, что могут изменить свою жизнь, и ждут награды за свой тяжкий труд.
+[character(name="avg_npc_351_1#2$1")]
+[name="Андоэйн"]  Миссис Баэлен из лавки каменной соли и мелочей, дьякон Ланди из Часовни Приливов, малышка Сагре, что привязывает верёвки к их колоколам...
+[character(name="avg_npc_351_1#5$1")]
+[name="Андоэйн"]  Скажи, что не так с их верой, с их надеждой?
+[character(name="avg_npc_351_1#5$1")]
+[name="Андоэйн"]  Скажи мне, о великий и славный Апостол, Папа Ивангелиста XI, великий защитник нашего рая и хранитель истории.
+[character(name="avg_npc_351_1#5$1")]
+[name="Андоэйн"]  Почему Рокамареа заслужила разрушение?
+[character]
+[dialog]
+Ответы.
+Вопросы.
+Значит, вот ответ, который я искал.
+Значит, вот вопрос, который я хотел задать.
+......
+[PlaySound(key="$d_avg_gunload", volume=0.9)]
+Что-то сорвалось.
+Что-то, что когда-то связывало меня... так долго.
+Что-то ревёт... бьётся.
+И всё же я чувствую лишь покой.
+Словно я купаюсь в солёном солнечном свете.
+[dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Character]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Background]
+[PlaySound(key="$d_avg_gunshot", volume=0.9)]
+[Image(image="26_i10",xScale=1.4, yScale=1.4,x=-400,y=-200)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[CameraShake(duration=0.4, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Image(image="26_i10",xScale=1.6, yScale=1.6,y=300,x=400)]
+[PlaySound(key="$d_avg_gunsingle", volume=0.9)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=false)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Blocker(a=1,r=0, g=0, b=0, fadetime=0.5, block=true)]
+Выстрелы раздались почти одновременно.
+[dialog]
+[Image(image="26_i10",xScale=0.9, yScale=0.9,x=-30)]
+[ImageTween(xScaleTo=0.8, yScaleTo=0.8, xTo=0,duration=40,block=false)]
+[Blocker(a=0,r=0, g=0, b=0, fadetime=1, block=true)]
+Закон вписан в плоть и кровь каждого санкты.
+И нарушивший его должен заплатить цену.
+Я знал это.
+Под моими ногами бездонная пропасть.
+Я уже сделал этот шаг.
+[dialog]
+[Background]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[PlaySound(key="$d_sp_ballista",volume=1.0)]
+[CameraShake(duration=2,xstrength=5,ystrength=3,vibrato=30,randomness=90,fadeout=true,block=false)]
+[Blocker(a=1, r=100, g=100, b=100, fadetime=0.1,block=true)]
+[image]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=false)]
+[playsound(key="$d_avg_rockfall")]
+[delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[playsound(key="$bodyfalldown2",volume=0.4)]
+[Background(image="26_g4_laterano_cathedralliving",screenadapt="showall")]
+Огромная сила вбивает меня в стену, резной рельеф впивается в кости, а статуя позади меня рассыпается на землю.
+Несомненно, это была сила личного оружия.
+Хотя тело Ивангелисты XI старо и немощно, он гораздо сильнее, чем кажется.
+Однако...
+[Blocker(a=0.3, r=1, g=1, b=1, fadetime=1.5, block=false)]
+Я изо всех сил стараюсь открыть глаза и разглядеть его фигуру в дыму и пыли.
+[dialog]
+[Character(name="avg_npc_356_1#4$1",fadetime=1)]
+[delay(time=1)]
+Старик всё ещё стоит посреди Базилики, но на его лице больше нет улыбки.
+Он выглядит ещё старше, чем когда я вошёл сюда.
+Но ореол над его головой сияет так же ярко, как прежде—
+«Закон в нашей плоти и крови. Болезненная цена, которую нужно заплатить.»
+Цена...?
+[dialog]
+[delay(time=1)]
+Тогда я понял, каков здесь настоящий вопрос.
+Ореол над моей головой не потускнел сильнее, чем прежде.
+[Subtitle]
+[Character]
+[Image]
+[dialog]
+[playsound(key="$d_gen_walk_n")]
+[Blocker(a=0, fadetime=2, block=true)]
+[delay(time=1)]
+[Character(name="avg_npc_356_1#4$1")]
+[name="Ивангелиста XI"]  Понятно.
+[name="Ивангелиста XI"]  И ты, и я вышли из этого невредимыми. Какой сюрприз. Хотя это достойно празднования.
+[character(name="avg_npc_351_1#5$1")]
+[name="Андоэйн"]  Я был готов заплатить цену.
+[Character(name="avg_npc_356_1#2$1")]
+[name="Ивангелиста XI"]  Ты набожный последователь, Андоэйн. Возможно, потому что ты не родился в Латерано.
+[name="Ивангелиста XI"]  В Латерано мы не верим в свою веру, не так ли? Мы живём как часть самой веры.
+[name="Ивангелиста XI"]  Мы, санкты, стали её пленниками с того самого момента, как засияли ореолы над нашими головами.
+[character(name="avg_npc_351_1#3$1")]
+[name="Андоэйн"]  Она...? Что именно представляет собой этот закон, в который верим мы... санкты?
+[character(name="avg_npc_351_1#3$1")]
+[name="Андоэйн"]  Что именно... значит пасть...?
+[Character(name="avg_npc_356_1#1$1")]
+[name="Ивангелиста XI"]  На протяжении долгой истории Латерано каждый апостол имел право толковать Заповеди и выводить из них новые правила и указы, даже ставя их выше всех остальных.
+[Character(name="avg_npc_356_1#1$1")]
+[name="Ивангелиста XI"]  Латерано построено на этом законе.
+[name="Ивангелиста XI"]  Все санкты знают: нарушишь правила, Заповеди или законы — и должен заплатить цену.
+[name="Ивангелиста XI"]  Падшие санкты больше не связаны со всеми остальными санктами. Их личное оружие отвергает их.
+[name="Ивангелиста XI"]  Падшие санкты больше не санкты.
+[character(name="avg_npc_351_1#1$1")]
+[name="Андоэйн"]  Что «есть» санкта?
+[Character(name="avg_npc_356_1#1$1")]
+[name="Ивангелиста XI"]  Санкта не может направить своё оружие на другого санкту. Это Заповедь и одновременно наш инстинкт, словно человек не может заставить себя шагнуть с края обрыва.
+[Character(name="avg_npc_356_1#9$1")]
+[name="Ивангелиста XI"]  Конечно, есть те, кто может, и, как мне кажется, ты более чем заслужил право говорить об этом.
+[character(name="avg_npc_351_1#6$1")]
+[name="Андоэйн"]  ......
+[character(name="avg_npc_351_1#6$1")]
+[name="Андоэйн"]  Чем я отличаюсь от неё?
+[Character(name="avg_npc_356_1#1$1")]
+[name="Ивангелиста XI"]  Я сказал, что Заповеди — инстинкт, и сказал, что Заповеди толкуются. Уверен, человек твоего ума понимает, что эти утверждения взаимоисключающи.
+[character(name="avg_npc_351_1#6$1")]
+[name="Андоэйн"]  Если закон неизменен, то «толкования», добавлявшиеся со временем на протяжении нашей постоянно меняющейся истории, никогда не могли быть «инстинктом».
+[Character(name="avg_npc_356_1#2$1")]
+[name="Ивангелиста XI"]  Верно, но ты подвергаешь сомнению не ту предпосылку. Закон, естественно, неизменен... но наше «толкование» не настолько «постоянно меняется», как тебе кажется.
+[Character(name="avg_npc_356_1#1$1")]
+[name="Ивангелиста XI"]  Толкование — не случайность, Андоэйн. Понимаешь?
+[character(name="avg_npc_351_1#1$1")]
+[name="Андоэйн"]  Ты сказал: «у стариков нет роскоши возможности».
+[Character(name="avg_npc_356_1#1$1")]
+[name="Ивангелиста XI"]  Закон гораздо старше нас обоих.
+[Character(name="avg_npc_356_1#1$1")]
+[name="Ивангелиста XI"]  Апостол не толкует закон. Закон толкует себя сам. Почему, по-твоему, закон на это способен?
+[Character(name="avg_npc_356_1#1$1")]
+[name="Ивангелиста XI"]  Взгляни на это—О, прошу прощения. Я устроил здесь такой беспорядок—эти строения, статуи, витражи, изысканные купола и фрески вокруг нас.
+[name="Ивангелиста XI"]  Похоже ли это на то, что они создали для нас некую иллюзию?
+[Character(name="avg_npc_356_1#8$1")]
+[name="Ивангелиста XI"]  Помнишь «Откровение»?
+[character(name="avg_npc_351_1#1$1")]
+[name="Андоэйн"]  «Если бы мы знали, что оно абсолютно временно, даже если бы разложили его на ледяную объективную логику...»
+[Character(name="avg_npc_356_1#1$1")]
+[name="Ивангелиста XI"]  «Увы, человек всё равно прольёт на него духовный свет.»
+[Character(name="avg_npc_356_1#8$1")]
+[name="Ивангелиста XI"]  ......
+[Character(name="avg_npc_356_1#2$1")]
+[name="Ивангелиста XI"]  Истинный закон всегда был только один.
+[Character(name="avg_npc_356_1#1$1")]
+[name="Ивангелиста XI"]  —Мы должны продолжать своё существование.
+[character(name="avg_npc_351_1#6$1")]
+[name="Андоэйн"]  Кто «мы»?
+[dialog]
+[Character(name="avg_npc_356_1#1$1")]
+[delay(time=1)]
+[Character(name="avg_npc_356_1#2$1")]
+[delay(time=2)]
+[Character(name="avg_npc_356_1#1$1")]
+[name="Ивангелиста XI"]  Следуй за мной.
+[dialog]
+[Character(fadetime=1)]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[PlaySound(key="$d_avg_footstep_stonestep", volume=0.6)]
+[delay(time=1)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=4, block=true)]
+[PlaySound(key="$d_avg_gateopen", volume=1)]
+[Image(image="26_i11",xScale=1.3, yScale=1.3,y=-200)]
+[ImageTween(xScaleTo=0.8, yScaleTo=0.8, yTo=0,duration=60,block=false)]
+[Blocker(a=0.4, fadetime=1, block=true)]
+[Delay(time=1)]
+[Subtitle(text="I follow the old man into the depths.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="Everyone knows that the saints of old are buried under the Basilica.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="They are the most knowledgeable and outstanding men and women in Laterano's long history. Their brilliant marble statues have no eyes, rendering them blind to those who pass by.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle]
+[PlaySound(key="$d_avg_footstep_stonestep", volume=0.6)]
+[delay(time=1)]
+[Subtitle(text="We head down.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="Stela recounting the achievements of the past popes line our path.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="Among them were the conceited, the noble, and perhaps even the crazed, but not a single one of them ever allowed Laterano to be besmirched. Now, they stand here in silence.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Subtitle]
+[PlaySound(key="$d_avg_footstep_stonestep", volume=0.6)]
+[delay(time=1)]
+[Subtitle(text="We head down.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="This is where the oldest of saints lie.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="They were the ones who plucked the Sankta out of chaos. They were the embodiment of all the virtues of mankind. All those who came after merely imitated them. The nameplates on which their miracles are described are dim and lightless.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle]
+[PlaySound(key="$d_avg_footstep_stonestep", volume=0.6)]
+[delay(time=1)]
+[PlaySound(key="$factory_low_drone",channel="bgs",crossfade=1,volume=0.8)]
+[Subtitle(text="We head down.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="I do not know where I am.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="For as far as my eyes can see, nothing here has never been mentioned in any texts or literature. I cannot understand any of this.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="This should not be part of Laterano.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="A low humming sound fills the entire space around us.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="Strangely, I find myself flustered by all this.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="It is not the answer that I sought. It is not something man is capable of establishing or interpreting...", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="It is not something that interpretations, analyses, debates, or reforms could influence...", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="It is not a matter of whether or not you believe in It, why you believe in It, or how you believe in It...", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="After all, this is an undisputable existence.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="In such a manner...", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="It exists.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle]
+[image]
+[StopSound(channel="bgs", fadetime=2)]
+[delay(time=1)]
+[Subtitle(text="What is Laterano?", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="What are Sankta?", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="I see.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="We are us only because—", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="It links us all together.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="It molds us.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="It is the criterion upon which all things are based.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle]
+[delay(time=1)]
+[Character(name="avg_npc_356_1#2$1")]
+[name="Ивангелиста XI"]  Путь, по которому идём ты и я, вымощен законом.
+[name="Ивангелиста XI"]  Дороги, которыми мы прошли, ведут к одной цели.
+[name="Ивангелиста XI"]  Он позволяет нам продолжать идти вперёд.
+[name="Ивангелиста XI"]  Это путь, который Он счёл верным.
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[Dialog]
+[Character]
+[Image]
+

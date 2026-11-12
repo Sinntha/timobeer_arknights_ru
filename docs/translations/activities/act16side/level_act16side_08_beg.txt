@@ -1,0 +1,371 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[playMusic(intro="$drift_intro", key="$drift_loop", volume=0.6)]
+[Delay(time=1)]
+[Subtitle(text="It was a small Iberian town, one that you can't even find on a map or in history books.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="When people still lived there, it was called Rocamarea.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="The Bishop of Rocamarea raised a young Sankta. A Sankta... growing up here, learning here, and enjoying life to the fullest.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="This was a humble and barren place, but well suited for the asceticism of a pious life.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="Except after the Profound Silence, life in Iberia was always fragile, no matter how hard people worked.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="One plague, one famine, or one premeditated infiltration was all it took to bring everything crashing down.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="To save the hometown that, at the same time, was not his hometown, the Sankta arrived in the holy city of Laterano to ask for any amount of support.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="The answer he received was simple: You are one of us, but they are not.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="When the Sankta returned to Iberia, that 'hometown' had disappeared.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="Everything had been completely smoothed over, erased, as if it never existed at all.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="Like a grain of sand disappearing into the desert, or a drop of water dissolving into the tide.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="After a long journey, the Sankta returned to Laterano an emaciated, lost soul.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="He went to the chapel to seek a canonized bishop, in search of answers or guidance.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="But even the canonist could only remain silent in the face of such great doubt.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="On the pew he sat, remaining there from dawn to dusk.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="Fiammetta, that was the first time I met Andoain.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle]
+[stopmusic(fadetime=3)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="26_g4_laterano_cathedralliving",screenadapt="showall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Delay(time=2)]	
+[playMusic(intro="$ponder_intro", key="$ponder_loop", volume=0.6)]
+[Character(name="avg_npc_356_1#2$1",fadetime=1)]
+[delay(time=1)]
+[name="Папа"]  Вздох...
+[Character(name="avg_npc_356_1#6$1")]
+[name="Папа"]  Ладно, забудь. Я сам заплачу. Ремонт здесь стоит слишком дорого.
+[Character(name="avg_npc_356_1#6$1")]
+[name="Папа"]  Придётся урезать послеполуденный чай и сладости.
+[dialog]
+[character]
+[playsound(key="$rungeneral")]
+[character(name="avg_npc_358_1#1$1",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Апостольский рыцарь"]  Ваше Святейшество! Я слышал звуки боя из Базилики! Вы в порядке?
+[character(name="avg_npc_358_1#1$1")]
+[name="Апостольский рыцарь"]  Что... На вас напали еретики?! Простите! Я не справился со своими обязанностями!
+[Character(name="avg_npc_356_1#10$1")]
+[name="Папа"]  Не волнуйся, Паоларио. Ты забыл, кто победил на последнем турнире по армрестлингу в Базилике?
+[character(name="avg_npc_358_1#1$1")]
+[name="Апостольский рыцарь"]  Вы.
+[Character(name="avg_npc_356_1#10$1")]
+[name="Папа"]  Я просто немного размял запястье и в итоге устроил небольшую аварию.
+[Character(name="avg_npc_356_1#1$1")]
+[name="Папа"]  Волнения в городе уже утихли.
+[character(name="avg_npc_358_1#1$1")]
+[name="Апостольский рыцарь"]  Да, они рассеялись. Я даже не успел допросить—
+[dialog]
+[character]
+[playsound(key="$doorknockquite")]
+[delay(time=1)]
+[name="???"]  Прошу прощения, можно войти?
+[character(name="avg_npc_358_1#1$1")]
+[name="Апостольский рыцарь"]  Кхм, прошу прощения. Ваше Святейшество, я выставляю себя дураком.
+[name="Апостольский рыцарь"]  Я хотел сказать, те, кого вы просили, здесь.
+[Character(name="avg_npc_356_1#10$1")]
+[name="Папа"]  Входите, дети мои.
+[dialog]
+[character]
+[playsound(key="$d_gen_walk_n")]
+[character(name="avg_4036_forcer_1#1$1",name2="avg_npc_352_1#1$1",fadetime=1,block=true)]
+[delay(time=2)]
+[character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  Приветствую, Ваше Святейшество...
+[character(name="avg_npc_352_1#1$1")]
+[name="Сесилия"]  Добрый день, Ваше Святейшество. Я Сесилия.
+[Character(name="avg_npc_356_1#10$1")]
+[name="Папа"]  А, добро пожаловать. Простите за беспорядок.
+[Character(name="avg_npc_356_1#1$1")]
+[name="Папа"]  Что до вас двоих...
+[Character(name="avg_npc_356_1#10$1")]
+[name="Папа"]  Какие сладости вы любите с чаем?
+[dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[character]
+[delay(time=1)]
+[dialog]
+[Background(image="26_g4_laterano_cathedralliving",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[playMusic(intro="$drift_intro", key="$drift_loop", volume=0.6)]
+[character(name="avg_npc_352_1#2$1")]
+[name="Сесилия"]  Вам... нужно, чтобы я что-нибудь приготовила?
+[Character(name="avg_npc_356_1#8$1")]
+[name="Папа"]  Хм, дай подумать...
+[Character(name="avg_npc_356_1#10$1")]
+[name="Папа"]  Может, добавить несколько кубиков сахара в твою чашку?
+[Character(name="avg_npc_356_1#9$1")]
+[name="Папа"]  Эзелл, тебе, пожалуй, стоит добавить побольше. Сладость успокоит твои нервы.
+[character(name="avg_4036_forcer_1#3$1")]
+[name="Эзелл"]  А! Д-да...
+[character(name="avg_npc_352_1#12$1")]
+[name="Сесилия"]  Ваше Святейшество, если я... захочу покинуть Латерано, вы меня отпустите?
+[Character(name="avg_npc_356_1#9$1")]
+[name="Папа"]  Если я скажу нет, ты послушаешься?
+[character(name="avg_npc_352_1#9$1")]
+[name="Сесилия"]  Наверное, нет.
+[Character(name="avg_npc_356_1#10$1")]
+[name="Папа"]  Тогда иди.
+[character(name="avg_4036_forcer_1#3$1")]
+[name="Эзелл"]  ...Ваше Святейшество?
+[Character(name="avg_npc_356_1#10$1")]
+[name="Папа"]  Я всего лишь бедный старик, чьё величайшее желание — провести остаток жизни в мягком кресле-качалке. Где уж мне найти силы заниматься планами путешествия маленькой девочки?
+[character(name="avg_4036_forcer_1#9$1")]
+[name="Эзелл"]  Но Сесилия...
+[Character(name="avg_npc_356_1#1$1")]
+[name="Папа"]  Что Сесилия? Ты всё ещё думаешь, что она какой-то гибрид ангела и дьявола, святой, который принесёт Откровение?
+[Character(name="avg_npc_356_1#10$1")]
+[name="Папа"]  Сесилия — просто маленькая девочка, которая хочет выйти наружу и увидеть мир, разве нет?
+[character(name="avg_4036_forcer_1#5$1")]
+[name="Эзелл"]  ......
+[Character(name="avg_npc_356_1#10$1")]
+[name="Папа"]  Ты всё ещё носишь защитное ружьё своей мамы, верно?
+[character(name="avg_npc_352_1#5$1")]
+[name="Сесилия"]  Ах, простите! Мне оставить его мистеру Эзеллу?
+[character(name="avg_npc_352_1#1$1")]
+[name="Сесилия"]  Но...
+[Character(name="avg_npc_356_1#10$1")]
+[name="Папа"]  Всё в порядке, дитя моё.
+[Character(name="avg_npc_356_1#10$1")]
+[name="Папа"]  Получение личного оружия — торжественное дело. Оно должно требовать пышной церемонии, присутствия опекуна, одобрения наставника и кучи хлопотных бумаг...
+[Character(name="avg_npc_356_1#10$1")]
+[name="Папа"]  Но ты ещё даже не достигла возраста, чтобы получить защитное ружьё. Так что просто тихо забери его с собой.
+[character(name="avg_npc_352_1#5$1")]
+[name="Сесилия"]  Это правда можно?
+[Character(name="avg_npc_356_1#10$1")]
+[name="Папа"]  Я бы не осмелился назвать это моим даром тебе. Каждое ружьё — ценное достояние Латерано.
+[Character(name="avg_npc_356_1#10$1")]
+[name="Папа"]  Но если это единственная память, которая осталась у ребёнка от матери, уверен, никто не станет возражать.
+[Character(name="avg_npc_356_1#10$1")]
+[name="Папа"]  Забери его с собой, дитя моё. Возможно, у тебя пока не хватит сил нажать на курок и одолеть плохого человека... но оно всегда будет напоминать тебе, что куда бы ты ни пошла, твой путь начался в Латерано.
+[character(name="avg_npc_352_1#10$1")]
+[name="Сесилия"]  ...Хорошо, спасибо, Ваше Святейшество.
+[Character(name="avg_npc_356_1#10$1")]
+[name="Папа"]  Эзелл, иди с ней. Считай это своей долгосрочной полевой миссией.
+[Character(name="avg_npc_356_1#10$1")]
+[name="Папа"]  Только не забывай иногда заглядывать.
+[character(name="avg_4036_forcer_1#5$1")]
+[name="Эзелл"]  ......
+[character(name="avg_4036_forcer_1#5$1")]
+[name="Эзелл"]  Я... правда имею на это право?
+[Character(name="avg_npc_356_1#10$1")]
+[name="Папа"]  Конечно имеешь. Разве не ты сделал этот выбор?
+[character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  Я сделаю всё, что в моих силах, чтобы выполнить эту миссию.
+[Character(name="avg_npc_356_1#9$1")]
+[name="Папа"]  Хорошо заботься о Сесилии.
+[Character(name="avg_npc_356_1#9$1")]
+[name="Папа"]  Ладно, теперь идите. Время не ждёт. Когда достигнешь моего возраста, будешь думать только о следующем сне.
+[character(name="avg_npc_352_1#10$1")]
+[name="Сесилия"]  Мистер Папа...
+[character(name="avg_npc_352_1#10$1")]
+[name="Сесилия"]  Я обещаю идти этим путём до самого конца.
+[Character(name="avg_npc_356_1#9$1")]
+[name="Папа"]  О?
+[Character(name="avg_npc_356_1#2$1")]
+[name="Папа"]  В таком случае я буду за тебя молиться.
+[dialog]
+[character(name="avg_4036_forcer_1#1$1",name2="avg_npc_352_1#1$1")]
+[delay(time=0.51)]
+[playsound(key="$d_gen_walk_n")]
+[character(fadetime=1,block=true)]
+[delay(time=3)]
+[character(name="avg_npc_361_1#1$1",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Веллив"]  Ваше Святейшество, вы довольны таким исходом?
+[Character(name="avg_npc_356_1#10$1")]
+[name="Папа"]  Мне довелось насладиться сладостями с ними. Этого мне достаточно.
+[character(name="avg_npc_361_1#1$1")]
+[name="Веллив"]  Этот человек ушёл, как вы и велели.
+[Character(name="avg_npc_356_1#10$1")]
+[name="Папа"]  Может, стоило задержать его подольше? Возможно, кусочек шоколада поднял бы ему настроение?
+[character(name="avg_npc_361_1#7$1")]
+[name="Веллив"]  Ваше Святейшество... вы слишком мягкосердечны.
+[Character(name="avg_npc_356_1#1$1")]
+[name="Папа"]  Нет, Веллив, мечта стать факелами в холодной ночи обречена на провал. Для всех нас.
+[Character(name="avg_npc_356_1#2$1")]
+[name="Папа"]  Но подать чиновнику горячую чашку чая... это мы можем всегда.
+[Character(name="avg_npc_356_1#2$1")]
+[name="Папа"]  «Этот мир враждебен красоте...» Пусть те, кто отвергает эту истину, добьются успеха.
+[Character(name="avg_npc_356_1#1$1")]
+[name="Папа"]  Нам тоже пора перейти к следующей задаче. Раз беспорядки утихли, созовём иностранных посланников.
+[Character(name="avg_npc_356_1#1$1")]
+[name="Папа"]  Откровение ясно. Я сделаю то, что должен.
+[dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=4, block=true)]
+[character]
+[playMusic(intro="$darkness02_intro", key="$darkness02_loop", volume=0.6)]
+[Subtitle(text="I often think back to what happened that night.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="At first, it was just an ordinary cleanup mission, just another group of Sarkaz raiders.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="We tracked them down as they made their escape, and came upon the place.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="Unusual, but there were no signs of hostility.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="Only... traces of those men locked in their own time.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="I received that emergency request for aid... I left you.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="I abandoned you.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="The distress signal wasn't from very far away. The round trip would be half a day at most.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="I even rushed back early...", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle]
+[dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Image(image="26_i16",xScale=1, yScale=1,x=-30)]
+[ImageTween(xScaleTo=0.8, yScaleTo=0.8,xTo=0, duration=40, block=false)]
+[Blocker(a=0.5, fadetime=1, block=true)]
+[Delay(time=1)]
+[Subtitle(text="I remember the mottled texture of the tiles under my feet. I remember the sensation of cold rain falling on my face.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="I remember your black horns. And your tightly closed eyes.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="And Andoain, who had gone missing.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="But... it was just a cleanup mission.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="It was just another cleanup mission!!!", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="Why did it have to happen like that? Where did it all go wrong?", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="If I had never left... If I had stayed there, if I had been with you, would none of that have happened?", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="At least... At least it wouldn't have been...", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="That by the time I arrived, everything was set in stone. It couldn't be undone.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="It's an awful feeling. Truly, unbearably awful.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="That the only thing I could do was watch...", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="I should've been there to shoulder the burden alongside all of you.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[image]
+[stopmusic(fadetime=2)]
+[Character]
+[Background(image="26_g10_laterano_roof",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$batmeeting_intro", key="$batmeeting_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[character(name="avg_213_mostma_1#1$1")]
+[name="Мостима"]  Это неправда, Фиамметта. Тебе не нужно взваливать на себя чью-то ношу.
+[character(name="avg_300_phenxi_1#6$1")]
+[name="Фиамметта"]  Нет, это мой выбор.
+[name="Фиамметта"]  Мне всё равно, какой власти он жаждал, какие тайны пытался раскрыть, какие ответы искал.
+[name="Фиамметта"]  Мне нет дела до его идеалов, его высокой цели, кого он спас или кого вёл.
+[character(name="avg_300_phenxi_1#7$1")]
+[name="Фиамметта"]  Я его не прощу.
+[character(name="avg_300_phenxi_1#7$1")]
+[name="Фиамметта"]  Не из-за моих убеждений, не из-за Латерано, не из-за Понтифика Кохорс и даже не из-за потерянного времени...
+[character(name="avg_300_phenxi_1#7$1")]
+[name="Фиамметта"]  Я не прощу его, потому что—
+[character(name="avg_300_phenxi_1#7$1")]
+[name="Фиамметта"]  Андоэйн, ты предал людей, которые тебе доверяли.
+[dialog]
+[character]
+[playsound(key="$d_gen_walk_n")]
+[character(name="avg_npc_351_1#6$1",fadetime=1)]
+[delay(time=2)]
+[name="Андоэйн"]  Мои старые друзья.
+[character(name="avg_300_phenxi_1#2$1")]
+[CameraShake(duration=0.6, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Фиамметта"]  Почему ты здесь цел и невредим?
+[character(name="avg_300_phenxi_1#2$1")]
+[name="Фиамметта"]  Почему даже Его Святейшество не может...
+[character(name="avg_npc_351_1#6$1")]
+[name="Андоэйн"]  Почему...?
+[name="Андоэйн"]  Почему... ты снова меня об этом спрашиваешь... Пути никогда не было. Какой смысл ощупью искать в пустоте?
+[character(name="avg_213_mostma_1#1$1")]
+[name="Мостима"]  Это твоё покаяние?
+[character(name="avg_npc_351_1#6$1")]
+[name="Андоэйн"]  Покаяние? Нет, мне не в чем каяться... Где мне каяться? Нет ни света, ни пути. Те, кто страдает, будут страдать и дальше, те, кто скорбит, будут скорбеть и дальше.
+[name="Андоэйн"]  Нет ни спасения, ни рая. Это Латерано, и это единственное, что принадлежит нам.
+[name="Андоэйн"]  Если свет всегда был ложью... Нет, не ложью... Он настоящий, но не такой, как мы хотели...
+[name="Андоэйн"]  Света никогда не было... не говоря уже о просветлении...
+[character(name="avg_300_phenxi_1#2$1")]
+[CameraShake(duration=0.6, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Фиамметта"]  О чём ты бормочешь, Андоэйн?
+[character(name="avg_npc_351_1#6$1")]
+[name="Андоэйн"]  Я сдался? Зачем бы я был здесь, если бы сдался?
+[name="Андоэйн"]  С таким толстым барьером как мне обнять их? Как мне обнять их?
+[name="Андоэйн"]  Может, я всего лишь мошенник, торгующий ложной надеждой... который обманул самого себя, заставив поверить в неё...
+[name="Андоэйн"]  Я не понимаю. Каков Его суд? Куда Он хочет, чтобы я шёл? Само Его присутствие уже преградило мой путь...
+[name="Андоэйн"]  Где мне найти свой путь?
+[character(name="avg_300_phenxi_1#2$1")]
+[name="Фиамметта"]  Андоэйн! Очнись! Посмотри, кто перед тобой!
+[character(name="avg_npc_351_1#6$1")]
+[name="Андоэйн"]  Кто... А-а... Фиамметта...
+[character(name="avg_300_phenxi_1#2$1")]
+[name="Фиамметта"]  Почему ты снова теряешь рассудок?! Куда делись твой медовый язык, твоя праведная осанка? Ты потерял хребет?!
+[character(name="avg_300_phenxi_1#2$1")]
+[name="Фиамметта"]  Как мне осудить оболочку безумца? Хорошенько посмотри, кто перед тобой!
+[character(name="avg_npc_351_1#6$1")]
+[name="Андоэйн"]  ...Я в Латерано, Фиамметта. Я над Базиликой.
+[name="Андоэйн"]  Я рад снова вас всех видеть... Нет, я вовсе не рад.
+[dialog]
+[character(name="avg_300_phenxi_1#7$1")]
+[dialog]
+[playsound(key="$bullet_loading")]
+[delay(time=1)]
+[CameraShake(duration=1, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=1, block=false)]
+[dialog]
+[character(name="avg_npc_351_1#6$1")]
+[CameraShake(duration=1.7, xstrength=20, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_avg_originiumcast", volume=1)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.3, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=3, block=true)]
+[character(name="avg_npc_351_1#6$1")]
+[name="Андоэйн"]  ......
+[character(name="avg_300_phenxi_1#2$1")]
+[name="Фиамметта"]  Ты пытаешься встать у меня на пути?
+[character(name="avg_300_phenxi_1#2$1")]
+[CameraShake(duration=0.6, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Фиамметта"]  Ты всё ещё смеешь вставать у меня на пути?!
+[character(name="avg_npc_351_1#6$1")]
+[name="Андоэйн"]  ......
+[character(name="avg_300_phenxi_1#7$1")]
+[name="Фиамметта"]  Извинись, Андоэйн.
+[character(name="avg_300_phenxi_1#2$1")]
+[name="Фиамметта"]  Сейчас же. Встань на колени и извинись перед Мостимой и Лемуэн!
+[character(name="avg_npc_351_1#6$1")]
+[name="Андоэйн"]  ......
+[character(name="avg_300_phenxi_1#2$1")]
+[name="Фиамметта"]  Думаешь, ты ни в чём не виноват?!
+[character(name="avg_npc_351_1#6$1")]
+[name="Андоэйн"]  Я совершил бесчисленное множество ошибок.
+[character(name="avg_300_phenxi_1#2$1")]
+[name="Фиамметта"]  Ты всё ещё чертовски самодоволен, да?!
+[character(name="avg_npc_351_1#6$1")]
+[name="Андоэйн"]  Боже упаси.
+[character(name="avg_300_phenxi_1#7$1")]
+[name="Фиамметта"]  Слушай сюда, Андоэйн. Мне плевать на твои убеждения, и плевать, если все они обратились в дерьмо.
+[dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Image(image="26_i13",xScale=0.9, yScale=0.9,x=-40)]
+[ImageTween(xScaleTo=0.8, yScaleTo=0.8,xTo=0, duration=60, block=false)]
+[Blocker(a=0, fadetime=1, block=false)]
+[Delay(time=1)]
+[name="Фиамметта"]  Лемуэн тебя простила. Мостима тебя простила. Ивангелиста XI тебя простил. Даже если всё Латерано тебя простит... я не прощу.
+[name="Андоэйн"]  Мне очень жаль, Фиамметта.
+[name="Фиамметта"]  Не передо мной ты должен извиняться.
+[name="Андоэйн"]  Если бы у меня был шанс, я, вероятно, сделал бы всё то же самое снова.
+[name="Мостима"]  Ты серьёзно? Ты скажешь это при Фиамметте?
+[name="Мостима"]  И прямо сейчас ты не...
+[name="Фиамметта"]  Очень хорошо, Андоэйн.
+[name="Фиамметта"]  Доставай ружьё.
+[name="Андоэйн"]  Ты знаешь, это ничего не изменит.
+[name="Фиамметта"]  Думаешь, меня волнует, что это что-то изменит?! I in malam crucem! Думаешь, если я убью тебя прямо здесь, Лемуэн вернёт свои восемь лет?! Или Мостима — весь остаток своей жизни?!
+[name="Фиамметта"]  Pedicabo ego te et irrumabo! «Что-то изменит»!
+[name="Фиамметта"]  Я хочу мести ради самой чёртовой мести! Понимаешь, Андоэйн?
+[name="Андоэйн"]  Ты настолько одержима, Фиамметта?
+[name="Фиамметта"]  И что с того, если да?
+[playsound(key="$bullet_loading")]
+[name="Фиамметта"]  Скажу ещё раз, Андоэйн— Доставай ружьё!
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[Dialog]
+[Character]
+[Image]
+

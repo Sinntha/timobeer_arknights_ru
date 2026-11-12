@@ -1,8 +1,7 @@
 {
   "groups": {
     "act18d3": "Под волнами",
-    "act55side": "Время, в путь!",
-    "act17side": "Стультифера Навис"
+    "act55side": "Время, в путь!"
   },
   "stories": {
     "activities/act55side/level_act55side_st01": "Чудо возрождения",

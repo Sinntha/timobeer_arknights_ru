@@ -1,0 +1,410 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="26_g9_laterano_street",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[playMusic(intro="$m_dia_street_intro", key="$m_dia_street_loop", volume=0.4)]
+[character(name="avg_npc_366_1#1$1")]
+[name="Весёлый сосед"]  О, Эзелл, доброе утро! На работу?
+[character(name="avg_4036_forcer_1#5$1")]
+[name="Эзелл"]  Доброе утро. У меня... сегодня нет работы. Я взял пару выходных.
+[character(name="avg_npc_366_1#1$1")]
+[name="Весёлый сосед"]  Встал так рано в выходной? И смотри, как хмуришься. Что-то беспокоит? Тебя обижают в Нотариальной палате?
+[name="Весёлый сосед"]  Говорю же, с виду приличное место работы, а на самом деле там сплошное мучение!
+[character(name="avg_4036_forcer_1#8$1")]
+[name="Эзелл"]  Ха-ха-ха...
+[character(name="avg_npc_366_1#1$1")]
+[name="Весёлый сосед"]  Вот, Эзелл, у меня есть свежие капкейки. Возьми. Пусть заботы уйдут!
+[name="Весёлый сосед"]  Неважно, что работа тебя беспокоит. Это всего лишь работа. Не думай о ней в выходной! К тому же ты ведь ещё стажёр? Если потолок рухнет, он сначала придавит всех твоих начальников наверху, а до тебя ещё дойдёт. Не будь к себе так строг.
+[name="Весёлый сосед"]  Взбодрись! Не стоит из-за этого расстраиваться!
+[character(name="avg_4036_forcer_1#5$1")]
+[name="Эзелл"]  Не стоит, значит?
+[character(name="avg_npc_366_1#1$1")]
+[name="Весёлый сосед"]  Всё ещё терзаешься? Ха-ха, ладно, мне пора бежать.
+[character(name="avg_4036_forcer_1#5$1")]
+[name="Эзелл"]  Спасибо за капкейки.
+[character]
+Самое обычное раннее утро. На улицах почти никого.
+Но совсем скоро появятся толпы, и вернётся привычная суета.
+Именно такова... латеранская жизнь.
+[dialog]
+[delay(time=1)]
+[name="???"]  Не хочешь креп?
+[character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  Нет, спасибо... у меня есть капкейки...
+[character(name="avg_4036_forcer_1#3$1")]
+[name="Эзелл"]  Это ты?!
+[dialog]
+[character]
+[playsound(key="$d_gen_walk_n")]
+[character(name="avg_npc_351_1#7$1",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Андоэйн"]  Та блинная на углу продаёт всего двести фирменных крепов в день. Нужно встать пораньше, чтобы успеть купить.
+[character(name="avg_npc_351_1#8$1")]
+[name="Андоэйн"]  К счастью, часы работы не изменились.
+[character(name="avg_4036_forcer_1#9$1")]
+[name="Эзелл"]  Что ты здесь делаешь?
+[character(name="avg_npc_351_1#8$1")]
+[name="Андоэйн"]  Я вышел прогуляться.
+[character(name="avg_4036_forcer_1#9$1")]
+[name="Эзелл"]  В городе, где выдан ордер на твой арест?
+[character(name="avg_npc_351_1#8$1")]
+[name="Андоэйн"]  Конечно.
+[character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  Что случилось с людьми в Экклезии Реквиетум?
+[character(name="avg_npc_351_1#1$1")]
+[name="Андоэйн"]  Все они в безопасном месте. Когда всё закончится, они уйдут из Латерано со мной.
+[character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  Куда?
+[character(name="avg_npc_351_1#2$1")]
+[name="Андоэйн"]  Кто знает.
+[character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  Ты собираешься взять с собой Сесилию?
+[character(name="avg_npc_351_1#1$1")]
+[name="Андоэйн"]  Нет, она ушла.
+[character(name="avg_4036_forcer_1#3$1")]
+[name="Эзелл"]  ......?!
+[character(name="avg_4036_forcer_1#3$1")]
+[name="Эзелл"]  К-Как ты...?
+[character(name="avg_npc_351_1#1$1")]
+[name="Андоэйн"]  У неё есть то, что она должна сделать. Сейчас это может казаться пустяком...
+[character(name="avg_npc_351_1#1$1")]
+[name="Андоэйн"]  Но она нашла свой путь и пойдёт по нему, преодолевая препятствия, которые нам не одолеть, входя в положения, в которые мы не осмелились бы попасть, и добираясь до далёких мест, которые мы не смогли бы вообразить.
+[character(name="avg_4036_forcer_1#3$1")]
+[name="Эзелл"]  О чём ты?
+[character(name="avg_npc_351_1#2$1")]
+[name="Андоэйн"]  Не волнуйся, брат Эзелл. Она гораздо ярче, чем мы с тобой могли бы мечтать.
+[character(name="avg_npc_351_1#1$1")]
+[name="Андоэйн"]  Но ты можешь ей понадобиться.
+[character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  Почему я? Я ничего особенного.
+[character(name="avg_4036_forcer_1#5$1")]
+[name="Эзелл"]  Стыдно признаться, но я всё это время играл перед ней героя. Говорил, что моё слово — закон и что потерять работу мне не страшно...
+[name="Эзелл"]  Но вчера, вернувшись домой, я всю ночь сходил с ума из-за всего случившегося.
+[name="Эзелл"]  Санкта со смешанной кровью, падший ангел, легат, конференция в Базилике, сарказы и странная еретическая группа...
+[name="Эзелл"]  Как я во всё это вляпался?
+[character(name="avg_4036_forcer_1#7$1")]
+[name="Эзелл"]  Я думал, мне нужна просто приличная работа. Кабинетная — тем лучше. Приходить на службу, уходить вовремя, жить тихо и спокойно... Я считал, что для меня это вполне неплохо.
+[character(name="avg_4036_forcer_1#7$1")]
+[name="Эзелл"]  Всё, что случилось за последние пару дней, могло быть просто интермедией. Мне стоит считать себя счастливчиком, что я успел выбраться из всего этого до того, как стало слишком поздно, и через пару десятилетий смогу рассказывать об этом друзьям...
+[character(name="avg_4036_forcer_1#5$1")]
+[name="Эзелл"]  Это была бы вполне надёжная жизнь, верно?
+[character(name="avg_4036_forcer_1#6$1")]
+[name="Эзелл"]  Может, мне вообще не стоит сейчас с тобой разговаривать... Я должен просто развернуться и убежать.
+[dialog]
+[character]
+[delay(time=1)]
+[character(name="avg_npc_351_1#1$1")]
+[name="Андоэйн"]  Так почему ты не убегаешь?
+[character(name="avg_4036_forcer_1#5$1")]
+[name="Эзелл"]  ......
+[character(name="avg_npc_351_1#1$1")]
+[name="Андоэйн"]  Не нужно себя обманывать.
+[character(name="avg_4036_forcer_1#9$1")]
+[name="Эзелл"]  Как мне понять... чего я действительно хочу?
+[character(name="avg_npc_351_1#3$1")]
+[name="Андоэйн"]  Вы с Сесилией задали один и тот же вопрос.
+[character(name="avg_4036_forcer_1#3$1")]
+[name="Эзелл"]  Она тоже тебя об этом спрашивала?
+[character(name="avg_npc_351_1#8$1")]
+[name="Андоэйн"]  Немного другими словами.
+[character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  И что ты ответил?
+[character(name="avg_npc_351_1#1$1")]
+[name="Андоэйн"]  Я рассказал ей историю.
+[character(name="avg_4036_forcer_1#6$1")]
+[name="Эзелл"]  Внезапно мне кажется, что не стоит тебя слушать...
+[character(name="avg_npc_351_1#1$1")]
+[name="Андоэйн"]  Почему?
+[character(name="avg_4036_forcer_1#9$1")]
+[name="Эзелл"]  У меня такое чувство, что ты умеешь влиять на людей. А вдруг ты сейчас втянешь меня во что-нибудь?
+[character(name="avg_npc_351_1#8$1")]
+[name="Андоэйн"]  Пока ты сам не захочешь, тебя не втянут.
+[character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  Звучит ужасно подозрительно...
+[character(name="avg_npc_351_1#1$1")]
+[name="Андоэйн"]  Я здесь только чтобы передать тебе сообщение.
+[character(name="avg_npc_351_1#1$1")]
+[name="Андоэйн"]  Что будет дальше — решать тебе.
+[character(name="avg_npc_351_1#1$1")]
+[name="Андоэйн"]  Сесилия идёт к старой колокольне.
+[character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  Что она там делает?
+[character(name="avg_npc_351_1#1$1")]
+[name="Андоэйн"]  Прощается.
+[dialog]
+[stopmusic(fadetime=3)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[character]
+[delay(time=1)]
+[Background(image="26_g11_laterano_alley",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[character(name="avg_npc_352_1#1$1")]
+[name="Сесилия"]  ......
+[character(name="avg_npc_352_1#1$1")]
+[name="Сесилия"]  Что-то не так?
+[dialog]
+[character]
+[playsound(key="$d_gen_walk_n")]
+[character(name="avg_npc_355_1#1$1",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Орен"]  О, Сесилия, тебе не страшно ходить по улицам совсем одной так рано утром?
+[character(name="avg_npc_355_1#4$1")]
+[name="Орен"]  Где твои друзья?
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Background(image="26_g10_laterano_roof",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$nervous_intro", key="$nervous_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[playsound(key="$d_gen_transmissionget")]
+[delay(time=1)]
+[Character(name="avg_npc_357_1#6$1")]
+[name="Патия"]  Проводник, это Орен.
+[character]
+[dialog]
+[name="Андоэйн"]  Неважно. Сначала посмотрим, что он задумал.
+[dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="26_g11_laterano_alley",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[character(name="avg_npc_352_1#1$1")]
+[name="Сесилия"]  Мне нужно здесь кое-что сделать.
+[character(name="avg_npc_355_1#1$1")]
+[name="Орен"]  Ты такая маленькая, но у тебя в голове много больших идей, а?
+[character(name="avg_npc_355_1#1$1")]
+[name="Орен"]  Я правда не понимаю, о чём думает тот парень, но... прости, малышка. Я не могу тебя отпустить.
+[character(name="avg_npc_352_1#1$1")]
+[name="Сесилия"]  Вы отведёте меня в Базилику?
+[character(name="avg_npc_355_1#1$1")]
+[name="Орен"]  В Базилику? Нет, нет, Сесилия. Я не могу позволить тебе пойти в Базилику.
+[character(name="avg_npc_355_1#1$1")]
+[name="Орен"]  Пока ты не идёшь в Базилику к старику, ты можешь идти куда угодно.
+[character(name="avg_npc_355_1#1$1")]
+[name="Орен"]  Сначала я думал, что будет не так уж плохо, если Андоэйн тебя заберёт. Он передумал, но это не беда. Я сам это сделаю.
+[character(name="avg_npc_352_1#1$1")]
+[name="Сесилия"]  Будет плохо, если я пойду в Базилику?
+[character(name="avg_npc_355_1#1$1")]
+[name="Орен"]  Трудно сказать, Сесилия. Трудно сказать.
+[character(name="avg_npc_355_1#1$1")]
+[name="Орен"]  Ты вообще-то очень важна для меня, знаешь? Мы с Феорией были друзьями... давно, но всё же...
+[character(name="avg_npc_355_1#4$1")]
+[name="Орен"]  В общем, само твоё существование гораздо полезнее, чем всё, что ты придумываешь в своей маленькой головке. Если использовать тебя как следует... ты можешь стать величайшей угрозой для Латеранского города за долгое время.
+[character(name="avg_npc_355_1#4$1")]
+[name="Орен"]  В конце концов, ты сарказка, но при этом стала санктой.
+[character(name="avg_npc_355_1#1$1")]
+[name="Орен"]  Я на самом деле не хочу подвергать Латерано опасности, но мне нужен рычаг, способный влиять на события... разменная монета для сделки.
+[character(name="avg_npc_355_1#1$1")]
+[name="Орен"]  А ты могла бы стать очень ценной разменной монетой. Не хотел бы я, чтобы ты потеряла свою ценность из-за какой-то мелкой угрозы.
+[character(name="avg_npc_352_1#1$1")]
+[name="Сесилия"]  Я не понимаю, о чём вы.
+[character(name="avg_npc_355_1#1$1")]
+[name="Орен"]  Тебе не нужно понимать, Сесилия. Я просто пытаюсь показать, что я искренен. Я ничего не сделаю, чтобы тебе навредить. Я никогда не прибегаю к насилию, если есть мирный вариант.
+[character(name="avg_npc_352_1#4$1")]
+[name="Сесилия"]  Неважно, чего вы хотите. Сейчас уже неважно.
+[name="Сесилия"]  Вы не могли бы отойти? Я иду к той колокольне.
+[character(name="avg_npc_355_1#3$1")]
+[name="Орен"]  Гр-р...
+[character]
+[name="???"]  Ты не слышал? Она хочет, чтобы ты отошёл.
+[dialog]
+[playsound(key="$d_gen_walk_n")]
+[character(name="avg_4036_forcer_1#1$1",fadetime=1,block=true)]
+[delay(time=3)]
+[character(name="avg_npc_352_1#1$1")]
+[name="Сесилия"]  Мистер Эзелл! Вы пришли!
+[character(name="avg_4036_forcer_1#4$1")]
+[name="Эзелл"]  Да, Сесилия. Я обещал помочь тебе найти маму и быть рядом, когда ты будешь с ней прощаться, верно?
+[character(name="avg_npc_355_1#4$1")]
+[name="Орен"]  О-о. Как трогательно. Девочка со смешанной кровью меж двух огней и экзекутор, верный своему слову... Я что, смотрю латеранскую мыльную оперу года? Так и хочется поаплодировать вам двоим.
+[character(name="avg_npc_355_1#10$1")]
+[name="Орен"]  Но, э-э, если бы мог, я предпочёл бы не быть здесь злодеем. Это не весело.
+[dialog]
+[character]
+[CameraShake(duration=1, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_gen_explo_n")]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=1, block=true)]
+[delay(time=1)]
+[character(name="avg_4036_forcer_1#2$1")]
+[name="Эзелл"]  Нгх!
+[character(name="avg_npc_352_1#1$1")]
+[name="Сесилия"]  Мистер Эзелл!
+[character(name="avg_npc_355_1#1$1")]
+[name="Орен"]  Санкты не могут направлять ружья на своих, но насилие бывает разным. Так что за это умирать не стоит, верно?
+[dialog]
+[character]
+[PlaySound(key="$rungeneral", volume=1)]
+[Character(name="avg_npc_355_1#1$1",name2="avg_4036_forcer_1#2$1")]
+[CameraShake(duration=0.4, xstrength=0, ystrength=0, vibrato=0, randomness=0, fadeout=true, block=true)]
+[characteraction(name="right", type="move", xpos=-100, power=0, times=1, fadetime=0.1, block=true)]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[PlaySound(key="$swordtsing1", volume=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.05, block=true)]
+[characteraction(name="left", type="move", xpos=-30, power=0, times=1, fadetime=0.4, block=false)]
+[characteraction(name="right", type="move", xpos=30, power=0, times=1, fadetime=0.4, block=true)]
+[CameraShake(duration=0.4, xstrength=0, ystrength=0, vibrato=0, randomness=0, fadeout=true, block=true)]
+[characteraction(name="right", type="move", xpos=-80, power=0, times=1, fadetime=0.1, block=true)]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[PlaySound(key="$swordtsing2", volume=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.05, block=true)]
+[characteraction(name="left", type="move", xpos=-50, power=0, times=1, fadetime=1, block=false)]
+[characteraction(name="right", type="move", xpos=50, power=0, times=1, fadetime=1, block=true)]
+[Delay(time=1)]
+[character(name="avg_4036_forcer_1#2$1")]
+[name="Эзелл"]  Сейчас! Сесилия, беги! Колокольня прямо впереди!
+[character(name="avg_npc_352_1#1$1")]
+[name="Сесилия"]  Но...!
+[character(name="avg_4036_forcer_1#2$1")]
+[name="Эзелл"]  Я пообещаю тебе ещё одну вещь—со мной всё будет хорошо!
+[character(name="avg_npc_352_1#1$1")]
+[name="Сесилия"]  Хорошо...
+[character(name="avg_npc_352_1#1$1")]
+[name="Сесилия"]  Я подожду вас наверху, мистер Эзелл.
+[dialog]
+[PlaySound(key="$rungeneral", volume=1)]
+[character(fadetime=1)]
+[delay(time=2)]
+[character(name="avg_npc_355_1#1$1")]
+[name="Орен"]  Очень мило. Ты пришёл подготовленным, а? Не ожидал, что ты сможешь меня здесь задержать.
+[character(name="avg_npc_355_1#1$1")]
+[name="Орен"]  Но всё же, хотя я не люблю возиться с эмпатией, я чувствую в тебе страх.
+[character(name="avg_4036_forcer_1#6$1")]
+[name="Эзелл"]  Оставь это.
+[character(name="avg_npc_355_1#1$1")]
+[name="Орен"]  Ты не думал, что мы, возможно, идём здесь одной дорогой?
+[character(name="avg_4036_forcer_1#6$1")]
+[name="Эзелл"]  По крайней мере, сейчас точно нет.
+[character(name="avg_npc_355_1#1$1")]
+[name="Орен"]  Тогда покажи, на что способен.
+[character(name="avg_npc_355_1#1$1")]
+[name="Орен"]  Ты вообще осознаёшь вес бремени, которое пытаешься взвалить на себя?
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="26_g10_laterano_roof",screenadapt="showall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="avg_npc_357_1#7$1")]
+[name="Патия"]  Тот экзекутор-стажёр правда сможет задержать Орена?
+[character(name="avg_npc_351_1#8$1")]
+[name="Андоэйн"]  Орен не воспринимает это всерьёз, а Эзелл сейчас не экзекутор Нотариальной палаты... На самом деле он не помеха Орену.
+[Character(name="avg_npc_357_1#2$1")]
+[name="Патия"]  Вообще-то... Проводник, я бы никогда не пошла против твоих решений, но не могу сказать, что действительно с этим согласна...
+[Character(name="avg_npc_357_1#1$1")]
+[name="Патия"]  Сесилии следует остаться со Следопытами. Это не только ради нас, но и ради неё самой.
+[character(name="avg_npc_351_1#1$1")]
+[name="Андоэйн"]  Это не моё решение. Я не могу решать её судьбу. Это решение, которое может принять только сама Сесилия, Патия... Возможно, нам стоит считать честью показать ей выбор, который перед ней стоит.
+[character(name="avg_npc_351_1#1$1")]
+[name="Андоэйн"]  Не волнуйся. То, что я должен сделать, остаётся неизменным.
+[dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[character]
+[delay(time=0.51)]
+[Background(image="26_g11_laterano_alley",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=0.51)]
+[character]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$swordtsing1")] 
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0, fadetime=1.3, block=false)]
+[delay(time=0.51)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)] 
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0, fadetime=1.3, block=false)]
+[CameraShake(duration=0.6, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.05, block=true)]
+[delay(time=1)]
+[character(name="avg_4036_forcer_1#2$1")]
+[name="Эзелл"]  *пых*... *пых*...
+[character(name="avg_npc_355_1#1$1")]
+[name="Орен"]  Парень, для экзекутора-стажёра ты совсем неплох.
+[character(name="avg_4036_forcer_1#2$1")]
+[name="Эзелл"]  Я... я ещё стою...
+[character(name="avg_npc_355_1#1$1")]
+[name="Орен"]  Хочешь провести время в больнице, а? Хотя я здесь не для того, чтобы ломать кости.
+[character(name="avg_npc_355_1#1$1")]
+[name="Орен"]  Тебе не обязательно это делать. Ты просто обычный парень, живущий в Латеранском городе. Иди домой, живи счастливо. Пожуй пирожное или выпей чаю, как угодно.
+[character(name="avg_4036_forcer_1#2$1")]
+[name="Эзелл"]  Я уже решил.
+[character(name="avg_npc_355_1#1$1")]
+[name="Орен"]  Вы, люди, очень любите говорить о выборе и решениях, а? Тебе никогда не приходило в голову, что за решения приходится платить?
+[character(name="avg_npc_355_1#7$1")]
+[name="Орен"]  Это должно было быть всего лишь страховкой, но, что ж... Простите, ребята, мне нужна ваша помощь.
+[dialog]
+[character]
+[PlaySound(key="$whistle_long",volume=0.8)] 
+[delay(time=1)]
+[PlaySound(key="$d_gen_soldiersrun",volume=0.8)]
+[character(name="avg_npc_362_1#1$1",name2="avg_npc_364_1#1$1",fadetime=1)]
+[delay(time=2)]
+[character(name="avg_npc_362_1#1$1")]
+[name="Вестник-следопыт"]  Мы здесь не чтобы помогать тебе, Орен. Мы делаем это, потому что считаем это правильным.
+[character(name="avg_4036_forcer_1#2$1")]
+[name="Эзелл"]  ......
+[character(name="avg_npc_355_1#1$1")]
+[name="Орен"]  Что скажешь? «Мудрый человек приспосабливается к обстоятельствам».
+[name="Орен"]  О, это яньская поговорка, видишь ли. Она значит...
+[name="Орен"]  Жаль, Эзелл...
+[dialog]
+[character]
+[stopmusic(fadetime=1)]
+[CameraShake(duration=1, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_gen_explo_n")]
+[PlaySound(key="$glass", volume=1)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=1, block=true)]
+[delay(time=2)]
+[character(name="avg_npc_355_1#3$1")]
+[name="Орен"]  *Вздох*...
+[character(name="avg_4036_forcer_1#3$1")]
+[name="Эзелл"]  Федерико!
+[dialog]
+[character]
+[playsound(key="$d_avg_clothmovement")]
+[character(name="char_279_excu_4",fadetime=1,block=true)]
+[delay(time=1)]
+[dialog]
+[playMusic(intro="$exciting_intro", key="$exciting_loop", volume=0.4)]
+[playsound(key="$shotgunreload")]
+[delay(time=1)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$d_avg_gunsingle", volume=0.9)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[character]
+[Image(image="26_i09",xScaleTo=1.1, yScaleTo=1.1,x=-100)]
+[ImageTween(xScaleTo=0.8, yScaleTo=0.8,xTo=0,duration=40, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=false)]
+[delay(time=1)]
+[name="Федерико"]  Экзекутор-стажёр Эзелл Пасторе, ты временно отозван. Твой отпуск отменён. Прошу помочь мне с этим арестом.
+[dialog]
+[playsound(key="$bullet_loading")]
+[delay(time=1)]
+[name="Федерико"]  Орен Аргиолас, твоя личность подтверждена. Седьмой трибунал лишил тебя полномочий легата. Прошу прекратить сопротивление и проследовать со мной в Первый трибунал.
+[character(name="avg_npc_355_1#1$1")]
+[name="Орен"]  Обязательно? У меня ещё много работы.
+[character(name="char_279_excu_4")]
+[name="Федерико"]  Да, обязательно.
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[Dialog]
+[Character]
+[Image]
+

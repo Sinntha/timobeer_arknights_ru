@@ -1,0 +1,418 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="26_g11_laterano_alley",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[playMusic(intro="$m_dia_street_intro", key="$m_dia_street_loop", volume=0.4)]
+[Character(name="avg_4036_forcer_1#8$1",name2="avg_npc_352_1#1$1",focus=1)]
+[name="Эзелл"]  Мы почти на месте... Сесилия, ты знаешь эти улицы?
+[Character(name="avg_4036_forcer_1#8$1",name2="avg_npc_352_1#12$1",focus=2)]
+[name="Сесилия"]  Эм... эти дома я раньше видела... но тут много одинаковых домов...
+[Character(name="avg_4036_forcer_1#8$1",name2="avg_npc_352_1#12$1",focus=1)]
+[name="Эзелл"]  Ты недавно сюда переехала?
+[Character(name="avg_4036_forcer_1#8$1",name2="avg_npc_352_1#9$1",focus=2)]
+[name="Сесилия"]  Переехала? Я не помню, чтобы мы переезжали...
+[Character(name="avg_4036_forcer_1#3$1",name2="avg_npc_352_1#9$1",focus=1)]
+[name="Эзелл"]  А?
+[Character(name="avg_4036_forcer_1#3$1",name2="avg_npc_352_1#9$1",focus=2)]
+[name="Сесилия"]  Простите, мистер Эзелл, мама всегда выводила меня на улицу ночью. В темноте дороги выглядят иначе.
+[Character(name="avg_4036_forcer_1#3$1",name2="avg_npc_352_1#10$1",focus=2)]
+[name="Сесилия"]  Но мне нравится тайком выглядывать в окно и смотреть, как там снаружи... так что, думаю, у меня получится! Я попробую...
+[Character(name="avg_4036_forcer_1#5$1",name2="avg_npc_352_1#10$1",focus=1)]
+[name="Эзелл"]  ......
+[Character(name="avg_4036_forcer_1#8$1",name2="avg_npc_352_1#10$1",focus=1)]
+[name="Эзелл"]  Всё в порядке, Сесилия, мы найдём его. Мы ещё не дошли до места, где я тебя встретил.
+[dialog]
+[Character(name="avg_npc_352_1#10$1",name2="avg_npc_367_1#1$1")]
+[delay(time=0.51)]
+[characteraction(name="left", type="move", xpos=100, fadetime=0.3,block=false)]
+[PlaySound(key="$bodyfalldown1",volume=0.4)] 
+[characteraction(name="left", type="move", xpos=-50, fadetime=0.5,block=false)]
+[characteraction(name="right", type="move", xpos=50, fadetime=0.5,block=false)]
+[CameraShake(duration=0.9, ystrength=20, vibrato=30, randomness=50, fadeout=true, block=false)]
+[Delay(time=1)]
+[Character(name="avg_npc_352_1#5$1")]
+[name="Сесилия"]  Ай!
+[Character(name="avg_npc_352_1#1$1")]
+[name="Сесилия"]  Простите... Я смотрела на дома и не увидела вас.
+[Character(name="avg_npc_367_1#1$1")]
+[name="Пламенный латеранский горожанин"]  Хм? Ты ведь та девочка, которая утром упала в обморок и попала в больницу? Ты уже в порядке?
+[Character(name="avg_4036_forcer_1#3$1",name2="avg_npc_367_1#1$1",focus=1)]
+[name="Эзелл"]  О, это вы! Эм, она... с ней всё хорошо.
+[name="Эзелл"]  Скажите, её кто-нибудь искал?
+[Character(name="avg_4036_forcer_1#3$1",name2="avg_npc_367_1#1$1",focus=2)]
+[name="Пламенный латеранский горожанин"]  Дежурство продлилось до полудня! Но никто не пришёл. Странно. Что там делают её родители?
+[Character(name="avg_4036_forcer_1#1$1",name2="avg_npc_367_1#1$1",focus=1)]
+[name="Эзелл"]  Сесилия говорит, что живёт где-то здесь. Вы уверены, что никогда её не видели?
+[Character(name="avg_4036_forcer_1#1$1",name2="avg_npc_367_1#1$1",focus=2)]
+[name="Пламенный латеранский горожанин"]  Такую милую девочку невозможно не запомнить! Полагаю, мне больше не нужно стоять здесь и ломать голову.
+[name="Пламенный латеранский горожанин"]  Вообще, сходить в квартальную управу — не худшая идея. Если её семья только что переехала, там должны быть записи.
+[dialog]
+[character]
+[delay(time=1)]
+[Character(name="avg_npc_367_1#1$1")]
+[name="Пламенный латеранский горожанин"]  О-о, повезло, вон же Паула!
+[name="Пламенный латеранский горожанин"]  Синьора Паула! Сюда!
+[Character(name="avg_npc_368_1#1$1")]
+[name="Интеллигентная латеранка"]  Хм, в чём дело? Я как раз бегу в управу, так что давайте поговорим на ходу.
+[Character(name="avg_npc_367_1#1$1")]
+[name="Пламенный латеранский горожанин"]  К нам недавно переезжали новые семьи?
+[Character(name="avg_npc_368_1#1$1")]
+[name="Интеллигентная латеранка"]  Конечно переезжали... но насколько недавно ты имеешь в виду?
+[Character(name="avg_npc_367_1#1$1")]
+[name="Пламенный латеранский горожанин"]  Ты помнишь примерно, когда переехала, малышка?
+[Character(name="avg_npc_352_1#9$1")]
+[name="Сесилия"]  ...Не переезжала... живу здесь очень давно...
+[Character(name="avg_npc_368_1#1$1")]
+[name="Интеллигентная латеранка"]  А? Барышня, можно узнать твоё имя?
+[Character(name="avg_npc_352_1#1$1")]
+[name="Сесилия"]  Я Сесилия...
+[Character(name="avg_npc_368_1#1$1")]
+[name="Интеллигентная латеранка"]  Хм... не сходится. Я работаю здесь больше десяти лет. Если ты переехала давно...
+[name="Интеллигентная латеранка"]  Сесилия, ты знаешь, как зовут твоих маму и папу?
+[Character(name="avg_npc_352_1#1$1")]
+[name="Сесилия"]  Маму зовут... Феория.
+[stopmusic(fadetime=3)]
+[Character(name="avg_4036_forcer_1#2$1")]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Эзелл"]  !!!!!
+[Character(name="avg_npc_368_1#1$1")]
+[name="Интеллигентная латеранка"]  Что-что-что? Феория, та, что с Виа Терватий? Разве Феория живёт одна? Откуда у неё такой взрослый ребёнок?
+[name="Интеллигентная латеранка"]  Но если посмотреть на тебя... ты очень похожа.
+[name="Интеллигентная латеранка"]  Странно... Неужели незаконнорождённая? Сесилия, когда ты говоришь, что живёшь здесь давно, ты имеешь в виду свою маму?
+[Character(name="avg_npc_352_1#9$1")]
+[name="Сесилия"]  Да...
+[Character(name="avg_npc_368_1#1$1")]
+[name="Интеллигентная латеранка"]  Ты ищешь свою маму?
+[Character(name="avg_npc_352_1#4$1")]
+[name="Сесилия"]  Да, я хочу найти маму...
+[Character(name="avg_npc_368_1#1$1")]
+[name="Интеллигентная латеранка"]  Что ж, тогда, господин, вы, должно быть... родственник Феории или вроде того? Держали девочку где-то в деревне? Привезли её повидать мать?
+[name="Интеллигентная латеранка"]  Никогда бы не подумала. Неудивительно, что она всегда избегала знакомств... А у неё, оказывается, такой взрослый ребёнок.
+[name="Интеллигентная латеранка"]  Прошу прощения, господин? Эм? Вы в порядке?
+[Character(name="avg_4036_forcer_1#5$1")]
+[name="Эзелл"]  ......
+[Character(name="avg_npc_368_1#1$1")]
+[name="Интеллигентная латеранка"]  Пока мы разговаривали, мы как раз почти дошли. Дом Феории прямо там. Постучать за вас?
+[Character(name="avg_4036_forcer_1#5$1")]
+[name="Эзелл"]  ...Виа Терватий, 7-265.
+[Character(name="avg_npc_368_1#1$1")]
+[name="Интеллигентная латеранка"]  А? О, значит, вы знаете адрес.
+[Character(name="avg_4036_forcer_1#5$1")]
+[name="Эзелл"]  Да. Знаю.
+[Character(name="avg_4036_forcer_1#5$1",name2="avg_npc_352_1#5$1",focus=2)]
+[name="Сесилия"]  Мистер Эзелл, что случилось? У вас такое лицо...
+[Character(name="avg_4036_forcer_1#5$1",name2="avg_npc_352_1#5$1",focus=1)]
+[name="Эзелл"]  Я в порядке, Сесилия... Давай пока... отведём тебя... кхм, домой.
+[Character(name="avg_4036_forcer_1#5$1",name2="avg_npc_352_1#5$1",focus=1)]
+[name="Эзелл"]  Идём.
+[Dialog]
+[Character(fadetime=1)]
+[delay(time=1)]
+[stopmusic(fadetime=3)]
+Имя.
+С тех пор как я нашёл Сесилию, сюрпризы сыпались так быстро, что мне даже не пришло в голову спросить: «Как зовут твою маму?»
+Это имя...
+Больная мать, экзекутор в белом, люди в халатах...
+......
+Как мне сказать Сесилии?
+Куда мне теперь её вести, чтобы она нашла маму?
+......
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="26_g10_laterano_roof",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$exciting_intro", key="$exciting_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[character(name="avg_300_phenxi_1#7$1")]
+[PlaySound(key="$grenade_launcher_shot", volume=1)]
+[delay(time=0.51)]
+[PlaySound(key="$d_sp_ballista", volume=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[CameraShake(duration=1.7, xstrength=20, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[character]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=false)]
+[delay(time=1)]
+[Character(name="avg_300_phenxi_1#2$1")]
+[name="Фиамметта"]  Ты либери. Зачем тебе похищать девочку-санкту?
+[dialog]
+[character(name="avg_npc_357_1#6$1")]
+[delay(time=0.51)]
+[PlaySound(key="$d_avg_arrowshot", volume=1)]
+[CameraShake(duration=0.4, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[character]
+[PlaySound(key="$d_sp_ballista", volume=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.8, block=false)]
+[delay(time=1)]
+[Character(name="avg_npc_357_1#6$1")]
+[name="Патия"]  Ты либери. Почему ты ЗАЩИЩАЕШЬ девочку-санкту?
+[Character(name="avg_300_phenxi_1#7$1")]
+[name="Фиамметта"]  Я защищаю Заповеди Латерано.
+[Character(name="avg_npc_357_1#6$1")]
+[name="Патия"]  Заповеди? Когда заповеди санктов вообще применялись к либери?
+[name="Патия"]  Фиамметта, ты серьёзно веришь, что либери Латерано — часть Латерано?
+[Character(name="avg_300_phenxi_1#8$1")]
+[name="Фиамметта"]  А почему нет? Я здесь родилась. Я здесь выросла.
+[Character(name="avg_300_phenxi_1#7$1")]
+[name="Фиамметта"]  Послушай. Ты вообще понимаешь, что говоришь, Патия?
+[Character(name="avg_npc_357_1#2$1")]
+[name="Патия"]  Конечно понимаю...
+[Character(name="avg_npc_357_1#6$1")]
+[name="Патия"]  Это ты не всё понимаешь.
+[Character(name="avg_npc_357_1#3$1")]
+[name="Патия"]  Все либери, живущие в Латерано, берут латеранские Заповеди за основу, мы верим в «латеранское учение», мы видим в санктах... живые чудеса!
+[name="Патия"]  Оружие, заповеди, ореолы, эмпатия...
+[name="Патия"]  Допустим, всё это чудеса санктов, конечно! Но какое отношение они имеют к либери Латерано?!
+[name="Патия"]  Почему либери должны верить в чудо, которое никогда, никогда не случится с нами?!
+[name="Патия"]  Всё Латерано, вся Латеранская церковь принадлежит только санктам! Ты всё ещё не понимаешь, Фиамметта?!
+[name="Патия"]  Ты серьёзно веришь, что стала их частью?
+[Character(name="avg_300_phenxi_1#6$1")]
+[name="Фиамметта"]  ......
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Character]
+[Image(image="26_i16",screenadapt="showall")]
+[CameraEffect(effect="Grayscale", amount=0.8, keep=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[delay(time=1)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[CameraEffect(effect="Grayscale", fadetime=0, amount=0, block=true)]
+[Image]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[name="Патия"]  Слишком просто!
+[dialog]
+[character]
+[PlaySound(key="$d_sp_ballista", volume=1)]
+[CameraShake(duration=0.4, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.2, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=false)]
+[delay(time=2)]
+[Character(name="avg_300_phenxi_1#3$1")]
+[CameraShake(duration=0.4, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Фиамметта"]  Угх...
+[Character(name="avg_npc_357_1#6$1")]
+[name="Патия"]  Похоже, ты не такая стойкая, как думала.
+[Character(name="avg_npc_357_1#5$1")]
+[name="Патия"]  Фиамметта, Фиамметта. Подумай хорошенько, умоляю...
+[Character(name="avg_npc_357_1#5$1")]
+[name="Патия"]  Я говорила тебе, что я из Иберии... знаешь, как там? Могу сказать, многие иберийцы даже набожнее латеранцев.
+[name="Патия"]  И что они за это получили?
+[Character(name="avg_npc_357_1#2$1")]
+[name="Патия"]  У жителей Иберии есть фантазии о Латерано за тысячи миль... Это я могу понять.
+[Character(name="avg_npc_357_1#3$1")]
+[name="Патия"]  Но почему либери Латерано, находясь прямо здесь, рядом, всё ещё так радостно отдают жизни за эту кучку санктов, пирующих в собственном закрытом золотом веке?
+[Character(name="avg_npc_357_1#5$1")]
+[name="Патия"]  Почему, Фиамметта?! Скажи мне!
+[Character(name="avg_300_phenxi_1#6$1")]
+[name="Фиамметта"]  ......
+[dialog]
+[Character(name="avg_300_phenxi_1#7$1")]
+[delay(time=0.51)]
+[PlaySound(key="$d_sp_ballista", volume=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[CameraShake(duration=1.7, xstrength=20, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[character]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=false)]
+[delay(time=1)]
+[character(name="avg_npc_357_1#4$1")]
+[name="Патия"]  Ты...
+[Character(name="avg_300_phenxi_1#7$1")]
+[name="Фиамметта"]  С дороги.
+[Character(name="avg_npc_357_1#5$1")]
+[name="Патия"]  Я просто сотрясаю воздух, да?
+[Character(name="avg_300_phenxi_1#7$1")]
+[name="Фиамметта"]  У тебя свои взгляды, Патия.
+[Character(name="avg_300_phenxi_1#8$1")]
+[name="Фиамметта"]  У меня свои.
+[Character(name="avg_npc_357_1#3$1")]
+[name="Патия"]  Тогда скажи!
+[Character(name="avg_npc_357_1#5$1")]
+[name="Патия"]  Объясни! Почему... ты предпочитаешь гнаться за тем, чего никогда не достигнешь? Почему ты не хочешь даже... оглянуться?
+[Character(name="avg_300_phenxi_1#8$1")]
+[name="Фиамметта"]  Я не понимаю, о чём ты.
+[name="Фиамметта"]  Кроме того, разве пара моих слов изменит твоё мнение?
+[Character(name="avg_300_phenxi_1#3$1")]
+[name="Фиамметта"]  Если чьи-то взгляды так легко изменить, значит, они изначально немного стоили.
+[Character(name="avg_npc_357_1#4$1")]
+[name="Патия"]  ......
+[Character(name="avg_300_phenxi_1#7$1")]
+[name="Фиамметта"]  С дороги.
+[name="Фиамметта"]  Я знаю, ты здесь только чтобы задержать меня.
+[name="Фиамметта"]  Но ты знаешь, что не сможешь меня удержать.
+[Character(name="avg_300_phenxi_1#8$1")]
+[name="Фиамметта"]  Нам обеим есть чем заняться.
+[name="Фиамметта"]  Твои спутники... практически ничем не отличаются от обычных граждан. Хочешь, чтобы они расплачивались за тебя?
+[Character(name="avg_300_phenxi_1#7$1")]
+[name="Фиамметта"]  Не хочешь, Патия. Так что отойди и избавь нас обеих от лишних усилий.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Background(image="26_g11_laterano_alley",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$distressed_intro", key="$distressed_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[Character(name="avg_4036_forcer_1#5$1",name2="avg_npc_352_1#1$1",focus=1)]
+[name="Эзелл"]  Мы дома, Сесилия.
+[Character(name="avg_4036_forcer_1#5$1",name2="avg_npc_352_1#1$1",focus=2)]
+[name="Сесилия"]  Эм... у меня нет ключа, я не могу войти... Мистер Эзелл, вы можете...
+[Character(name="avg_4036_forcer_1#5$1",name2="avg_npc_352_1#9$1",focus=2)]
+[name="Сесилия"]  Вы правда в порядке? Вам плохо...? Вы уже давно смотрите вниз.
+[Character(name="avg_4036_forcer_1#7$1",name2="avg_npc_352_1#9$1",focus=1)]
+[name="Эзелл"]  Я в порядке. Позволь мне открыть дверь...
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[playsound(key="$dooropenquite")]
+[Character]
+[Background(image="26_g8_laterano_dwelling",screenadapt="showall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[Character(name="avg_4036_forcer_1#7$1",name2="avg_npc_352_1#5$1",focus=2)]
+[name="Сесилия"]  Почему та женщина сказала, что вы знали наш адрес?
+[Character(name="avg_4036_forcer_1#5$1",name2="avg_npc_352_1#5$1",focus=1)]
+[name="Эзелл"]  ......
+[Character(name="avg_4036_forcer_1#5$1",name2="avg_npc_352_1#1$1",focus=1)]
+[name="Эзелл"]  Сесилия, ты узнаёшь это оружие?
+[Character(name="avg_4036_forcer_1#5$1",name2="avg_npc_352_1#5$1",focus=2)]
+[name="Сесилия"]  Это— мамино защитное ружьё?
+[name="Сесилия"]  Мистер Эзелл... почему у вас мамино ружьё...?
+[Character(name="avg_4036_forcer_1#5$1",name2="avg_npc_352_1#5$1",focus=1)]
+[name="Эзелл"]  Прости, Сесилия...
+[Character(name="avg_4036_forcer_1#5$1",name2="avg_npc_352_1#5$1",focus=2)]
+[name="Сесилия"]  За что прости...?
+[Character(name="avg_4036_forcer_1#5$1",name2="avg_npc_352_1#9$1",focus=2)]
+[name="Сесилия"]  Я правда не понимаю.
+[Character(name="avg_4036_forcer_1#5$1",name2="avg_npc_352_1#8$1",focus=2)]
+[name="Сесилия"]  Вы... Вы знаете, где мама, да?
+[Character(name="avg_4036_forcer_1#5$1",name2="avg_npc_352_1#12$1",focus=1)]
+[name="Эзелл"]  Да, знаю... Прости, Сесилия.
+[name="Эзелл"]  Прости... Я и сам не знаю, за что извиняюсь... Прости.
+[name="Эзелл"]  Сесилия... твоя мама... умерла.
+[name="Эзелл"]  Её больше нет.
+[Character(name="avg_4036_forcer_1#5$1",name2="avg_npc_352_1#12$1",focus=2)]
+[name="Сесилия"]  Если её нет, то где она? Что значит... «умерла»?
+[name="Сесилия"]  Я помню, сегодня утром мама сказала, что уходит куда-то и не может взять меня с собой... Вы ходили туда с ней, мистер Эзелл?
+[Character(name="avg_4036_forcer_1#5$1",name2="avg_npc_352_1#9$1",focus=2)]
+[name="Сесилия"]  Вы можете... отвести меня туда? Всего разок, ненадолго?
+[name="Сесилия"]  Я— я не буду эгоисткой, буду слушаться маму и не останусь там, не буду говорить, что не уйду... так что... так что...
+[Character(name="avg_4036_forcer_1#5$1",name2="avg_npc_352_1#7$1",focus=2)]
+[name="Сесилия"]  Вы можете дать мне увидеть маму ещё раз?
+[name="Сесилия"]  Я ещё не попрощалась с ней.
+[Character(name="avg_4036_forcer_1#5$1",name2="avg_npc_352_1#7$1",focus=1)]
+[name="Эзелл"]  ......
+[dialog]
+[character]
+[stopmusic(fadetime=1)]
+[playsound(key="$d_gen_walk_n")]
+[character(name="avg_npc_355_1#1$1",fadetime=1.5)]
+[delay(time=2)]
+[name="Орен"]  Э-э, что происходит? Почему она плачет, Эзелл? Что ты сделал с бедной малышкой?
+[dialog]
+[playMusic(intro="$mist_intro", key="$mist_loop", volume=0.4)]
+[Character(name="avg_4036_forcer_1#6$1",name2="avg_npc_352_1#5$1",focus=1)]
+[delay(time=0.51)]
+[characteraction(name="left", type="move", xpos=200, power=5, times=1, fadetime=1,block=false)]
+[characteraction(name="right", type="move", xpos=-200, power=0, times=1, fadetime=1.5, block=true)]
+[delay(time=1.5)]
+[name="Эзелл"]  Кто вы? Погодите, эта форма... Вы легат?
+[Character(name="avg_npc_355_1#1$1")]
+[name="Орен"]  Очень зоркие глаза, господин Эзелл.
+[name="Орен"]  По приказу Его Святейшества Папы я здесь, чтобы доставить Сесилию в Базилику.
+[Character(name="avg_4036_forcer_1#2$1")]
+[name="Эзелл"]  ..................
+[Character(name="avg_npc_355_1#1$1")]
+[name="Орен"]  Ой, забыл представиться. Меня зовут Орен Аргиолас. Если хочешь проверить мою личность, можешь воспользоваться своим служебным терминалом из Палаты.
+[Character(name="avg_npc_355_1#4$1")]
+[name="Орен"]  О, нет, и это забыл. Ты ведь его выключил, да?
+[Character(name="avg_4036_forcer_1#9$1")]
+[name="Эзелл"]  Тогда как вы нашли это место?
+[Character(name="avg_npc_355_1#4$1")]
+[name="Орен"]  Господин Эзелл, ты недооцениваешь легата. Думал, за тобой будет сложно проследить? Или думал, что был настолько тщателен, что не оставил ни следа?
+[Character(name="avg_4036_forcer_1#9$1")]
+[name="Эзелл"]  Ваше превосходительство... Если вы собираетесь забрать Сесилию, могу я хотя бы сначала задать несколько вопросов?
+[Character(name="avg_npc_355_1#1$1")]
+[name="Орен"]  Ха-ха, ты забавный, господин. Думаешь, я обязан отвечать на твои вопросы?
+[Character(name="avg_npc_355_1#1$1")]
+[name="Орен"]  Но я не настолько жестокий человек... так что спрашивай.
+[Character(name="avg_4036_forcer_1#9$1")]
+[name="Эзелл"]  Кто такая Сесилия?
+[Character(name="avg_4036_forcer_1#6$1")]
+[name="Эзелл"]  Она... родилась падшим ангелом?
+[Character(name="avg_npc_355_1#4$1")]
+[name="Орен"]  Богатое воображение, Эзелл.
+[Character(name="avg_npc_355_1#1$1")]
+[name="Орен"]  Но всё не так загадочно, как ты думаешь.
+[name="Орен"]  Сесилия — метиска, вот и всё.
+[Character(name="avg_4036_forcer_1#2$1")]
+[name="Эзелл"]  Что? Это невозможно... Ребёнок от смешанной связи санкты не может быть санктой!
+[Character(name="avg_4036_forcer_1#9$1")]
+[name="Эзелл"]  Случаи смешения санктов с другими расами очень редки... но недостаточно редки, чтобы встревожить Латеранскую курию...
+[Character(name="avg_npc_355_1#4$1")]
+[name="Орен"]  Тогда ты прекрасно знаешь причину.
+[name="Орен"]  Потомство санктов и других рас не становится санктами.
+[name="Орен"]  Ребёнок санкты и фелина становится фелином, ребёнок санкты и форте — форте.
+[Character(name="avg_npc_355_1#8$1")]
+[name="Орен"]  У смешанного потомства санктов не появляются ореол и световые крылья, когда они произносят первое слово, и они не могут эмпатически чувствовать других санктов.
+[Character(name="avg_npc_355_1#8$1")]
+[name="Орен"]  Проще говоря, у них не будет ни одного отличительного признака санктов. Без исключений...
+[Character(name="avg_npc_355_1#4$1")]
+[name="Орен"]  Во всяком случае, таково общепринятое мнение.
+[Character(name="avg_4036_forcer_1#7$1")]
+[name="Эзелл"]  Сесилия — исключение.
+[Character(name="avg_npc_355_1#4$1")]
+[name="Орен"]  Она санкта, которой не должна была стать.
+[Character(name="avg_4036_forcer_1#9$1")]
+[name="Эзелл"]  Мой второй вопрос: если Сесилию доставят в Базилику, как Латеранская курия... обойдётся с ней?
+[Character(name="avg_npc_355_1#4$1")]
+[name="Орен"]  Не знаю.
+[Character(name="avg_npc_355_1#9$1")]
+[name="Орен"]  Не смотри на меня так, Эзелл. Если бы я собирался тебе врать, я бы без проблем скормил тебе ложь куда добрее.
+[Character(name="avg_npc_355_1#7$1")]
+[name="Орен"]  Но реальность такова, как ты видишь. Сесилия — «исключение». Я не могу сказать, как Папа с этим поступит.
+[Character(name="avg_npc_355_1#4$1")]
+[name="Орен"]  Но наш Святой Отец... не знаю, какое у тебя о нём впечатление, но, что ж.
+[Character(name="avg_npc_355_1#9$1")]
+[name="Орен"]  По крайней мере, насколько я понимаю, он не известен крайними методами.
+[Character(name="avg_npc_355_1#4$1")]
+[name="Орен"]  И посмотри, какая Сесилия милая. Насколько же надо быть жестокосердным, чтобы причинить ей вред, а?
+[Character(name="avg_4036_forcer_1#6$1")]
+[name="Эзелл"]  Третий вопрос.
+[name="Эзелл"]  Я не могу полностью доверять вашим ответам... Я хочу сопровождать Сесилию в Базилику.
+[Character(name="avg_npc_355_1#4$1")]
+[name="Орен"]  Э-э, это вопрос?
+[Character(name="avg_npc_355_1#1$1")]
+[name="Орен"]  Прости, но на этот «вопрос» тебе придётся простить мне отсутствие ответа...
+[dialog]
+[character]
+[stopmusic(fadetime=1)]
+[name="???"]  Орен, что ты здесь делаешь?
+[dialog]
+[playsound(key="$d_gen_walk_n")]
+[Character(name="avg_300_phenxi_1#3$1",fadetime=1.5)]
+[delay(time=2)]
+[dialog]
+[character]
+[character(name="avg_npc_355_1#10$1")]
+[name="Орен"]  ......
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Dialog]
+[Character]
+[Image]
+

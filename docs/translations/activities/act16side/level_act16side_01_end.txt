@@ -1,0 +1,517 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="26_g7_laterano_ward",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[playMusic(intro="$warm_intro", key="$warm_loop", volume=0.4)]
+[character(name="avg_300_phenxi_1#9$1")]
+[name="Фиамметта"]  Значит, ты уже можешь передвигаться без инвалидной коляски?
+[character(name="avg_npc_353_1#9$2")]
+[name="Лемуэн"]  Да, реабилитация идёт довольно хорошо.
+[name="Лемуэн"]  В прошлом году у нас были гонки на инвалидных колясках со стрельбой, и я победила... а потом врачи запретили мне снова участвовать.
+[character(name="avg_300_phenxi_1#10$1")]
+[name="Фиамметта"]  Чтобы побить твоё мастерство стрельбы, нам, пожалуй, придётся искать Рыцаря-стрелка.
+[character(name="avg_npc_353_1#10$2")]
+[name="Лемуэн"]  О-о, приятно слышать.
+[name="Лемуэн"]  Я была бы ещё счастливее, если бы КОЕ-КТО научился говорить больным несколько приятных слов, как моя дорогая Фиамметта.
+[character(name="avg_300_phenxi_1#9$1")]
+[name="Фиамметта"]  Мостима, ты так и будешь стоять там, притворяясь шторой?
+[character(name="avg_213_mostma_1#2$1")]
+[name="Мостима"]  Ты же знаешь, я не из таких, Лемуэн.
+[character(name="avg_npc_353_1#10$2")]
+[name="Лемуэн"]  Из каких таких? Ты впервые возвращаешься за два-три года. У меня не такая уж хорошая память.
+[character(name="avg_213_mostma_1#11$1")]
+[name="Мостима"]  Ладно. Лемуэн стреляет лучше всех, кого я знаю. Её навыки невероятны.
+[character(name="avg_npc_353_1#10$2")]
+[name="Лемуэн"]  Мм-хм, вот так-то лучше.
+[character(name="avg_npc_353_1#6$2")]
+[name="Лемуэн"]  Эл в порядке в Лунмэне?
+[character(name="avg_213_mostma_1#10$1")]
+[name="Мостима"]  Я недавно её видела. У неё всё отлично.
+[name="Мостима"]  Тебе бы следовало беспокоиться о себе раньше, чем о ней.
+[character(name="avg_npc_353_1#10$2")]
+[name="Лемуэн"]  И я верну тебе эти слова обратно.
+[character(name="avg_npc_353_1#4$2")]
+[name="Лемуэн"]  Как долго ты пробудешь на этот раз?
+[character(name="avg_213_mostma_1#9$1")]
+[name="Мостима"]  Даже не знаю. Но как минимум до конца конференции, кажется, в среду через неделю?
+[character(name="avg_300_phenxi_1#1$1")]
+[name="Фиамметта"]  Во вторник после.
+[character(name="avg_213_mostma_1#7$1")]
+[name="Мостима"]  А, во вторник. В остальном — как решит тот старый чудак. Кто знает, не отправит ли он меня снова на какое-нибудь странное задание.
+[character(name="avg_300_phenxi_1#3$1")]
+[name="Фиамметта"]  Ты только что назвала Его Святейшество...?
+[character(name="avg_213_mostma_1#5$1")]
+[name="Мостима"]  Он не обидится, Фиамметта.
+[character(name="avg_npc_353_1#10$2")]
+[name="Лемуэн"]  Если хочешь остаться подольше, я могла бы тебе помочь.
+[character(name="avg_213_mostma_1#7$1")]
+[name="Мостима"]  Вот как.
+[character(name="avg_npc_353_1#10$2")]
+[name="Лемуэн"]  Ты уже догадалась?
+[character(name="avg_300_phenxi_1#3$1")]
+[name="Фиамметта"]  О чём догадалась? О чём вы двое говорите?
+[character(name="avg_213_mostma_1#7$1")]
+[name="Мостима"]  Ты правда не поняла, Фиамметта?
+[character(name="avg_213_mostma_1#5$1")]
+[name="Мостима"]  Кому мы сдаём отчёты последние полгода?
+[character(name="avg_npc_353_1#4$2")]
+[name="Лемуэн"]  Это было настолько очевидно?
+[character(name="avg_300_phenxi_1#3$1")]
+[name="Фиамметта"]  Что— Что...? Погоди, Лемуэн... ты устроилась в Латеранскую курию? Пока ещё проходишь реабилитацию...?
+[character(name="avg_npc_353_1#9$2")]
+[name="Лемуэн"]  Не волнуйся, это всего лишь секретарская работа.
+[character(name="avg_213_mostma_1#1$1")]
+[name="Мостима"]  Как долго ты собираешься этим заниматься?
+[character(name="avg_npc_353_1#8$2")]
+[name="Лемуэн"]  Пока не уверена.
+[character(name="avg_300_phenxi_1#4$1")]
+[name="Фиамметта"]  Ты вернёшься в Гвардию?
+[character(name="avg_npc_353_1#2$2")]
+[name="Лемуэн"]  Теперь вряд ли.
+[character(name="avg_300_phenxi_1#5$1")]
+[name="Фиамметта"]  Твоё мастерство стрельбы вот так взять и похоронить... это непостижимое расточительство.
+[character(name="avg_npc_353_1#10$2")]
+[name="Лемуэн"]  Ты слишком высокого обо мне мнения, Фиамметта, хотя я всё испортила.
+[character(name="avg_300_phenxi_1#5$1")]
+[name="Фиамметта"]  ......
+[name="Фиамметта"]  Это была не твоя вина.
+[character(name="avg_npc_353_1#6$2")]
+[name="Лемуэн"]  И не твоя.
+[character(name="avg_npc_353_1#9$2")]
+[name="Лемуэн"]  Не бери на себя слишком много.
+[character(name="avg_300_phenxi_1#6$1")]
+[name="Фиамметта"]  Придёт день, когда я разберусь с ним.
+[character(name="avg_npc_353_1#8$2")]
+[name="Лемуэн"]  Ну что ж. Мостима...
+[character(name="avg_npc_353_1#10$2")]
+[name="Лемуэн"]  Можно я потру тебе рога?
+[character(name="avg_213_mostma_1#5$1")]
+[name="Мостима"]  Нет.
+[character(name="avg_npc_353_1#5$2")]
+[name="Лемуэн"]  Вредина.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Background]
+[Image(image="26_i03", fadetime=2,xScale=1, yScale=1,x=150, y=-80)]
+[ImageTween(xScaleTo=0.8, yScaleTo=0.8, duration=40,xTo=0, yTo=0,block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+Лемуэн смотрит в окно, а Мостима стоит рядом, рассеянно играя цветами в руках.
+В одно мгновение Фиамметта возвращается в прошлое.
+Солнце светит ярко и прекрасно во время латеранской весны, а в воздухе висит лёгкая прохлада.
+За окном она видит крыши церквей, больших и малых. То тут, то там по небу проносятся птицы.
+В обычное время Лемуэн безмятежна, лишь изредка роняет слово-другое. Рядом с ней атмосфера смягчается.
+Отстранённая Мостима незаметно расслабляется, не осознавая, что по губам её скользит улыбка.
+......
+Как всегда.
+Словно ничего этого не было.
+[stopmusic(fadetime=2)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+Но это лишь иллюзия.
+После той ночи она больше не могла спокойно спать.
+[dialog]
+[Character]
+[Image]
+[delay(time=2)]
+[Background(image="26_g7_laterano_ward",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[character(name="avg_300_phenxi_1#5$1")]
+[name="Фиамметта"]  Лемуэн...
+[character(name="avg_213_mostma_1#1$1")]
+[name="Мостима"]  Кое-что меня беспокоит, Лемуэн.
+[character(name="avg_213_mostma_1#9$1")]
+[name="Мостима"]  В этой больнице правда так много добровольцев?
+[character(name="avg_npc_353_1#1$2")]
+[name="Лемуэн"]  Хм? Полагаю.
+[Dialog]
+[Character]
+[playsound(key="$doorknockquite")]
+[Delay(time=1)]
+[character(name="avg_npc_353_1#1$2")]
+[name="Лемуэн"]  Входите.
+[Dialog]
+[Character]
+[playsound(key="$d_gen_walk_n")]
+[character(name="avg_npc_366_1#1$1",fadetime=1.5)]
+[delay(time=2)]
+[name="Добросовестный врач"]  Синьора Лемуэн, взгляните на это...
+[name="Добросовестный врач"]  О, у вас гости?
+[character(name="avg_npc_353_1#9$2")]
+[name="Лемуэн"]  Всё в порядке, это мои старые боевые товарищи.
+[character(name="avg_npc_366_1#1$1")]
+[name="Добросовестный врач"]  Боевые товарищи... Не хотите сказать—!
+[character(name="avg_npc_353_1#9$2")]
+[name="Лемуэн"]  Верно.
+[character(name="avg_npc_366_1#1$1")]
+[name="Добросовестный врач"]  В таком случае, может, все трое взглянете на эти результаты анализов...
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[Character]
+[Background(image="26_g4_laterano_cathedralliving",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$path_intro", key="$path_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Delay(time=2)]	
+[character(name="avg_npc_361_1#1$1",name2="avg_npc_355_1#1$1",focus=1)]
+[name="Веллив"]  Орен, ты понимаешь, что делаешь?
+[character(name="avg_npc_361_1#1$1",name2="avg_npc_355_1#4$1",focus=2)]
+[name="Орен"]  Может, ты будешь так любезен и объяснишь мне?
+[character(name="avg_npc_361_1#3$1",name2="avg_npc_355_1#4$1",focus=1)]
+[name="Веллив"]  Она не сочтёт твои методы просто «личным поведением».
+[character(name="avg_npc_361_1#3$1",name2="avg_npc_355_1#1$1",focus=2)]
+[name="Орен"]  Она решит, что мы нарочно демонстрируем «латеранскую позицию».
+[character(name="avg_npc_361_1#3$1",name2="avg_npc_355_1#1$1",focus=1)]
+[name="Веллив"]  Одна оплошность — и это станет дипломатическим инцидентом.
+[character(name="avg_npc_361_1#3$1",name2="avg_npc_355_1#4$1",focus=2)]
+[name="Орен"]  Разве не этого ты и хочешь?
+[character(name="avg_npc_361_1#3$1",name2="avg_npc_355_1#8$1",focus=2)]
+[name="Орен"]  Конфликт порождает проблемы, проблемы требуют решения, решению нужен канал.
+[character(name="avg_npc_361_1#3$1",name2="avg_npc_355_1#9$1",focus=2)]
+[name="Орен"]  Латерано предлагает совершенно новый способ решать проблемы.
+[character(name="avg_npc_361_1#3$1",name2="avg_npc_355_1#9$1",focus=1)]
+[name="Веллив"]  И мы предлагаем этот способ при двух условиях: то, что мы говорим, должно иметь достаточный вес, и то, что мы говорим, должно быть «уместным».
+[character(name="avg_npc_361_1#3$1",name2="avg_npc_355_1#2$1",focus=2)]
+[name="Орен"]  Верно, Латерано нужна «уместная позиция». Если бы мы приносили за стол лишь обычный бросок костей, кому бы было нужно Латерано?
+[character(name="avg_npc_361_1#3$1",name2="avg_npc_355_1#4$1",focus=2)]
+[name="Орен"]  —Разве не так, Ваше Святейшество?
+[Dialog]
+[Character]
+[playsound(key="$d_gen_walk_n")]
+[character(name="avg_npc_356_1#1$1",fadetime=1.5)]
+[delay(time=2)]
+[name="Папа"]  Ты согласна с ним, Вел?
+[character(name="avg_npc_361_1#1$1")]
+[name="Веллив"]  Он строит из себя умника.
+[name="Веллив"]  Причина, по которой Латерано стоит на этой земле, и по которой легаты могут пересекать любые границы, — вера, которой обладает Латерано.
+[character(name="avg_npc_361_1#3$1",name2="avg_npc_355_1#2$1",focus=2)]
+[name="Орен"]  Нет, легатам дают проход именно благодаря самому Латерано, Ваше Высокопреосвященство.
+[character(name="avg_npc_361_1#3$1",name2="avg_npc_355_1#4$1",focus=2)]
+[name="Орен"]  Мы все прекрасно знаем, что истинная латеранская вера не простирается за пределы санктов. Простите, но вас может постичь разочарование, если вы рассчитываете с её помощью вершить дела.
+[character(name="avg_npc_361_1#5$1",name2="avg_npc_355_1#4$1",focus=1)]
+[name="Веллив"]  Орен, если ты ищешь смерти, можешь подать заявление через надлежащие инстанции.
+[character(name="avg_npc_356_1#10$1")]
+[name="Папа"]  Честно говоря, я никогда не понимал, как вам двоим удаётся так много ссориться.
+[character(name="avg_npc_355_1#1$1")]
+[name="Орен"]  Когда я возвращался из Виктории в Латерано, герцог Гододдин задал мне вопрос, и, думаю, я не в силах на него ответить.
+[character(name="avg_npc_355_1#8$1")]
+[name="Орен"]  Он спросил: «Есть ли в Латерано хоть что-то, что заставит меня приехать?»
+[character(name="avg_npc_361_1#4$1")]
+[name="Веллив"]  ......
+[character(name="avg_npc_355_1#2$1")]
+[name="Орен"]  Ваше Святейшество, когда мы сядем за игорный стол, хватит ли карт в нашей руке?
+[Dialog]
+[Character]
+[playsound(key="$d_gen_walk_n")]
+[character(name="avg_npc_358_1#1$1",fadetime=1.5)]
+[delay(time=2)]
+[stopmusic(fadetime=2)]
+[name="Апостольский рыцарь"]  Ваше Святейшество, Мостима желает с вами поговорить.
+[name="Апостольский рыцарь"]  Она говорит, что её доклад не должен слышать никто другой.
+[character(name="avg_npc_355_1#4$1")]
+[name="Орен"]  Тогда мы не будем вам мешать.
+[character(name="avg_npc_356_1#1$1")]
+[name="Папа"]  Можете идти.
+[dialog]
+[character(name="avg_npc_361_1#1$1",name2="avg_npc_355_1#1$1")]
+[Delay(time=1)]
+[playsound(key="$d_gen_walk_n")]
+[character(fadetime=1.5)]
+[delay(time=2)] 
+[dialog]
+[playMusic(intro="$ponder_intro", key="$ponder_loop", volume=0.4)]
+[character(name="avg_npc_356_1#1$1")]
+[name="Папа"]  Соедините.
+[character(name="avg_npc_358_1#1$1")]
+[name="Апостольский рыцарь"]  Понял.
+[PlaySound(key="$d_gen_transmissionget")]
+[Dialog]
+[Character]
+[delay(time=1.5)]
+[CharacterCutin(widgetID="1", name="avg_213_mostma_1#1$1", style="cutin", fadestyle= "horiz_expand_center", fadetime=0.5, offsetx=-300, width=200, block=true)]
+[name="Мостима"]  Время и правда летит, Ваше Святейшество.
+[character(name="char_empty",name2="avg_npc_356_1#9$1",focus=2)]
+[name="Папа"]  Давненько, дитя моё. Лемуэн в порядке?
+[character(name="char_empty",name2="avg_npc_356_1#9$1",focus=-1)]
+[name="Мостима"]  От вас ничего не скроешь.
+[name="Мостима"]  Мы увидели кое-что интересное в этой больнице.
+[character(name="char_empty",name2="avg_npc_356_1#1$1",focus=2)]
+[name="Папа"]  Продолжай.
+[character(name="char_empty",name2="avg_npc_356_1#1$1",focus=-1)]
+[name="Мостима"]  Я видела результаты медосмотра, и некоторые признаки выглядят ооочень знакомо.
+[character(name="char_empty",name2="avg_npc_356_1#8$1",focus=2)]
+[name="Папа"]  Не говори больше ничего, пока не вернёшься в Базилику, Мостима.
+[character(name="char_empty",name2="avg_npc_356_1#8$1",focus=-1)]
+[name="Мостима"]  Поняла. Фиамметта найдёт того, кому принадлежат эти результаты.
+[playsound(key="$transmission")]
+[dialog]
+[CharacterCutin(widgetID="1", block=true)]
+[delay(time=1)]
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="26_g2_laterano_cathedralhall",screenadapt="showall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[character(name="avg_npc_355_1#2$1")]
+[name="Орен"]  Я знаю, больница, где поправляется Лемуэн, находится в... пагусе Стевонус.
+[name="Орен"]  Стевонус.
+[character(name="avg_npc_355_1#3$1")]
+[name="Орен"]  Что-то, что заставило Мостиму воспользоваться специальной линией...
+[name="Орен"]  ......
+[character(name="avg_npc_355_1#6$1")]
+[name="Орен"]  О, хватит меня мучить.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Background(image="26_g7_laterano_ward",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$path_intro", key="$path_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[character(name="avg_npc_367_1#1$1",name2="avg_npc_352_1#1$1",focus=1)]
+[name="Приветливый санитар"]  Сесилия, ты хорошо себя чувствуешь?
+[character(name="avg_npc_367_1#1$1",name2="avg_npc_352_1#1$1",focus=2)]
+[name="Сесилия"]  Раньше у меня сильно болела голова... Сейчас немного лучше.
+[character(name="avg_npc_367_1#1$1",name2="avg_npc_352_1#1$1",focus=1)]
+[name="Приветливый санитар"]  Тогда я вынесу тебя.
+[character(name="avg_npc_367_1#1$1",name2="avg_npc_352_1#5$1",focus=2)]
+[name="Сесилия"]  Вынести...? Кто вы?
+[stopmusic(fadetime=2)]
+[Dialog]
+[Character]
+[playsound(key="$d_gen_walk_n")]
+[character(name="avg_npc_357_1#1$1",fadetime=1.5)]
+[delay(time=2)]
+[name="Патия"]  Мы твои спутники, Сесилия. Тебя кое-кто ждёт.
+[character(name="avg_npc_352_1#1$1")]
+[name="Сесилия"]  Мама?
+[character(name="avg_npc_352_1#1$1",name2="avg_npc_357_1#2$1",focus=2)]
+[name="Патия"]  Боюсь, это не она.
+[name="Патия"]  Твоя мама не вернётся, Сесилия.
+[character(name="avg_npc_352_1#5$1",name2="avg_npc_357_1#2$1",focus=1)]
+[name="Сесилия"]  Почему?
+[character(name="avg_npc_352_1#5$1",name2="avg_npc_357_1#2$1",focus=2)]
+[name="Патия"]  Прости, я не могу тебе этого объяснить.
+[name="Патия"]  Но кое-кто может. Я отведу тебя к нему.
+[character(name="avg_npc_352_1#4$1",name2="avg_npc_357_1#2$1",focus=1)]
+[name="Сесилия"]  Простите, мисс, но я хочу сначала найти маму.
+[character(name="avg_npc_357_1#6$1")]
+[name="Патия"]  Я правда не умею общаться с детьми. Прости, Сесилия, хочешь ты или нет, но я должна тебя забрать. Здесь ты в опасности.
+[Dialog]
+[Character]
+[delay(time=0.51)]
+[playsound(key="$rungeneral")]
+[character(name="avg_4036_forcer_1#2$1",fadetime=0.8)]
+[delay(time=1.5)]
+[name="Эзелл"]  Сесилия!
+[character(name="avg_npc_357_1#6$1")]
+[name="Патия"]  Гр-р, слишком быстро...
+[playMusic(intro="$nervous_intro", key="$nervous_loop", volume=0.4)]
+[character(name="avg_4036_forcer_1#2$1")]
+[name="Эзелл"]  Кто вы? Что вы делаете с Сесилией?
+[character(name="avg_npc_357_1#6$1")]
+[name="Патия"]  Тебе не положено знать, санкта.
+[name="Патия"]  Сесилия с самого начала была нашей спутницей. Это ты её забираешь.
+[character(name="avg_4036_forcer_1#6$1")]
+[name="Эзелл"]  В таком случае, пожалуйста, назовите фамилию её родителей, домашний адрес, идентификационный номер и вашу кровную или законную связь с ней.
+[character(name="avg_npc_357_1#3$1")]
+[name="Патия"]  Тьфу, нотариальная палата тебе мозги промыла.
+[character(name="avg_4036_forcer_1#6$1")]
+[name="Эзелл"]  Если у вас есть надлежащие основания забрать Сесилию, можете мне сказать, и я учту это в своём решении.
+[character(name="avg_npc_357_1#6$1")]
+[name="Патия"]  Если бы ты был либери, я бы подумала. Но такие санкты, как ты... без шансов.
+[character(name="avg_4036_forcer_1#3$1")]
+[name="Эзелл"]  Ты носишь латеранский символ. Ты сама либери из Латерано. Почему ты ненавидишь санктов?
+[character(name="avg_npc_357_1#6$1")]
+[name="Патия"]  Слушай сюда, ты, мразь из Нотариальной палаты.
+[character(name="avg_npc_357_1#3$1")]
+[name="Патия"]  Вторая вещь, которую я ненавижу в жизни сильнее всего, — это когда такие, как ты, самоуверенно решают, будто каждый либери, живущий в Латерано, просто обязан отлично ладить с санктами!
+[Dialog]
+[character]
+[stopmusic(fadetime=1)]
+[PlaySound(key="$e_atk_arrow_h", volume=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.2, block=true)]
+[character(name="avg_4036_forcer_1#2$1")]
+[characteraction(name="middle", type="move", xpos=100, fadetime=0.5,block=false)]
+[delay(time=1.5)]
+[playMusic(intro="$exciting_intro", key="$exciting_loop", volume=0.4)]
+[PlaySound(key="$bullet_loading", volume=1)]
+[name="Эзелл"]  Если вы не собираетесь разъяснить основания, я не позволю вам забрать Сесилию.
+[character]
+[character(name="avg_npc_357_1#6$1")]
+[name="Патия"]  Не тебе решать.
+[name="Патия"]  Я его задержу. Забирай Сесилию.
+[character(name="avg_npc_367_1#1$1",name2="avg_npc_352_1#1$1",focus=1)]
+[name="Приветливый санитар"]  Хорошо.
+[name="Приветливый санитар"]  Прости, Сесилия. Потерпи немного.
+[dialog]
+[character(name="avg_npc_352_1#8$1")]
+[name="Сесилия"]  ...Не хочу.
+[Dialog]
+[Character]
+[PlaySound(key="$d_gen_explo_n")]
+[CameraShake(duration=2, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[Blocker(a=0.5, r=255, g=255, b=255, fadetime=2, block=true)]
+[delay(time=1)]
+[Character]
+[name="Патия"]  Что происходит?! Что это был за взрыв? И дым?!
+[name="Приветливый санитар"]  Окно...! Наверное, это когда...
+[Dialog]
+[Character]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[Background(image="26_g7_laterano_ward",screenadapt="showall")]
+[CameraEffect(effect="Grayscale", amount=0.8, keep=true)]
+[character(name="avg_4036_forcer_1#7$1")]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[Delay(time=1)]
+[name="Эзелл"]  Только что был сильный сквозняк. Я закрою окно, чтобы она не простудилась.
+[Dialog]
+[character]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[CameraEffect(effect="Grayscale", fadetime=0, amount=0, block=true)]
+[Blocker(a=0.5, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[name="Патия"]  Чёртов экзекутор!
+[name="Патия"]  Дам тебе один совет! Если тебе действительно небезразлична Сесилия, не отдавай её Нотариальной палате или Латеранской курии! Иначе пожалеешь!
+[dialog]
+[character(name="avg_4036_forcer_1#7$1")]
+[name="Эзелл"]  ......
+[name="Эзелл"]  Сесилия, держись крепко.
+[character(name="avg_npc_352_1#1$1")]
+[name="Сесилия"]  Ага...
+[dialog]
+[character]
+[playsound(key="$rungeneral")]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=1, block=true)]
+[delay(time=1)]
+[Dialog]
+[Character]
+[Background(image="26_g11_laterano_alley",screenadapt="showall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[character(name="avg_4036_forcer_1#7$1")]
+[name="Эзелл"]  Ты в порядке?
+[character(name="avg_npc_352_1#4$1")]
+[name="Сесилия"]  Да.
+[character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  Хорошо. Значит, нужно от них вырваться.
+[character]
+[Dialog]
+[playsound(key="$rungeneral")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic(fadetime=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="26_g7_laterano_ward",screenadapt="showall")]
+[Delay(time=1)]
+[Blocker(a=0.5, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[playMusic(intro="$mist_intro", key="$mist_loop", volume=0.4)]
+[character(name="avg_npc_367_1#1$1")]
+[name="Приветливый санитар"]  Он нас послушает...?
+[character(name="avg_npc_357_1#2$1")]
+[name="Патия"]  Конечно нет. Санкты — кучка беспечных идиотов, но те, кто в Нотариальной палате, даже «беспечности» лишены.
+[character(name="avg_npc_357_1#3$1")]
+[name="Патия"]  Послушает он или нет, но сначала нужно убедиться, что Сесилия... в наших руках, и только потом действовать.
+[character(name="avg_npc_367_1#1$1")]
+[name="Приветливый санитар"]  Тогда нужно срочно сообщить остальным.
+[character(name="avg_npc_357_1#2$1")]
+[name="Патия"]  Уже сделано.
+[character(name="avg_npc_367_1#1$1")]
+[name="Приветливый санитар"]  А?
+[character(name="avg_npc_357_1#1$1")]
+[name="Патия"]  Пока я с ним разговаривала.
+[character(name="avg_npc_367_1#1$1")]
+[name="Приветливый санитар"]  О-о, ты хотела задержать его, чтобы успеть передать весть...
+[character(name="avg_npc_357_1#6$1")]
+[name="Патия"]  Ему от нас не уйти.
+[dialog]
+[character]
+[playsound(key="$d_gen_walk_n")]
+[character(name="avg_300_phenxi_1#1$1",fadetime=1.5)]
+[delay(time=2)]
+[name="Фиамметта"]  Почему дверь этой палаты была открыта?
+[character(name="avg_300_phenxi_1#3$1")]
+[name="Фиамметта"]  Что... Это ты, Патия?
+[character(name="avg_npc_357_1#4$1")]
+[name="Патия"]  ......
+[character(name="avg_300_phenxi_1#1$1")]
+[name="Фиамметта"]  В этой палате лежала восьмилетняя девочка-санкта?
+[character(name="avg_npc_357_1#6$1")]
+[name="Патия"]  Нет.
+[character(name="avg_300_phenxi_1#1$1")]
+[name="Фиамметта"]  По дороге сюда я слышала взрыв. Ты к этому причастна?
+[character(name="avg_npc_357_1#3$1")]
+[name="Патия"]  Что странного в взрывах в Латерано?
+[character(name="avg_300_phenxi_1#3$1")]
+[name="Фиамметта"]  Ты правда та Патия, которую я знаю?
+[character(name="avg_npc_357_1#2$1")]
+[name="Патия"]  Фиамметта. Девочка, которую ты ищешь, уже покинула больницу.
+[dialog]
+[character(name="avg_300_phenxi_1#1$1")]
+[delay(time=1)]
+[characteraction(name="middle", type="move", xpos=-100, fadetime=1.5,block=false)]
+[playsound(key="$d_gen_walk_n")]
+[delay(time=2)]
+[character(name="avg_300_phenxi_1#1$1")]
+[name="Фиамметта"]  (Её здесь точно нет...)
+[character(name="avg_300_phenxi_1#7$1",name2="avg_npc_357_1#6$1",focus=1)]
+[name="Фиамметта"]  Почему ты здесь?
+[character(name="avg_300_phenxi_1#7$1",name2="avg_npc_357_1#6$1",focus=2)]
+[name="Патия"]  Что, тебе можно появляться в Центральной больнице Стевонуса, а мне нет?
+[character(name="avg_300_phenxi_1#7$1",name2="avg_npc_357_1#6$1",focus=1)]
+[name="Фиамметта"]  Гвардия тоже ищет эту девочку? Откуда у тебя сведения?
+[character(name="avg_300_phenxi_1#7$1",name2="avg_npc_357_1#6$1",focus=2)]
+[name="Патия"]  Я давно ушла из Понтифика Кохорс. Разве ты не была телохранителем легата? Что, теперь вернулась в Латерано и ищешь какую-то девочку-санкту?
+[name="Патия"]  Ты ведь обожаешь быть среди санктов?
+[character(name="avg_300_phenxi_1#7$1",name2="avg_npc_357_1#5$1",focus=2)]
+[name="Патия"]  Либери вроде тебя все...
+[character(name="avg_300_phenxi_1#5$1",name2="avg_npc_357_1#5$1",focus=1)]
+[name="Фиамметта"]  Патия. Что с тобой случилось с тех пор, как я ушла?
+[character(name="avg_300_phenxi_1#5$1",name2="avg_npc_357_1#6$1",focus=2)]
+[name="Патия"]  Не спрашивай так, будто тебе правда небезразлично.
+[character(name="avg_300_phenxi_1#6$1")]
+[name="Фиамметта"]  Хватит. Можешь не говорить со мной в таком тоне.
+[character(name="avg_300_phenxi_1#7$1")]
+[name="Фиамметта"]  Если девочки здесь нет, мне незачем больше тратить на тебя время.
+[dialog]
+[playsound(key="$d_gen_walk_n")]
+[character(fadetime=1.5)]
+[delay(time=2)] 
+[character(name="avg_npc_357_1#2$1")]
+[name="Патия"]  Забудь о том, что случилось со мной. Тебе стоит задуматься, что творишь ты сама, Фиамметта... госпожа Ветеран.
+[dialog]
+[Character]
+[playsound(key="$d_gen_transmissionget")]
+[delay(time=1)]
+[name="???"]  Тск-тск, Патия. Я-то думал, ты любишь свою драгоценную Фиамметту. Надо же, снова встретились, и ты с ней так жестока?
+[character(name="avg_npc_357_1#6$1")]
+[name="Патия"]  Тебе-то что? И что насчёт парня из Нотариальной палаты? Каков твой план?
+[character(name="avg_npc_357_1#6$1",focus=-1)]
+[name="???"]  Не будь такой грубой, Патия. Возможно, у меня есть решение даже лучше.
+[name="???"]  Но мне понадобится от тебя ещё одна маленькая услуга.
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[Dialog]
+[Character]
+[Image]
+

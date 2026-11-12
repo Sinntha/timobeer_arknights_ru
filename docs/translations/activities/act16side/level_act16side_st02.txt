@@ -1,0 +1,635 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="26_g9_laterano_street",screenadapt="coverall")]
+[playMusic(intro="$m_dia_street_intro", key="$m_dia_street_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[character(name="avg_npc_262_1#2$1",name2="avg_npc_263_1#1$1",fadetime=1)]
+[delay(time=1)]
+[character(name="avg_npc_262_1#2$1",name2="avg_npc_263_1#1$1",focus=1)]
+[name="Скиурус"]  Я относилась к этому как к отпуску в Латерано... Никогда бы не подумала, что такое случится.
+[character(name="avg_npc_262_1#1$1",name2="avg_npc_263_1#1$1",focus=1)]
+[name="Скиурус"]  Кьерваг ведь тоже теократия, почему мы не могли сделать то же самое?
+[character(name="avg_npc_262_1#1$1",name2="avg_npc_263_1#1$1",focus=2)]
+[name="Юкатан"]  Латерано гораздо влиятельнее. Легаты были частью плана Апостола.
+[character(name="avg_npc_262_1#1$1",name2="avg_npc_263_1#1$1",focus=2)]
+[name="Юкатан"]  У нас просто нет такой основы.
+[character(name="avg_npc_262_1#2$1",name2="avg_npc_263_1#1$1",focus=1)]
+[name="Скиурус"]  Влияние, значит? Только покинув Кьерваг, я поняла, каким хлопотным бывает влияние.
+[character(name="avg_npc_262_1#2$1",name2="avg_npc_263_1#1$1",focus=1)]
+[name="Скиурус"]  Поразительно, как Энциодес сумел в одиночку договориться с соседними странами.
+[character(name="avg_npc_262_1#2$1",name2="avg_npc_263_1#4$1",focus=2)]
+[name="Юкатан"]  Влияние Святой тоже растёт. У нас есть свои преимущества.
+[character(name="avg_npc_262_1#9$1",name2="avg_npc_263_1#4$1",focus=1)]
+[name="Скиурус"]  Но ты правда думаешь, что то, о чём говорит латеранский Папа, возможно?
+[character(name="avg_npc_262_1#9$1",name2="avg_npc_263_1#6$1",focus=2)]
+[name="Юкатан"]  Не знаю.
+[character(name="avg_npc_262_1#9$1",name2="avg_npc_263_1#6$1",focus=2)]
+[name="Юкатан"]  Я не могу представить мир, где все страны так тесно переплетены друг с другом. Это звучит как мечта, а может, как кошмар.
+[character(name="avg_npc_262_1#9$1",name2="avg_npc_263_1#1$1",focus=2)]
+[name="Юкатан"]  Но никто не может игнорировать чудо, случившееся в тот день, или речь Папы.
+[character(name="avg_npc_262_1#9$1",name2="avg_npc_263_1#6$1",focus=2)]
+[name="Юкатан"]  Латерано действительно благословенный город?
+[character(name="avg_npc_262_1#1$1")]
+[name="Скиурус"]  Что санкты обо всём этом думают, Эзелл?
+[character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  А? Ну, э-э... это было ошеломляюще?
+[character(name="avg_npc_262_1#2$1")]
+[name="Скиурус"]  Так и думала. Похоже, этот колокол не звонил тысячи лет.
+[character(name="avg_npc_262_1#1$1")]
+[name="Скиурус"]  Что теперь будет с Латерано?
+[character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  Возможно, не так уж много, судя по тому, что я знаю о латеранцах. Или, может, так везде.
+[character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  Поворотные моменты истории не всегда кажутся такими уж важными в тот момент.
+[character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  Но мы действительно чувствуем, что перемены происходят, и возьмём на себя свои обязанности и ответственность.
+[character(name="avg_npc_262_1#3$1")]
+[name="Скиурус"]  Хорошо сказано, брат.
+[character(name="avg_npc_262_1#1$1")]
+[name="Скиурус"]  Можешь оставить нас здесь. За нами уже едет машина.
+[character(name="avg_npc_263_1#8$1")]
+[name="Юкатан"]  Спасибо.
+[character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  Не проблема. Кардинал Веллив в больнице неподалёку. Я доложу ей лично.
+[character(name="avg_npc_262_1#1$1")]
+[name="Скиурус"]  Передайте ей нашу благодарность.
+[character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  Рад, что вы довольны. Таковы были её указания.
+[character(name="avg_npc_262_1#1$1")]
+[name="Скиурус"]  От неё ничего не ускользнёт, да?
+[character(name="avg_npc_262_1#3$1")]
+[name="Скиурус"]  Слушай, можешь сфотографировать меня с мужем?
+[character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  Конечно.
+[dialog]
+[character(name="avg_npc_262_1#11$1",name2="avg_npc_263_1#8$1")]
+[delay(time=1)]
+[playsound(key="$skill_flash")]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.2, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  Как получилось?
+[character(name="avg_npc_262_1#11$1")]
+[name="Скиурус"]  Ты довольно хороший фотограф.
+[character(name="avg_npc_263_1#8$1")]
+[name="Юкатан"]  Спасибо.
+[character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  Пожалуйста.
+[Dialog]
+[character(name="avg_npc_262_1#11$1",name2="avg_npc_263_1#8$1")]
+[delay(time=1)]
+[playsound(key="$d_gen_walk_n")]
+[character(fadetime=2,block=true)]
+[Delay(time=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[character(name="avg_213_mostma_1#9$1")]
+[name="Мостима"]  Слушай, Фиамметта, тебе не кажется, что твои шаги стали тяжелее обычного?
+[character(name="avg_300_phenxi_1#3$1")]
+[name="Фиамметта"]  С чего вдруг?
+[character(name="avg_213_mostma_1#9$1")]
+[name="Мостима"]  Ты не чувствуешь тяжести на плечах после того, что сказал Его Святейшество?
+[character(name="avg_300_phenxi_1#1$1")]
+[name="Фиамметта"]  Ближе к делу.
+[character(name="avg_213_mostma_1#11$1")]
+[name="Мостима"]  Ну, я думаю, мне пора сменить карьеру. Мне не очень подходит работа с большой ответственностью.
+[character(name="avg_213_mostma_1#10$1")]
+[name="Мостима"]  А ты, кажется, как раз та девушка, которая могла бы взять мою—
+[character(name="avg_300_phenxi_1#6$1")]
+[name="Фиамметта"]  Размечталась.
+[character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  Добрый день.
+[character(name="avg_213_mostma_1#5$1")]
+[name="Мостима"]  Давно не виделись, Эзелл.
+[character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  Прошло всего две недели...
+[character(name="avg_300_phenxi_1#3$1")]
+[name="Фиамметта"]  Ты на задании?
+[character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  Поручение от кардинала Веллив. Я как раз собирался доложить ей.
+[character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  Это моё последнее задание в Латерано.
+[character(name="avg_213_mostma_1#10$1")]
+[name="Мостима"]  Неплохо. Когда увидишь мир, поймёшь, какое это скучное место.
+[character(name="avg_213_mostma_1#10$1")]
+[name="Мостима"]  Там не так много отличных десертов, но... жизнь ведь не только в удовольствиях, не так ли?
+[character(name="avg_300_phenxi_1#1$1")]
+[name="Фиамметта"]  Значит, ты идёшь к Веллив? Где она?
+[character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  Центральная больница Стевонуса.
+[character(name="avg_300_phenxi_1#1$1")]
+[name="Фиамметта"]  ......
+[character(name="avg_213_mostma_1#5$1")]
+[name="Мостима"]  Тогда пойдём вместе. Нам по пути.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[Character]
+[Background(image="26_g7_laterano_ward",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$dignified_intro", key="$dignified_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[character(name="avg_npc_361_1#1$1")]
+[name="Веллив"]  Ты уже решила?
+[character(name="avg_npc_353_1#1$2")]
+[name="Лемуэн"]  Да, решила.
+[character(name="avg_npc_361_1#1$1")]
+[name="Веллив"]  Я думала, тебе понадобится больше времени на раздумья.
+[character(name="avg_npc_353_1#2$2")]
+[name="Лемуэн"]  Я просто почувствовала, что не могу оставаться единственной, кто стоит на месте, когда все остальные уже сделали следующий шаг.
+[character(name="avg_npc_361_1#6$1")]
+[name="Веллив"]  Тогда мне нечего добавить. Я рада, что ты согласилась.
+[character(name="avg_npc_361_1#6$1")]
+[name="Веллив"]  Замечательно, что в такое время к нам присоединяется кто-то вроде тебя.
+[dialog]
+[character]
+[playsound(key="$d_gen_walk_n")]
+[character(name="avg_4036_forcer_1#1$1",fadetime=1,block=true)]
+[delay(time=2)]
+[character]
+[playsound(key="$d_gen_walk_n")]
+[character(name="avg_213_mostma_1#10$1",name2="avg_300_phenxi_1#1$1",fadetime=1,block=true)]
+[delay(time=3)]
+[character(name="avg_213_mostma_1#10$1")]
+[name="Мостима"]  Я знала, что ты будешь здесь, Веллив.
+[character(name="avg_npc_361_1#4$1")]
+[name="Веллив"]  Как ты...?
+[character(name="avg_300_phenxi_1#1$1")]
+[name="Фиамметта"]  Мы встретили Эзелла.
+[character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  Посланники из Кьервага добрались до места назначения.
+[character(name="avg_npc_361_1#6$1")]
+[name="Веллив"]  Хорошая работа.
+[character(name="avg_npc_361_1#6$1")]
+[name="Веллив"]  Но пока не уходи. У меня есть ещё одно задание, где мне пригодится твоё присутствие.
+[character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  Понял.
+[character(name="avg_npc_361_1#5$1")]
+[name="Веллив"]  До следующей недели, Лемуэн.
+[character(name="avg_npc_353_1#9$2")]
+[name="Лемуэн"]  До встречи.
+[dialog]
+[character(name="avg_npc_361_1#5$1")]
+[delay(time=1)]
+[playsound(key="$d_gen_walk_n")]
+[character(fadetime=2,block=true)]
+[Delay(time=2)]
+[character(name="avg_300_phenxi_1#1$1")]
+[name="Фиамметта"]  Ты решила вступить в Седьмой трибунал, Лемуэн?
+[character(name="avg_npc_353_1#9$2")]
+[name="Лемуэн"]  Уже приступила.
+[character(name="avg_300_phenxi_1#1$1")]
+[name="Фиамметта"]  Хм, там будет непросто после этой конференции.
+[character(name="avg_npc_353_1#10$2")]
+[name="Лемуэн"]  Но разве мы не идеальная пара?
+[character(name="avg_300_phenxi_1#1$1")]
+[name="Фиамметта"]  Полагаю.
+[character(name="avg_npc_353_1#9$2")]
+[name="Лемуэн"]  Вы все выбрали свои пути. Мне тоже пора подумать, что я могу сделать.
+[character(name="avg_213_mostma_1#10$1")]
+[name="Мостима"]  Кстати, я как раз говорила с Фиамметтой об уходе с должности легата.
+[character(name="avg_npc_353_1#1$2")]
+[name="Лемуэн"]  Слишком много проблем?
+[character(name="avg_213_mostma_1#9$1")]
+[name="Мостима"]  В смысле, со стариком? Я уже вижу проблемы, поджидающие в будущем.
+[character(name="avg_npc_353_1#9$2")]
+[name="Лемуэн"]  Но так просто ты не отделаешься, Мостима. Теперь ты подчиняешься мне.
+[character(name="avg_213_mostma_1#4$1")]
+[name="Мостима"]  О.
+[character(name="avg_npc_353_1#10$2")]
+[name="Лемуэн"]  Вот твоё первое задание: отнеси это письмо Эл.
+[character(name="avg_213_mostma_1#11$1")]
+[name="Мостима"]  Можно мне отказаться?
+[character(name="avg_npc_353_1#7$2")]
+[name="Лемуэн"]  Нет.
+[character(name="avg_npc_353_1#10$2")]
+[name="Лемуэн"]  Передай ей лично.
+[character(name="avg_213_mostma_1#11$1")]
+[name="Мостима"]  Безработица с каждой секундой звучит всё привлекательнее.
+[character(name="avg_300_phenxi_1#6$1")]
+[name="Фиамметта"]  Хватит этих жалких отговорок.
+[character(name="avg_213_mostma_1#11$1")]
+[name="Мостима"]  А вот и мой старый надзиратель.
+[character(name="avg_300_phenxi_1#6$1")]
+[name="Фиамметта"]  Ты не сдашься.
+[character(name="avg_213_mostma_1#7$1")]
+[name="Мостима"]  Откуда такая уверенность?
+[character(name="avg_300_phenxi_1#8$1")]
+[name="Фиамметта"]  Не притворяйся, что тебе не нужна эта работа.
+[character(name="avg_300_phenxi_1#1$1")]
+[name="Фиамметта"]  Ты ищешь ответ, верно?
+[character(name="avg_213_mostma_1#10$1")]
+[name="Мостима"]  Я не Андоэйн.
+[character(name="avg_300_phenxi_1#1$1")]
+[name="Фиамметта"]  Я и не говорила.
+[character(name="avg_300_phenxi_1#1$1")]
+[name="Фиамметта"]  Но тебе предстоит выбор — кем ты являешься.
+[character(name="avg_300_phenxi_1#8$1")]
+[name="Фиамметта"]  А чтобы найти этот ответ... нужно пройти достаточно долгий путь.
+[character(name="avg_213_mostma_1#10$1")]
+[name="Мостима"]  ......
+[character(name="avg_npc_353_1#10$2")]
+[name="Лемуэн"]  Ну как ощущение, когда тебя видят насквозь, Мостима? Похоже, для этого даже ореол не нужен.
+[character(name="avg_213_mostma_1#9$1")]
+[name="Мостима"]  Значит, это мой собственный путь. Тебе не стоит идти за мной, Фиамметта.
+[character(name="avg_300_phenxi_1#2$1")]
+[name="Фиамметта"]  Думаешь, мир вращается вокруг тебя? Мы просто случайно идём одной дорогой.
+[character(name="avg_300_phenxi_1#7$1")]
+[name="Фиамметта"]  У меня его ружьё.
+[character(name="avg_300_phenxi_1#7$1")]
+[name="Фиамметта"]  Если он всё ещё считает себя санктой, он вернётся за ним.
+[character(name="avg_300_phenxi_1#7$1")]
+[name="Фиамметта"]  И тогда он заплатит за то, что сделал!
+[character(name="avg_300_phenxi_1#1$1")]
+[name="Фиамметта"]  А ты мне поможешь.
+[character(name="avg_213_mostma_1#2$1")]
+[name="Мостима"]  Ладно...
+[character(name="avg_npc_353_1#9$2")]
+[name="Лемуэн"]  Кстати, Заблудших, пойманных в городе, освободили.
+[character(name="avg_300_phenxi_1#3$1")]
+[name="Фиамметта"]  Это воля Его Святейшества?
+[character(name="avg_npc_353_1#9$2")]
+[name="Лемуэн"]  Угу.
+[character(name="avg_300_phenxi_1#8$1")]
+[name="Фиамметта"]  Его милосердие — не моё дело.
+[character(name="avg_npc_353_1#10$2")]
+[name="Лемуэн"]  Я думала, ты так скажешь.
+[character(name="avg_npc_353_1#9$2")]
+[name="Лемуэн"]  Ах да, тебя направят в Родос Айленд по соглашению с Нотариальной палатой через Пятый трибунал.
+[character(name="avg_300_phenxi_1#3$1")]
+[name="Фиамметта"]  Э-э, ты имеешь в виду фармацевтическую компанию, где Мостима и Лемуэн работают неполный день?
+[character(name="avg_300_phenxi_1#3$1")]
+[name="Фиамметта"]  С чего вдруг?
+[character(name="avg_npc_353_1#10$2")]
+[name="Лемуэн"]  Веллив хочет углубить наше сотрудничество. Ты подходишь для этой роли не хуже любого.
+[character(name="avg_npc_353_1#10$2")]
+[name="Лемуэн"]  К тому же у нас с ними хорошая история сотрудничества. Тебе окажут поддержку.
+[character(name="avg_300_phenxi_1#1$1")]
+[name="Фиамметта"]  Хорошо.
+[character(name="avg_npc_353_1#9$2")]
+[name="Лемуэн"]  Ах да, у меня для тебя очень хорошие новости!
+[character(name="avg_npc_353_1#10$2")]
+[name="Лемуэн"]  Ты можешь выбрать один из трёх позывных для следующей миссии!
+[character(name="avg_300_phenxi_1#1$1")]
+[name="Фиамметта"]  Неужели мы правда должны продолжать этот фарс теперь, когда ты наша связная?
+[character(name="avg_300_phenxi_1#4$1")]
+[name="Фиамметта"]  Мы вообще использовали временное имя только потому, что не было ясной роли для слежки за ней.
+[character(name="avg_300_phenxi_1#2$1")]
+[name="Фиамметта"]  С меня хватит этих ежемесячных смен имени!
+[character(name="avg_213_mostma_1#5$1")]
+[name="Мостима"]  Разве тебе не понравился Шиммеринг Виджил? Как ты говорила... «наконец-то придумали приличное имя»?
+[character(name="avg_300_phenxi_1#6$1")]
+[name="Фиамметта"]  Замолчи.
+[character(name="avg_213_mostma_1#10$1")]
+[name="Мостима"]  Эй, красивые цветы.
+[character(name="avg_npc_353_1#10$2")]
+[name="Лемуэн"]  Не хочу тебя расстраивать, но традиция менять титул стала сама по себе правилом. Просто смирись.
+[character(name="avg_npc_353_1#10$2")]
+[name="Лемуэн"]  Твои варианты: Пустотный гурман, Пилот пустошей или Разрушительница рассвета.
+[character(name="avg_300_phenxi_1#8$1")]
+[name="Фиамметта"]  ...Разрушительница рассвета.
+[character(name="avg_213_mostma_1#5$1")]
+[name="Мостима"]  Боже, твои вкусы так легко угадать.
+[character(name="avg_300_phenxi_1#2$1")]
+[name="Фиамметта"]  Я же сказала тебе замолчать!
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Background(image="26_g7_laterano_ward",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$dignified_intro", key="$dignified_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[character(name="avg_npc_355_1#10$1")]
+[name="Орен"]  *выдыхает*...
+[character(name="avg_npc_361_1#5$1")]
+[name="Веллив"]  Ты очнулся?
+[character(name="avg_npc_355_1#8$1")]
+[name="Орен"]  Удача в последнее время совсем от меня отвернулась.
+[character(name="avg_npc_361_1#5$1")]
+[name="Веллив"]  Что такое? Пролежни от долгого лежания?
+[character(name="avg_npc_355_1#2$1")]
+[name="Орен"]  Нет, забудь, что я сказал.
+[character(name="avg_npc_355_1#3$1")]
+[name="Орен"]  А? Эзелл?
+[character(name="avg_npc_361_1#6$1")]
+[name="Веллив"]  Я хотела, чтобы он увидел, что бывает с теми, кто почти предал Латерано.
+[character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  Э-э...
+[character(name="avg_npc_355_1#2$1")]
+[name="Орен"]  Хватит издеваться над парнем, Веллив.
+[character(name="avg_npc_361_1#5$1")]
+[name="Веллив"]  Ты намекаешь, что я сама уже не молода?
+[character(name="avg_npc_355_1#5$1")]
+[name="Орен"]  Прости.
+[character(name="avg_npc_361_1#2$1")]
+[name="Веллив"]  Ты больше не легат.
+[character(name="avg_npc_355_1#5$1")]
+[name="Орен"]  Если это цена, которую я должен заплатить, то...
+[character(name="avg_npc_361_1#6$1")]
+[name="Веллив"]  Но ты всё ещё мой подчинённый.
+[character(name="avg_npc_355_1#10$1")]
+[name="Орен"]  ...она тяжела.
+[character(name="avg_npc_361_1#6$1")]
+[name="Веллив"]  Ты много говоришь, Орен. Посмотрим, чему ты научился в Виктории.
+[character(name="avg_npc_355_1#2$1")]
+[name="Орен"]  Значит, тебе нужно, чтобы я делал всё по-своему?
+[character(name="avg_npc_361_1#6$1")]
+[name="Веллив"]  Помнишь тот вопрос, который ты задал? Теперь я могу на него ответить.
+[character(name="avg_npc_361_1#1$1")]
+[name="Веллив"]  Мне неинтересно быть женщиной чести.
+[character(name="avg_npc_361_1#1$1")]
+[name="Веллив"]  Но я уважаю тех, кто упорно трудился, чтобы заслужить это звание.
+[character(name="avg_npc_355_1#1$1")]
+[name="Орен"]  Что ж... не поспоришь.
+[character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  Это относилось и ко мне?
+[character(name="avg_npc_361_1#5$1")]
+[name="Веллив"]  Конечно.
+[character(name="avg_npc_361_1#5$1")]
+[name="Веллив"]  Цени возможность, которую тебе дали с Сесилией. И никогда не дай мне узнать, какое... влияние она окажет на Латерано.
+[character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  Вы не хотите, чтобы она вернулась сюда?
+[character(name="avg_npc_361_1#6$1")]
+[name="Веллив"]  Если бы не хотела, зачем бы я тратила время на создание ей личности?
+[character(name="avg_npc_361_1#6$1")]
+[name="Веллив"]  Помимо, что ж, сострадания. И того, что у неё всё ещё есть потенциальная ценность, перевешивающая риски.
+[character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  ......
+[character(name="avg_npc_355_1#1$1")]
+[name="Орен"]  Поверь, в таком откровенном обещании нет ничего плохого.
+[character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  Понимаю.
+[character(name="avg_npc_361_1#6$1")]
+[name="Веллив"]  Не нужно нервничать. Я просто выражаю искренность Латерано.
+[character(name="avg_npc_361_1#6$1")]
+[name="Веллив"]  Если вам двоим когда-нибудь надоест путешествовать, Латерано будет здесь.
+[character(name="avg_npc_361_1#6$1")]
+[name="Веллив"]  Её двери будут открыты.
+[character]
+[dialog]
+[playsound(key="$doorknockquite")]
+[delay(time=2)]
+[character(name="avg_npc_361_1#5$1")]
+[name="Веллив"]  Входите.
+[character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  Федерико?
+[character(name="char_279_excu_4")]
+[name="Федерико"]  Кардинал Веллив, вот записи за последние два года о деятельности бывшего легата Орена Аргиоласа.
+[character(name="avg_npc_361_1#6$1")]
+[name="Веллив"]  Благодарю, экзекутор Федерико.
+[character(name="avg_npc_355_1#2$1")]
+[name="Орен"]  Э-э...
+[character(name="avg_npc_361_1#5$1")]
+[name="Веллив"]  На всякий случай.
+[character(name="char_279_excu_4")]
+[name="Федерико"]  Есть основания полагать, что экзекутор Ришель может быть его сообщником. Мне вызвать его?
+[character(name="avg_npc_361_1#5$1")]
+[name="Веллив"]  Не нужно. Он ведь будет утверждать, что его обманул старый однокурсник, не так ли, Орен?
+[character(name="avg_npc_355_1#5$1")]
+[name="Орен"]  Напомни мне больше никогда с тобой не связываться.
+[character(name="avg_npc_361_1#1$1")]
+[name="Веллив"]  Ришеля я пока оставлю в покое.
+[character(name="avg_npc_361_1#1$1")]
+[name="Веллив"]  Но я хотела бы поговорить с ним через тебя, когда будет удобно. Ты ведь не против?
+[character(name="avg_npc_355_1#5$1")]
+[name="Орен"]  Н-Нет, конечно нет.
+[character(name="avg_npc_361_1#6$1")]
+[name="Веллив"]  Тогда с этими двумя пока разобрались, экзекутор Федерико.
+[character(name="avg_npc_355_1#5$1")]
+[name="Орен"]  ......
+[character(name="avg_npc_355_1#2$1")]
+[name="Орен"]  Погоди, Федерико.
+[character(name="char_279_excu_4")]
+[name="Федерико"]  Что такое?
+[character(name="avg_npc_355_1#2$1")]
+[name="Орен"]  Я вот думаю. Было бы непросто понять, что именно Феория встретилась с сарказом, лишь по паре предложений в дневнике.
+[character(name="avg_npc_355_1#2$1")]
+[name="Орен"]  Почему ты был так одержим?
+[character(name="avg_npc_355_1#2$1")]
+[name="Орен"]  Кого ты искал?
+[character(name="char_279_excu_4")]
+[name="Федерико"]  ...Артурию.
+[character(name="avg_npc_355_1#3$1")]
+[name="Орен"]  Артурию... а? Артурию?
+[character(name="avg_npc_361_1#4$1")]
+[name="Веллив"]  Разыскиваемую преступницу?
+[character(name="avg_npc_355_1#3$1")]
+[name="Орен"]  Какие у тебя с ней отношения?
+[character(name="char_279_excu_4#2")]
+[name="Федерико"]  Дальняя родственница.
+[character(name="avg_npc_355_1#4$1")]
+[name="Орен"]  Ха-ха-ха-ха!
+[character(name="avg_npc_355_1#1$1")]
+[name="Орен"]  Серьёзно, парень.
+[character(name="avg_npc_355_1#4$1")]
+[name="Орен"]  Если бы я мог сейчас встать, я бы потащил тебя в ближайший бар.
+[character(name="char_279_excu_4")]
+[name="Федерико"]  У меня нет времени.
+[character(name="avg_npc_355_1#1$1")]
+[name="Орен"]  Есть, потому что несколько лет назад я случайно встретил одну печально известную беглянку. По имени Артурия.
+[character(name="avg_npc_361_1#3$1")]
+[name="Веллив"]  ......
+[character(name="avg_npc_355_1#3$1")]
+[name="Орен"]  Погоди! Успокойся, Веллив!
+[character(name="avg_npc_355_1#3$1")]
+[name="Орен"]  Я её не искал! Это было совпадение!
+[character(name="avg_npc_355_1#8$1")]
+[name="Орен"]  Серьёзно, я привык считать себя ветераном, но от одних воспоминаний об этом опыте у меня по спине бегут мурашки.
+[character(name="char_279_excu_4#4")]
+[name="Федерико"]  Где ты её видел?
+[character(name="avg_npc_355_1#8$1")]
+[name="Орен"]  Три года назад, в Лейтании.
+[dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[character]
+[delay(time=1)]
+[Background(image="26_g5_laterano_chapelout",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[playsound(key="$d_gen_walk_n")]
+[character(name="avg_npc_352_1#5$1",name2="avg_npc_372_1#10$1",fadetime=1,block=true)]
+[delay(time=3)]
+[character(name="avg_npc_352_1#5$1")]
+[name="Сесилия"]  Мистер Эзелл!
+[character(name="avg_4036_forcer_1#3$1")]
+[name="Эзелл"]  Сесилия!
+[character(name="avg_4036_forcer_1#3$1")]
+[name="Эзелл"]  Ришель...
+[character(name="avg_npc_372_1#10$1")]
+[name="Ришель"]  Бумаги в порядке. Теперь она может покинуть Латерано.
+[character(name="avg_4036_forcer_1#8$1")]
+[name="Эзелл"]  Спасибо, Ришель.
+[character(name="avg_npc_372_1#10$1")]
+[name="Ришель"]  Просто делаю свою работу.
+[character(name="avg_npc_372_1#1$1")]
+[name="Ришель"]  Ты ведь знаешь, куда вы направляетесь, верно?
+[character(name="avg_4036_forcer_1#8$1")]
+[name="Эзелл"]  Что ж, мы встретимся с Федерико и присоединимся к компании под названием Родос Айленд по соглашению о сотрудничестве. Похоже, так удобнее, ведь мы будем много времени проводить за пределами Латерано.
+[character(name="avg_npc_372_1#1$1")]
+[name="Ришель"]  Хорошо. Я уже связался с ними.
+[character(name="avg_npc_372_1#1$1")]
+[name="Ришель"]  Но ты всё ещё экзекутор Нотариальной палаты. Задания будут передаваться тебе через Родос Айленд, когда тебе будет неудобно возвращаться.
+[character(name="avg_npc_372_1#3$1")]
+[name="Ришель"]  Тем не менее у меня предчувствие, что твой путь с ней пройдёт гладко. Возможно, ты найдёшь то, что ищешь, скорее, чем позже.
+[character(name="avg_npc_372_1#10$1")]
+[name="Ришель"]  И мои предчувствия обычно сбываются.
+[character(name="avg_4036_forcer_1#8$1")]
+[name="Эзелл"]  Э-э, спасибо?
+[character(name="avg_npc_372_1#10$1")]
+[name="Ришель"]  Тогда я пойду. До свидания, Сесилия.
+[character(name="avg_npc_352_1#10$1")]
+[name="Сесилия"]  Пока-пока, мистер Ришель.
+[character]
+[Dialog]
+[name="Ришель"]  Апчхи!
+[name="Ришель"]  Ой. У меня предчувствие, что случится что-то плохое...
+[character]
+[Dialog]
+[delay(time=1)]
+[character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  Ришель тоже чудак.
+[character(name="avg_4036_forcer_1#3$1")]
+[name="Эзелл"]  Эй, погоди, откуда он знал, что мы что-то ищем?
+[character(name="avg_npc_352_1#5$1")]
+[name="Сесилия"]  Что случилось, мистер Эзелл?
+[character(name="avg_4036_forcer_1#8$1")]
+[name="Эзелл"]  Ничего.
+[character(name="avg_4036_forcer_1#8$1")]
+[name="Эзелл"]  Хочешь ещё что-нибудь сказать, прежде чем мы уйдём?
+[character(name="avg_npc_352_1#2$1")]
+[name="Сесилия"]  ......
+[dialog]
+[character]
+Девочка отпускает руку молодой санкты и идёт к центру цветочного поля.
+[character(name="avg_npc_352_1#2$1")]
+[name="Сесилия"]  (Я уезжаю из Латерано, мама.)
+[character(name="avg_npc_352_1#2$1")]
+[name="Сесилия"]  (Но я не убегаю.)
+[character(name="avg_npc_352_1#2$1")]
+[name="Сесилия"]  (Я сама найду папу и передам ему то, что ты сказала.)
+[character(name="avg_npc_352_1#2$1")]
+[name="Сесилия"]  (Я хочу увидеть внешний мир своими глазами... Я хочу увидеть Каздел.)
+[character(name="avg_npc_352_1#11$1")]
+[name="Сесилия"]  (Я счастлива, мама. Сейчас, как и прежде...)
+[character(name="avg_npc_352_1#11$1")]
+[name="Сесилия"]  (Пожалуйста, присматривай за мной.)
+[character(name="avg_npc_352_1#10$1")]
+[name="Сесилия"]  Можно я сорву белый цветок?
+[Character(name="avg_npc_369_1#1$1")]
+[name="Сестра"]  Конечно.
+[character(name="avg_npc_352_1#6$1")]
+[name="Сесилия"]  Спасибо!
+[dialog]
+[character]
+[delay(time=1)]
+[Character(name="avg_4036_forcer_1#3$1",name2="char_empty")]
+[PlaySound(key="$rungeneral", volume=1)]
+[Character(name="avg_4036_forcer_1#3$1",name2="avg_npc_352_1#6$1",enter2="right",fadetime=2,block=true)]
+[delay(time=3)]
+[character(name="avg_4036_forcer_1#3$1",name2="avg_npc_352_1#6$1",focus=1)]
+[name="Эзелл"]  Ты хочешь взять этот цветок?
+[character(name="avg_4036_forcer_1#3$1",name2="avg_npc_352_1#6$1",focus=2)]
+[name="Сесилия"]  Угу.
+[character(name="avg_4036_forcer_1#8$1",name2="avg_npc_352_1#6$1",focus=1)]
+[name="Эзелл"]  Свежие цветы недолго живут. Я могу засушить его для тебя.
+[character(name="avg_4036_forcer_1#8$1",name2="avg_npc_352_1#10$1",focus=2)]
+[name="Сесилия"]  Ты научишь меня? Я хочу научиться сама.
+[character(name="avg_npc_352_1#10$1")]
+[name="Сесилия"]  Спасибо, мистер Эзелл.
+[character(name="avg_4036_forcer_1#3$1")]
+[name="Эзелл"]  А?
+[character(name="avg_4036_forcer_1#8$1")]
+[name="Эзелл"]  Это я должен благодарить тебя.
+[character(name="avg_npc_352_1#5$1")]
+[name="Сесилия"]  Э? Это...?
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[character]
+[delay(time=1)]
+[Background(image="26_g5_laterano_chapelout",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[character(name="avg_npc_351_1#4$1")]
+[name="Андоэйн"]  Патия, ты правда идёшь со мной?
+[Character(name="avg_npc_357_1#2$1")]
+[name="Патия"]  Конечно.
+[character(name="avg_npc_351_1#7$1")]
+[name="Андоэйн"]  Я думал, ты могла бы остаться здесь.
+[Character(name="avg_npc_357_1#1$1")]
+[name="Патия"]  В Латерано нет того, что я ищу.
+[Character(name="avg_npc_357_1#4$1")]
+[name="Патия"]  ...?
+[character(name="avg_npc_351_1#3$1")]
+[name="Андоэйн"]  Что такое, Патия?
+[Character(name="avg_npc_357_1#2$1")]
+[name="Патия"]  Прости, это было бестактно.
+[Character(name="avg_npc_357_1#4$1")]
+[name="Патия"]  Но... ты только что улыбнулся?
+[Character(name="avg_npc_357_1#4$1")]
+[name="Патия"]  Не то чтобы ты обычно не улыбаешься — просто, ну, что-то кажется другим.
+[character(name="avg_npc_351_1#3$1")]
+[name="Андоэйн"]  Хм...
+[character(name="avg_npc_351_1#2$1")]
+[name="Андоэйн"]  Много лет я думал, что мы в одиночку идём по пустоши. Я был высокомерен и незрел.
+[character(name="avg_npc_351_1#1$1")]
+[name="Андоэйн"]  Ты слышала речь старика?
+[Character(name="avg_npc_357_1#7$1")]
+[name="Патия"]  Я слышала вторую половину, когда она разбудила меня. Её транслировали по всему городу. Громко.
+[character(name="avg_npc_351_1#6$1")]
+[name="Андоэйн"]  Ивангелиста, святой покровитель Жертвенности и Единства. Возможно, он зайдёт даже дальше десяти, носивших это имя до него.
+[name="Андоэйн"]  Какое грандиозное, но хрупкое видение.
+[character(name="avg_npc_351_1#7$1")]
+[name="Андоэйн"]  Но я даю ему своё благословение.
+[Character(name="avg_npc_357_1#4$1")]
+[name="Патия"]  Что ты узнал в тот день?
+[character(name="avg_npc_351_1#8$1")]
+[name="Андоэйн"]  Это не важно, Патия. Во всяком случае, не так важно.
+[name="Андоэйн"]  Даже если в конце пути не ждёт награда, само продолжение движения и есть несение факела. Поэтому я продолжу идти.
+[name="Андоэйн"]  Мы не торгуемся за благословения и не просим жалости. Мы идём по пути, в который верим.
+[name="Андоэйн"]  Потому что... это единственный способ жить с достоинством, разве нет?
+[character(name="avg_npc_364_1#1$1")]
+[name="Розелла"]  Нам пора отправляться, Проводник, пока не село солнце.
+[character(name="avg_npc_351_1#7$1")]
+[name="Андоэйн"]  Идёмте, братья и сёстры.
+[dialog]
+[character]
+[Blocker(a=0.5, r=0, g=0, b=0, fadetime=1, block=true)]
+[Subtitle(text="The girl of mixed blood sees the leader take the first step.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="The setting sun illuminates the halo on his head like a crown.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="She recalls the stories of the Saints that her mother would tell her, and the word that her mother placed so much emphasis on.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="She does not fully understand its meaning, or its symbolism. For some reason, though, it comes to mind when she sees that faraway figure.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="'Martyr'.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[character]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[character(name="avg_4036_forcer_1#8$1")]
+[name="Эзелл"]  На что ты смотришь, Сесилия?
+[character(name="avg_npc_352_1#11$1")]
+[name="Сесилия"]  Да нет, ничего.
+[character(name="avg_npc_352_1#10$1")]
+[name="Сесилия"]  Закат красивый.
+[dialog]
+[character]
+[Blocker(a=0.5, r=0, g=0, b=0, fadetime=1, block=true)]
+[Subtitle(text="The girl looks about her, at the flowers, at the church, at the statue and the bell tower, so far away now.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="She takes the young Sankta's hand, and the two of them begin to walk into the distance.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="Her steps are slow, but she does not look back.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle]
+[Dialog]
+[stopmusic(fadetime=5)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=5, block=true)]
+[Dialog]
+[Character]
+[Image]
+

@@ -1,0 +1,848 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]   st01
+[stopmusic]
+[Dialog]
+[playMusic(intro="$drift_intro", key="$drift_loop", volume=0.6)]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1)]
+[Image(image="26_i07", fadetime=2,xScale=1, yScale=1,x=-150,y=-40)]
+[ImageTween(xScale=1, yScale=1, duration=60,xTo=130, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=4, block=true)]
+[delay(time=2)]
+[Blocker(a=0.3, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Subtitle(text="The man steps into the room. The woman in the wheelchair utters not a word.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[delay(time=2)]
+[Blocker(a=0.3, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Subtitle(text="He tidies up the notes and documents scattered across the table.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="He swaps the withered flowers in the vase out for fresh ones.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[delay(time=2)]
+[Blocker(a=0.3, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Subtitle(text="She continues reading her newly borrowed book, as if she takes no notice of him.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[delay(time=2)]
+[dialog]
+[Blocker(a=0.3, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Subtitle(text="It is silent.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="Perhaps because all there is to say has long since been said.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="Or perhaps because it is not yet time for that which shouldn't be said.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Image(image="26_i07",xScale=0.8, yScale=0.8)]
+[Blocker(a=0.3, r=0, g=0, b=0, fadetime=2, block=true)]
+[Subtitle(text="Without warning, the man speaks.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[name="Иссохший мужчина"]  Она скоро вернётся.
+[dialog]
+[delay(time=1)]
+[name="Тихая женщина"]  Легаты так долго готовились к этой встрече. Конечно, вернётся.
+[name="Тихая женщина"]  Как долго ты пробудешь?
+[dialog]
+[delay(time=2)]
+[name="Иссохший мужчина"]  Пока не завершу то, что должен.
+[name="Иссохший мужчина"]  Ибо всё, чего я могу здесь достичь, — это доставить души латеранцев.
+[dialog]
+[delay(time=2)]
+[name="Иссохший мужчина"]  ......
+[name="Иссохший мужчина"]  Мне пора.
+[name="Тихая женщина"]  Не возвращайся.
+[dialog]
+[Blocker(a=0.3, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Subtitle(text="The man stands silent for a while, before turning and leaving the room.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle]
+[Image(fadetime=2)]
+[Delay(time=4)]
+[Subtitle(text="The woman pushes her wheelchair up to the window.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="She opens it, and looks out.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="She's watched the sun rise and set over Laterano countless times through this window frame.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="The city is as noisy as ever tonight, the Laterans being strangers to both tranquility and exhaustion.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="So what of tomorrow on?", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle]
+[Dialog]
+[stopmusic(fadetime=4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=4, block=true)]
+[Character]
+[Delay(time=2)]
+[playMusic(intro="$loneliness_intro", key="$loneliness_loop", volume=0.6)]
+[Background(image="26_g8_laterano_dwelling",screenadapt="showall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Delay(time=2)]	
+[Character(name="avg_npc_352_1#1$1",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Сесилия"]  Мама, выпей горячей воды.
+[Character]
+[name="Больная мать"]  Умница, *кашель* *кашель*... Мама в порядке.
+[Character(name="avg_npc_352_1#1$1")]
+[name="Сесилия"]  Мама... Я почитаю тебе книжку.
+[Character]
+[name="Больная мать"]  Сесилия, моя дорогая Сесилия.
+[name="Больная мать"]  Мама так не хочет тебя оставлять.
+[Character(name="avg_npc_352_1#12$1")]
+[name="Сесилия"]  Ты меня оставишь, мама?
+[Character]
+[name="Больная мать"]  Нет, *кашель* *кашель*... Мама никогда, никогда не хотела... оставлять тебя...
+[name="Больная мать"]  Просто у неё нет выбора...
+[Character(name="avg_npc_352_1#12$1")]
+[name="Сесилия"]  Куда ты уходишь, мама? Можно мне с тобой? Пожалуйста?
+[Character]
+[name="Больная мать"]  Туда, куда я скоро отправлюсь, тебе нельзя, Сесилия... Там очень холодно, очень одиноко и так пусто.
+[Character(name="avg_npc_352_1#10$1")]
+[name="Сесилия"]  Я пойду с тобой, буду рядом, чтобы тебе не было одиноко.
+[Character]
+[name="Больная мать"]  ...Прости, Сесилия.
+[name="Больная мать"]  Твоё детство должно было быть гораздо более благословенным...
+[Character(name="avg_npc_352_1#4$1")]
+[name="Сесилия"]  Я И БЫЛА благословенна. Тобой, мама.
+[Character]
+[name="Больная мать"]  Сесилия... Сесилия. Послушай, послушай.
+[Character(name="avg_npc_352_1#1$1")]
+[name="Сесилия"]  Я слушаю, мама.
+[Character]
+[name="Больная мать"]  Скоро я уже не смогу о тебе заботиться... За тобой придёт человек.
+[name="Больная мать"]  Пойди с ним. Он отведёт тебя к папе.
+[name="Больная мать"]  Папа позаботится о тебе вместо меня, хорошо?
+[Character(name="avg_npc_352_1#5$1")]
+[name="Сесилия"]  А ты не можешь пойти со мной? Уверена, папа очень хочет тебя увидеть...
+[Character]
+[name="Больная мать"]  У мамы... есть важное дело... Поэтому я не могу пойти с тобой.
+[name="Больная мать"]  Когда увидишь папу, передай, что мама тоже очень по нему скучает.
+[name="Больная мать"]  И ещё передай... что я прошу прощения. Хорошо?
+[Character(name="avg_npc_352_1#12$1")]
+[name="Сесилия"]  За что ты просишь прощения, мама?
+[Character]
+[name="Больная мать"]  Послушай меня, послушай свою маму, Сесилия!
+[Character(name="avg_npc_352_1#7$1")]
+[name="Сесилия"]  Хорошо, мама... Не плачь...
+[Character]
+[name="Больная мать"]  Сесилия, бедная моя Сесилия... Твоё рождение было величайшим благословением в моей жизни. Но что, если оно станет для тебя проклятием на всю жизнь... дитя моё, любимая дочь...
+[name="Больная мать"]  Кто тебя благословит? Кто сможет?
+[name="Больная мать"]  Сесилия, дорогая моя Сесилия... Спрячься. Не позволяй им найти тебя...
+[name="Больная мать"]  Беги... уезжай из Латерано...
+[Dialog]
+[Character]
+[delay(time=1)]
+Мать сжимает руки дочери. В её глазах вспыхивает множество чувств, пока наконец силы окончательно не покидают их.
+И они медленно, мягко закрываются.
+[Character(name="avg_npc_352_1#5$1")]
+[name="Сесилия"]  Мама...?
+[Dialog]
+[Character]
+Девочка-санкта не понимает, что произошло.
+Заметив, что руки матери стали холодными, она сжимает их и прижимает к своей груди, надеясь хоть немного согреть её.
+[Dialog]
+[delay(time=2)]
+[playsound(key="$doorknockquite")]
+[stopmusic(fadetime=3)]
+В дверь стучат.
+[name="???"]  Экзекутор Федерико из Нотариальной палаты Латерано, по официальному делу. Откройте дверь.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[Character]
+[Background(image="26_g9_laterano_street",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$m_dia_street_intro", key="$m_dia_street_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Character(name="avg_npc_360_1#1$1")]
+[name="Весёлый легат"]  Сэр, ваша регистрация в гостевом доме улажена.
+[name="Весёлый легат"]  Остаток дня полностью в вашем распоряжении! Почему бы не осмотреться? Вы всю дорогу казались весьма нетерпеливым.
+[Character(name="avg_npc_177")]
+[name="Колумбийский магнат"]  Хм—
+[name="Колумбийский магнат"]  В Латеранском городе очень самобытная архитектура.
+[Character(name="avg_npc_360_1#1$1",name2="avg_npc_177",focus=1)]
+[name="Весёлый легат"]  Видите? Не зря съездили?
+[Character(name="avg_npc_360_1#1$1",name2="avg_npc_177",focus=2)]
+[name="Колумбийский магнат"]  Пожалуй, зря не зря.
+[name="Колумбийский магнат"]  Какая программа на завтра?
+[Character(name="avg_npc_360_1#1$1",name2="avg_npc_177",focus=1)]
+[name="Весёлый легат"]  Ваша встреча с Его Святейшеством Апостолом, нашим Папой, полностью согласована, так что я сейчас вернусь в Базилику. Я зайду за вами завтра, когда придёт время встречи.
+[name="Весёлый легат"]  Пожалуйста, наслаждайтесь пребыванием в Латерано во время конференции. Не беспокойтесь о расходах; для нас честь принимать высокопоставленных гостей со всего мира.
+[Character(name="avg_npc_360_1#1$1",name2="avg_npc_177",focus=2)]
+[name="Колумбийский магнат"]  Со всего мира... *вздох* Что-то не вижу, как сборище всех этих иностранцев в одном месте хоть что-то решит.
+[name="Колумбийский магнат"]  И всё же, как я мог отказаться от столь щедрого приглашения Его Святейшества? Заодно воспользуюсь его гостеприимством, пока я здесь.
+[Character(name="avg_npc_360_1#1$1")]
+[name="Весёлый легат"]  Превосходно, а теперь позвольте откланяться. Не стесняйтесь — покорите Латерано.
+[Dialog]
+[playsound(key="$d_gen_walk_n")]
+[character(fadetime=1.5)]
+[delay(time=2.5)] 
+[Character(name="avg_npc_177")]
+[delay(time=1)]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[characteraction(name="middle", type="move", xpos=300, fadetime=2,block=false)]
+[Character(fadetime=0.5)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_177")]
+[Background(image="26_g10_laterano_roof",screenadapt="showall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Dialog]
+[delay(time=0.7)]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[characteraction(name="middle", type="move", xpos=300, fadetime=2,block=false)]
+[Character(fadetime=0.5)]
+[delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Background(image="26_g11_laterano_alley",screenadapt="showall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_177")]
+[name="Колумбийский магнат"]  Архитектура здесь и правда интересная. В Колумбии тоже используют такие колонны, но есть тонкие отличия...
+[name="Колумбийский магнат"]  Хм. Раз уж я здесь...
+[name="Колумбийский магнат"]  Хм? Что они там затеяли?
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[character]
+[Character(name="avg_npc_368_1#1$1")]
+[delay(time=0.51)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[name="Бойкий латеранский горожанин"]  Всё готово?
+[Character(name="avg_npc_366_1#1$1")]
+[name="Спокойный латеранский горожанин"]  У меня всё. Как у тебя?
+[Character(name="avg_npc_368_1#1$1")]
+[name="Бойкий латеранский горожанин"]  Готово. Эзелл, мы всех вывели из зоны?
+[dialog]
+[character]
+[Character(name="avg_4036_forcer_1#1$1",fadetime=1)]
+[delay(time=2)]
+[name="Эзелл"]  Всех граждан, кого могло задеть напрямую, да. Те, кто попадает во вторичную зону поражения, тоже оповещены.
+[Character(name="avg_npc_368_1#1$1")]
+[name="Бойкий латеранский горожанин"]  Тогда начнём?
+[Character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  Угу... Текущее время — 10:22, 15 марта 1099 года. Настоящий акт сноса проводится в присутствии резервного экзекутора Эзелла из Нотариальной палаты.
+[Character(name="avg_npc_368_1#1$1")]
+[name="Бойкий латеранский горожанин"]  Хорошо. Поехали, три—
+[Character]
+[name="Колумбийский магнат"]  (Что эти трое санктов делают у колонны?)
+[Character(name="avg_npc_368_1#1$1")]
+[name="Бойкий латеранский горожанин"]  Два—
+[dialog]
+[character]
+[Character(name="char_empty",name2="avg_npc_368_1#1$1")]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[Character(name="avg_npc_177",name2="avg_npc_368_1#1$1",fadetime=1)]
+[delay(time=1)]
+[Character(name="avg_npc_177",name2="avg_npc_368_1#1$1",focus=1)]
+[name="Колумбийский магнат"]  Вы трое здесь единственные. В чём дело?
+[Character(name="avg_npc_177",name2="avg_npc_368_1#1$1",focus=2)]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Бойкий латеранский горожанин"]  Один, огонь!— А ты откуда взялся?!
+[Character(name="avg_4036_forcer_1#2$1")]
+[name="Эзелл"]  ?!
+[Dialog]
+[Character]
+[stopmusic(fadetime=2)]
+[CameraShake(duration=1, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_gen_explo_n")]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=1, block=true)]
+[delay(time=0.51)]
+[CameraShake(duration=2, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_avg_rockfall")]
+[Delay(time=1)]
+[Character(name="avg_npc_177")]
+[name="Колумбийский магнат"]  Что?! Что это был за взрыв?! ...Что-то падает!
+[name="Колумбийский магнат"]  Спасите, спасите! Иии—!
+[Character(name="avg_4036_forcer_1#2$1")]
+[name="Эзелл"]  !
+[character]
+[dialog]
+[PlaySound(key="$p_skill_blacktimewand_shot", volume=0.9)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[delay(time=1)]
+[Character(name="avg_4036_forcer_1#3$1")]
+[name="Эзелл"]  Я должен... что? Колонна теперь падает гораздо медленнее...
+[Character(name="char_empty",name2="avg_npc_177")]
+[name="Колумбийский магнат"]  Спаси—
+[Character(name="char_empty",name2="avg_npc_177")]
+[characteraction(name="left", type="move", xpos=-400, power=0, times=1, fadetime=0, block=true)]
+[PlaySound(key="$rungeneral", volume=1)]
+[characteraction(name="left", type="move", xpos=400, power=0, times=1, fadetime=1, block=true)]
+[Character(name="avg_300_phenxi_1#7$1",name2="avg_npc_177",focus=1,fadetime=0.51)]
+[name="???"]  Заткнись.
+[Dialog]
+[characteraction(name="left", type="jump", xpos=100, power=0, times=1, fadetime=0.1, block=true)]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[PlaySound(key="$fightgeneral",volume=1)] 
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.05, block=true)]
+[characteraction(name="left", type="jump", xpos=-100, power=5, times=1, fadetime=1,block=true)]
+[characteraction(name="right", type="move", xpos=300, power=0, times=1, fadetime=1, block=true)]
+[Character(fadetime=0.5)]
+[dialog]
+[Delay(time=1)]
+[name="Колумбийский магнат"]  Иии—
+[dialog]
+[Character]
+[CameraShake(duration=2, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_avg_rockfall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.4, r=1, g=1, b=1, fadetime=1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Delay(time=2)]
+[Character(name="avg_300_phenxi_1#6$1",name2="avg_npc_177",focus=2)]
+[name="Колумбийский магнат"]  Уф... уф...
+[name="Колумбийский магнат"]  Я... я чуть шкуру не потерял! Что это за безумное место, Латерано?! Кто бы ты ни был, либери, спасибо, что спас меня.
+[name="Колумбийский магнат"]  Как тебя зовут? Найди меня в Колумбийском временном обществе, и я отплачу за услугу.
+[character]
+[dialog]
+[playsound(key="$d_gen_walk_n")]
+[Character(name="avg_213_mostma_1#5$2",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Мостима"]  Её зовут Шиммеринг Виджил.
+[Character(name="avg_300_phenxi_1#6$1")]
+[name="Шиммеринг Виджил"]  ......
+[Character(name="avg_npc_177")]
+[name="Колумбийский магнат"]  Шиммеринг Виджил...? У латеранцев и правда иногда дурацкие имена...
+[Character(name="avg_300_phenxi_1#7$1")]
+[name="Шиммеринг Виджил"]  Это не моё имя.
+[Character(name="avg_npc_368_1#1$1")]
+[name="Бойкий латеранский горожанин"]  Эй... ты в порядке?!
+[Character(name="avg_npc_366_1#1$1")]
+[name="Спокойный латеранский горожанин"]  Спасибо вам обоим. Могло кончиться катастрофой.
+[Character(name="avg_4036_forcer_1#8$1")]
+[name="Эзелл"]  Благодарю за помощь.
+[Character(name="avg_300_phenxi_1#9$1")]
+[name="Либери, ранее известная как Шиммеринг Виджил"]  Не за что.
+[Character(name="avg_npc_177")]
+[name="Колумбийский магнат"]  Слушай, а что здесь вообще происходит? Взрывы средь бела дня? Неужели к вам пробрались экстремисты?
+[Character(name="avg_npc_368_1#1$1")]
+[name="Бойкий латеранский горожанин"]  Э-э...
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Delay(time=0.51)]
+[Background(image="26_g11_laterano_alley",screenadapt="showall")]
+[CameraEffect(effect="Grayscale", amount=0.5, keep=true)]
+[Character(name="avg_npc_368_1#1$1",name2="avg_npc_366_1#1$1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[playMusic(intro="$farce_intro", key="$farce_loop", volume=0.6)]
+[Character(name="avg_npc_368_1#1$1",name2="avg_npc_366_1#1$1",focus=1)]
+[name="Бойкий латеранский горожанин"]  Меня кое-что беспокоит.
+[Character(name="avg_npc_368_1#1$1",name2="avg_npc_366_1#1$1",focus=2)]
+[name="Спокойный латеранский горожанин"]  Говори.
+[Character(name="avg_npc_368_1#1$1",name2="avg_npc_366_1#1$1",focus=1)]
+[name="Бойкий латеранский горожанин"]  Как думаешь, эта колонна стоит абсолютно идеально или нет?
+[Character(name="avg_npc_368_1#1$1",name2="avg_npc_366_1#1$1",focus=2)]
+[name="Спокойный латеранский горожанин"]  Пожалуй, да; она полностью воплощает архитектурную эстетику Латерано. И?
+[Character(name="avg_npc_368_1#1$1",name2="avg_npc_366_1#1$1",focus=1)]
+[name="Бойкий латеранский горожанин"]  И... мне не терпится увидеть, что будет, если её взорвать.
+[Character(name="avg_npc_368_1#1$1",name2="avg_npc_366_1#1$1",focus=2)]
+[name="Спокойный латеранский горожанин"]  А-а—
+[name="Спокойный? латеранский горожанин"]  Признаю, идея хороша.
+[Character(name="avg_npc_368_1#1$1",name2="avg_npc_366_1#1$1",focus=1)]
+[name="Бойкий латеранский горожанин"]  Но конференция вот-вот начнётся, верно? Я слышал, приедет уйма народу издалека. Кажется, Его Святейшество даже говорил, что нам стоит на время проявить сдержанность.
+[Character(name="avg_npc_368_1#1$1",name2="avg_npc_366_1#1$1",focus=2)]
+[name="Спокойный? латеранский горожанин"]  Говорил.
+[name="Спокойный?? латеранский горожанин"]  Однако он сказал «проявить сдержанность», а не «ничего не делать».
+[Character(name="avg_npc_368_1#1$1",name2="avg_npc_366_1#1$1",focus=1)]
+[name="Бойкий латеранский горожанин"]  Я понимаю, Его Святейшество хочет произвести хорошее впечатление на гостей. Но, друг мой, что скажешь на моё скромнейшее мнение? Хорошее впечатление должно основываться на реальности.
+[Character(name="avg_npc_368_1#1$1",name2="avg_npc_366_1#1$1",focus=2)]
+[name="Не очень спокойный латеранский горожанин"]  Ты совершенно прав, друг мой.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Delay(time=1)]
+[CameraEffect(effect="Grayscale", fadetime=0, amount=0, block=true)]
+[Background(image="26_g11_laterano_alley",screenadapt="showall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[Character(name="avg_npc_368_1#1$1")]
+[name="Бойкий латеранский горожанин"]  Итак, мы подали заявку в Нотариальную палату, взяли здешнего экзекутора свидетелем и вывели всех поблизости...
+[Character(name="avg_npc_368_1#1$1")]
+[name="Бойкий латеранский горожанин"]  Прежде чем устроить этой прекрасной колонне идеальный взрыв...
+[Character(name="avg_npc_366_1#1$1")]
+[name="Спокойный латеранский горожанин"]  Только мы не ожидали, что ты появишься именно в этот момент.
+[Character(name="avg_npc_368_1#1$1")]
+[name="Бойкий латеранский горожанин"]  Мы глубоко сожалеем, уважаемый сэр, что случайно причинили вам вред.
+[Character(name="avg_npc_177")]
+[name="Колумбийский магнат"]  Вы... устроили взрыв на улице кочевого города? И подали заявку в правительство... на официального свидетеля?! Вы, латеранцы, всегда такие... раскованные?
+[Character(name="avg_300_phenxi_1#1$1")]
+[name="Либери, ранее известная как Шиммеринг Виджил"]  Разумеется, мы соблюдаем Заповеди и все соответствующие правила.
+[name="Либери, ранее известная как Шиммеринг Виджил"]  Но если что-то прямо не запрещено, то всё дозволено. А Латеранский город ценит и защищает права каждого гражданина.
+[Character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  Не волнуйтесь, сэр. Обычный повседневный взрыв, совершенно нормально.
+[Character(name="avg_npc_177")]
+[name="Колумбийский магнат"]  А если кто-то пострадает...?
+[Character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  Мы знаем меру. Тем не менее я также хочу принести вам извинения за этот инцидент.
+[Character(name="avg_npc_366_1#1$1")]
+[name="Спокойный латеранский горожанин"]  Искренне простите, сэр.
+[Character(name="avg_npc_368_1#1$1")]
+[name="Бойкий латеранский горожанин"]  Возможно, вы ещё не до конца осознали, но поверьте: останьтесь подольше — и полюбите этот город.
+[Character(name="avg_npc_177")]
+[name="Колумбийский магнат"]  Э-э... думаю, я могу прожить и без осознания.
+[Character(name="avg_213_mostma_1#12$2")]
+[name="Мостима"]  Вот так вот.
+[Character(name="avg_213_mostma_1#5$2")]
+[name="Мостима"]  Добро пожаловать в Латерано, сэр.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Background(image="26_g11_laterano_alley",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$ponder_intro", key="$ponder_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[character]
+[dialog]
+[PlaySound(key="$p_skill_blacktimewand_shot", volume=0.3)]
+[delay(time=1)]
+[PlaySound(key="$d_avg_rockfall",volume=0.3)]
+[Delay(time=2)]
+[Character(name="avg_npc_355_1#1$1",fadetime=1,blockl=true)]
+[delay(time=2)]
+[name="???"]  Тут-тут, а вот и Мостима. Что за способность у неё? Она замедляет время или просто заставляет людей так его воспринимать?
+[name="???"]  Каждый раз у меня ум за разум заходит.
+[Character(name="avg_npc_355_1#1$1",name2="avg_npc_360_1#1$1",focus=2)]
+[name="Сдержанный легат"]  Орен, что там происходит?
+[Character(name="avg_npc_355_1#4$1",name2="avg_npc_360_1#1$1",focus=1)]
+[name="Орен"]  Ничего особенного, обычный день в моём любимом родном городе.
+[name="Орен"]  Хотя представление вышло лучше, чем я ожидал.
+[Character(name="avg_npc_355_1#4$1",name2="avg_npc_360_1#1$1",focus=2)]
+[name="Сдержанный легат"]  Нас ждут остальные.
+[Character(name="avg_npc_355_1#1$1",name2="avg_npc_360_1#1$1",focus=1)]
+[name="Орен"]  Знаю. Идём.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[delay(time=0.51)]
+[playsound(key="$d_gen_walk_n")]
+[Background]
+[Image(image="26_i02", fadetime=2,xScale=1, yScale=1,x=0, y=30)]
+[ImageTween(xScaleTo=0.8, yScaleTo=0.8, duration=60,xTo=0, yTo=0,block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+Легаты.
+Особый корпус Вестников, учреждённый под покровительством действующего Папы.
+Ранее Латерано занимало отстранённую позицию, сохраняя нейтралитет между центральными державами.
+Поэтому латеранских чиновников иногда просили иностранные державы передавать важную информацию между сторонами в ходе дипломатии.
+Эта роль была нормализована и институционализирована с учреждением системы легатов. Они стали особой силой, действующей между странами.
+Опираясь на абсолютный нейтралитет Латерано, легаты стремятся способствовать обмену важной информацией между странами.
+1098: через легатов Папа направляет приглашение всем странам Терры:
+«Соберитесь на конференцию в Латерано. Я приглашаю каждую страну отправить своих посланников для обсуждения нашей коллективной безопасности».
+1099: система легатов отмечает тридцатилетие.
+В марте того года легаты со всей Терры направляются в Латерано вместе с посланниками множества стран.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Image]
+[Background(image="26_g11_laterano_alley",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$m_dia_street_intro", key="$m_dia_street_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[Character(name="avg_4036_forcer_1#7$1")]
+[name="Эзелл"]  Один из тех двоих только что был очень похож на бойца Понтифика Кохорс, а другой... неужели легат?
+[Character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  Странное сочетание.
+[Character(name="avg_npc_368_1#1$1",name2="avg_4036_forcer_1#1$1",focus=1)]
+[name="Бойкий латеранский горожанин"]  Эзелл, ты останешься, раз твоя работа свидетеля закончена?
+[Character(name="avg_4036_forcer_1#1$1",name2="avg_npc_366_1#1$1",focus=2)]
+[name="Спокойный латеранский горожанин"]  Не волнуйся, мы восстановим колонну как новую, ровно как писали в заявке.
+[Character(name="avg_4036_forcer_1#8$1")]
+[name="Эзелл"]  Хорошо, тогда оставляю вас. Я пойду, у меня ещё много дел.
+[Dialog]
+[stopmusic(fadetime=3)]
+[playsound(key="$d_gen_transmissionget")]
+[Delay(time=0.51)]
+[Character(name="avg_4036_forcer_1#3$1")]
+[name="Эзелл"]  Э-э. Просто чтобы убедиться: я ищу завещание, зарегистрированное кем-то, кто... умер?
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="26_g8_laterano_dwelling",screenadapt="showall")]
+[playMusic(intro="$drift_intro", key="$drift_loop", volume=0.4)]
+[Delay(time=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[Character(name="char_279_excu_4")]
+[name="Федерико"]  ......
+[Dialog]
+[Character]
+Типичное жилище одинокой женщины, без следов других обитателей.
+В спальне безмятежно лежит её тело. Ни признаков отравления, ни признаков насилия.
+[Dialog]
+[playsound(key="$d_gen_transmissionget")]
+[Delay(time=0.51)]
+[Character(name="char_279_excu_4")]
+[name="Федерико"]  Федерико слушает.
+[name="Федерико"]  Тело гражданки обнаружено по адресу: Виа Терватий, 7-265, пагус Стевонус.
+[name="Федерико"]  Предварительная причина смерти: естественная. Прошу уведомить Экклезию Реквиетум пагуса, чтобы забрали останки.
+[name="Федерико"]  Предварительный обыск не обнаружил завещания. Прошу начать новое задание: подтвердить личность умершей, найти завещание по любой предварительно зарегистрированной информации.
+[name="Федерико"]  Федерико отключается.
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Background(image="bg_black",screenadapt="showall")]
+[Character(name="avg_npc_352_1#7$1")]
+[musicvolume(volume=0,fadetime=60)]
+[Delay(time=0.51)]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=1, block=true)]
+[name="Сесилия"]  Мама...
+[Dialog]
+[Character]
+Не выходи.
+Не позволяй никому другому найти тебя.
+Никогда, ни за что не подходи к людям в форме.
+Так сказала мама.
+Человек в форме ушёл? Или ещё здесь?
+Всё хорошо. Когда кто-нибудь придёт, просто вздремни на своём диванчике, как всегда. Проснёшься — и снова будешь с мамой.
+Не паникуй... Сесилия. Чего ты так волнуешься?
+Почему ты не можешь уснуть?
+Всё хорошо, всё хорошо... просто дождись, пока чужой уйдёт.
+Всё будет хорошо, когда ты снова будешь с мамой.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=3)]
+[Character]
+[Background(image="26_g2_laterano_cathedralhall",screenadapt="showall")]
+[Delay(time=1)]
+[playsound(key="$d_avg_crwddiscuss_inside",channel="bgs",loop=true, volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Delay(time=2)]	
+[playMusic(intro="$m_dia_street_intro", key="$m_dia_street_loop", volume=0.4)]
+[delay(time=1)]
+[Character(name="avg_npc_073",name2="avg_npc_165",fadetime=1,block=true)]
+[delay(time=3)]
+[character]
+[Character(name="avg_npc_217",name2="avg_npc_222",fadetime=1,block=true)]
+[delay(time=3)]
+[character]
+[Character(name="avg_npc_263_1#1$1",name2="avg_npc_262_1#2$1",fadetime=1,block=true)]
+[delay(time=3)]
+[StopSound(channel="bgs", fadetime=2)]
+[character]
+[playsound(key="$d_gen_walk_n")]
+[Character(name="avg_npc_355_1#1$1",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Орен"]  Кажется, в Саргоне всё прошло довольно гладко, а? Они отправили целую кучу посланников.
+[Character(name="avg_npc_355_1#1$1",name2="avg_npc_360_1#1$1",focus=2)]
+[name="Неохотный легат"]  Не начинай. Паши все рвутся, но проблема в том, что ни один ни с кем не может договориться.
+[name="Неохотный легат"]  Я уже благодарю небо за то, что они ещё не начали драку.
+[Character(name="avg_npc_355_1#1$1",name2="avg_npc_360_1#1$1",focus=1)]
+[name="Орен"]  А Казимеж? Их армия внушительна, как ни крути.
+[Character(name="avg_npc_360_1#1$1",name2="avg_npc_355_1#1$1",focus=1)]
+[name="Спокойный легат"]  Адептус Справедливы отклонили наше предложение, а вот K.G.C.C. проявила большой интерес.
+[name="Спокойный легат"]  Один представитель даже сам меня нашёл.
+[name="Спокойный легат"]  Мы долго говорили... он понимал международную обстановку не хуже любого легата.
+[name="Спокойный легат"]  Возможно, он даже приедет лично, если не слишком занят.
+[Character(name="avg_npc_355_1#1$1",name2="avg_npc_360_1#1$1",focus=2)]
+[name="Неохотный легат"]  Но хватит о нас. Как ты, Орен?
+[Character(name="avg_npc_355_1#10$1")]
+[name="Орен"]  Ситуация в Виктории сейчас далеко не простая. Уверен, ты что-то слышал.
+[name="Орен"]  С герцогом Гододдином мы ладим, но... дело не в том, что он не хочет никого назначить сюда, а в том, что он НЕ МОЖЕТ.
+[name="Орен"]  Всё балансирует на острие ножа, более или менее.
+[Character(name="avg_npc_355_1#1$1",name2="avg_npc_360_1#1$1",focus=2)]
+[name="Неохотный легат"]  Янь тоже никого не отправил. Не то чтобы они не прислали поток даров «в знак благодарности Его Святейшеству»... Очень в духе Янь.
+[Character(name="avg_npc_360_1#1$1",name2="avg_npc_355_1#1$1",focus=1)]
+[name="Спокойный легат"]  Кьерваг на самом деле прислал несколько человек, после того как в последние два года вышел на видное место... а посланники всех остальных стран уже здесь.
+[Character(name="avg_npc_355_1#1$1",name2="avg_npc_360_1#1$1",focus=2)]
+[name="Неохотный легат"]  Честно говоря, я и не думал, что эта работа пойдёт так гладко.
+[Character(name="avg_npc_355_1#1$1",name2="avg_npc_360_1#1$1",focus=1)]
+[name="Орен"]  Страшно?
+[Character(name="avg_npc_355_1#1$1",name2="avg_npc_360_1#1$1",focus=2)]
+[name="Неохотный легат"]  Немного.
+[Character(name="avg_npc_355_1#1$1",name2="avg_npc_360_1#1$1",focus=1)]
+[name="Орен"]  Ты ведь не так давно стал легатом, если я правильно помню.
+[Character(name="avg_npc_355_1#1$1",name2="avg_npc_360_1#1$1",focus=2)]
+[name="Неохотный легат"]  Меньше четырёх лет, пожалуй.
+[Character(name="avg_npc_355_1#1$1",name2="avg_npc_360_1#1$1",focus=1)]
+[name="Орен"]  Но наша организация существует уже тридцать лет.
+[name="Орен"]  После всех наших усилий, думаю, каждый из нас заслужил эти результаты.
+[name="Орен"]  Кроме того, нам ещё далеко до того, чего мы хотим, — настоящего «Саммита Наций», верно?
+[name="Орен"]  Нам нужно не просто присутствие посланников в зале аудиенций Латеранской базилики. Нам нужны люди власти, те, кто действительно может что-то изменить.
+[Character(name="avg_npc_355_1#4$1",name2="avg_npc_360_1#1$1",focus=1)]
+[name="Орен"]  Так что побереги нервы для того дня, когда нам придётся приветствовать сильных мира сего.
+[Character(name="avg_npc_355_1#4$1",name2="avg_npc_360_1#1$1",focus=2)]
+[name="Неохотный легат"]  Спасибо за формулировку — теперь я вообще не понимаю, радоваться мне или ужасаться.
+[dialog]
+[Character]
+[Delay(time=0.51)]
+[playsound(key="$d_gen_walk_n")]
+[character(name="avg_npc_361_1#6$1",fadetime=1.5)]
+[delay(time=2)]
+[name="Веллив"]  Вижу, ты не можешь удержаться и не запугивать новичков, Орен.
+[Character(name="avg_npc_361_1#6$1",name2="avg_npc_355_1#4$1",focus=2)]
+[name="Орен"]  Ты меня ранишь.
+[Character(name="avg_npc_361_1#5$1",name2="avg_npc_355_1#4$1",focus=1)]
+[name="Веллив"]  Нечего волноваться, даже если этот день действительно настанет.
+[name="Веллив"]  Мы ведь к этому и готовы, разве нет?
+[Character(name="avg_npc_361_1#5$1",name2="avg_npc_355_1#1$1",focus=2)]
+[name="Орен"]  Может быть.
+[Character(name="avg_npc_361_1#1$1")]
+[name="Веллив"]  Итак, исполняющие обязанности легатов всех регионов здесь?
+[Character(name="avg_npc_360_1#1$1")]
+[name="Неохотный легат"]  Не хватает только Мостимы.
+[Character(name="avg_npc_355_1#1$1")]
+[name="Орен"]  Мостимы? О-о, я как раз её видел.
+[Character(name="avg_npc_361_1#7$1",name2="avg_npc_355_1#1$1",focus=1)]
+[name="Веллив"]  Что она делает?
+[Character(name="avg_npc_361_1#7$1",name2="avg_npc_355_1#4$1",focus=2)]
+[name="Орен"]  Прямо сейчас? Снова вдыхает воздух родины.
+[Character(name="avg_npc_361_1#1$1")]
+[name="Веллив"]  А, забудь о ней. Мы никогда на её приход и не рассчитывали.
+[name="Веллив"]  Она может доложить Его Святейшеству последней, и всё будет хорошо, как всегда.
+[dialog]
+[Character]
+[Delay(time=1)]
+[character(name="avg_npc_358_1#1$1",fadetime=1.5)]
+[Delay(time=2)]
+[stopmusic(fadetime=3)]
+[name="Апостольский рыцарь"]  Sanctitas advenit.
+[Dialog]
+[Character]
+В одно мгновение зал затихает и замирает.
+Все взгляды Вестников устремлены в одну точку.
+Учитель всего Латерано, их проводник, их духовный лидер—
+[dialog]
+[Character]
+[playsound(key="$d_gen_walk_n")]
+[Character(name="avg_npc_356_1#10$1",fadetime=2)]
+[Delay(time=3)]
+[name="Папа"]  Доброе утро, дети мои. Вы уже позавтракали?
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=4, block=true)]
+[stopmusic(fadetime=3)]
+[Character]
+[Background(image="26_g8_laterano_dwelling",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$drift_intro", key="$drift_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Delay(time=2)]	
+[character(name="avg_npc_369_1#1$1",name2="avg_npc_370_1#1$1",focus=1)]
+[name="Благочестивая сестра"]  Ну?
+[character(name="avg_npc_369_1#1$1",name2="avg_npc_370_1#1$1",focus=2)]
+[name="Невозмутимая сестра"]  Следов внешнего воздействия нет. Скорее всего, из-за болезни.
+[character(name="avg_npc_369_1#1$1",name2="avg_npc_370_1#1$1",focus=1)]
+[name="Благочестивая сестра"]  Жалкая душа. Пусть на другом берегу её не постигнет недуг.
+[character(name="avg_npc_369_1#1$1",name2="avg_npc_370_1#1$1",focus=2)]
+[name="Невозмутимая сестра"]  Угасающая санкта, твои останки будут переданы Экклезии Реквиетум, где ты обретёшь покой.
+[character(name="avg_npc_369_1#1$1",name2="avg_npc_370_1#1$1",focus=1)]
+[name="Благочестивая сестра"]  Вот, это висело на стене спальни. Передай кому-нибудь из Нотариальной палаты.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=2)]
+[character(name="avg_npc_352_1#9$1",fadetime=1.5)]
+[delay(time=2)]
+[name="Сесилия"]  Почему они забрали маму...?
+[character(name="avg_npc_352_1#7$1")]
+[name="Сесилия"]  Что... мне делать...?
+[Dialog]
+[Character]
+Сесилия смотрит на вход.
+Нельзя выходить, нельзя дать себя найти... иначе ты будешь в опасности, Сесилия.
+Так сказала мама.
+Но если маму забрали, ей тоже грозит опасность?
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=3)]
+[Character]
+[Background(image="26_g1_laterano_cathedralfront",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$path_intro", key="$path_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[Character(name="avg_300_phenxi_1#1$1",name2="avg_213_mostma_1#1$2",focus=2)]
+[name="Мостима"]  Фиамметта...
+[Character(name="avg_300_phenxi_1#3$1",name2="avg_213_mostma_1#1$2",focus=1)]
+[name="Фиамметта"]  Погоди, ты в кои-то веки назвала меня по имени? С чего вдруг?
+[Character(name="avg_300_phenxi_1#3$1",name2="avg_213_mostma_1#12$2",focus=2)]
+[name="Мостима"]  А что, не нравится? Может, тебе больше по душе «Шиммеринг Виджил»? Или хочешь новое?
+[Character(name="avg_300_phenxi_1#6$1",name2="avg_213_mostma_1#12$2",focus=1)]
+[name="Фиамметта"]  Фиамметта меня устраивает, спасибо. Но серьёзно, что случилось?
+[Character(name="avg_300_phenxi_1#6$1",name2="avg_213_mostma_1#9$2",focus=2)]
+[name="Мостима"]  Слушай... мои милые коллеги сейчас должны быть в Латеранской базилике, верно? Может, вспоминают меня?
+[Character(name="avg_300_phenxi_1#1$1",name2="avg_213_mostma_1#9$2",focus=1)]
+[name="Фиамметта"]  Если знаешь, может, стоит наконец показаться?
+[Character(name="avg_300_phenxi_1#1$1",name2="avg_213_mostma_1#1$2",focus=2)]
+[name="Мостима"]  Не, забудь, я никогда не привыкну к тамошней атмосфере.
+[name="Мостима"]  К тому же кто захочет видеть, как живое предупреждение заявится туда? Им будет просто неловко.
+[Character(name="avg_300_phenxi_1#3$1",name2="avg_213_mostma_1#1$2",focus=1)]
+[name="Фиамметта"]  С каких пор тебя волнует, кому неловко?
+[Character(name="avg_300_phenxi_1#3$1",name2="avg_213_mostma_1#2$2",focus=2)]
+[name="Мостима"]  Я не настолько скучаю, чтобы делать себя нежеланной ради развлечения.
+[Character(name="avg_300_phenxi_1#9$1",name2="avg_213_mostma_1#2$2",focus=1)]
+[name="Фиамметта"]  Возражение: вот пример. Хотя признаю, тебе здесь нравится гораздо больше, чем я ожидала.
+[Character(name="avg_300_phenxi_1#9$1",name2="avg_213_mostma_1#1$2",focus=2)]
+[name="Мостима"]  Правда?
+[Character(name="avg_300_phenxi_1#9$1",name2="avg_213_mostma_1#1$2",focus=1)]
+[name="Фиамметта"]  «Добро пожаловать в Латерано» и всё такое.
+[Character(name="avg_300_phenxi_1#9$1",name2="avg_213_mostma_1#5$2",focus=2)]
+[name="Мостима"]  А, просто настроение хорошее. Наверное, оттого что вернулась домой после долгого отсутствия.
+[Character(name="avg_300_phenxi_1#9$1",name2="avg_213_mostma_1#5$2",focus=1)]
+[name="Фиамметта"]  Ну конечно.
+[Character(name="avg_300_phenxi_1#9$1",name2="avg_213_mostma_1#7$2",focus=2)]
+[name="Мостима"]  Ха-ха, ладно, как скажешь, пойдём.
+[Character(name="avg_300_phenxi_1#1$1",name2="avg_213_mostma_1#7$2",focus=1)]
+[name="Фиамметта"]  Куда?
+[Character(name="avg_300_phenxi_1#1$1",name2="avg_213_mostma_1#1$2",focus=2)]
+[name="Мостима"]  К ней, конечно.
+[Dialog]
+[playsound(key="$d_gen_walk_n")]
+[Character(name="avg_300_phenxi_1#1$1",name2="avg_213_mostma_1#1$2")]
+[characteraction(name="right", type="move", xpos=70, power=0, times=1, fadetime=2, block=true)]
+[Delay(time=2)]
+[Character(name="avg_213_mostma_1#9$2")]
+[name="Мостима"]  О, может, она сейчас в другой больнице?
+[Character(name="avg_300_phenxi_1#4$1",name2="avg_213_mostma_1#9$2",focus=1)]
+[name="Фиамметта"]  Всё-таки ты не возвращалась сюда целую вечность.
+[Character(name="avg_300_phenxi_1#9$1",name2="avg_213_mostma_1#9$2",focus=1)]
+[name="Фиамметта"]  Иди за мной.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="26_g11_laterano_alley",screenadapt="showall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="avg_4036_forcer_1#7$1")]
+[name="Эзелл"]  Я нечасто бывал в этом пагусе. Кажется, он недалеко от окраин... Я ведь почти на месте, верно? Виа Терватий, 7-265...
+[name="Эзелл"]  Это что, ...катафалк Экклезии Реквиетум у той двери?
+[Character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  Эй? Прошу прощения, сестра!
+[character(name="avg_4036_forcer_1#1$1",name2="avg_npc_370_1#1$1",focus=2)]
+[name="Невозмутимая сестра"]  Спокойно, молодой экзекутор.
+[Character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  Вы уже закончили осмотр?
+[character(name="avg_npc_369_1#1$1",name2="avg_4036_forcer_1#1$1",focus=1)]
+[name="Благочестивая сестра"]  Верно. Одна санкта скончалась от болезни.
+[Character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  Могу я быстро осмотреть останки?
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  Подтверждение завершено. Умершая — владелица дома Феория Ла Порта.
+[name="Эзелл"]  В моём задании указано, что завещание поблизости не обнаружено. Могу я спросить, не заметили ли вы чего-нибудь похожего на него во время осмотра?
+[character(name="avg_4036_forcer_1#1$1",name2="avg_npc_370_1#1$1",focus=2)]
+[name="Невозмутимая сестра"]  Нет. Однако это для тебя... Нотариальная палата захочет вернуть его, верно?
+[Character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  Это... её личное огнестрельное оружие? Понятно, я заберу его с собой. Благодарю вас обеих.
+[character(name="avg_npc_369_1#1$1",name2="avg_4036_forcer_1#1$1",focus=1)]
+[name="Благочестивая сестра"]  Если вы закончили проверку личности и изъятие оружия, позвольте нам доставить её в Экклезию Реквиетум.
+[Character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  А, хорошо. Спасибо за ваше время.
+[Dialog]
+[character(name="avg_npc_369_1#1$1",name2="avg_npc_370_1#1$1")]
+[delay(time=0.51)]
+[playsound(key="$d_gen_walk_n")]
+[character(fadetime=2,block=true)]
+[Delay(time=2)]
+[Character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  Личность умершей подтверждена. Если я хочу найти предварительную регистрацию завещания через систему Нотариальной палаты... Точно, я могу выполнить дистанционный поиск со своего терминала...
+[name="Эзелл"]  Адреса переписи... владельцы домов...
+[Character(name="avg_4036_forcer_1#3$1")]
+[name="Эзелл"]  Э-э, она не подготовила завещание?
+[name="Эзелл"]  В записи о диагнозе сказано...
+[Character(name="avg_4036_forcer_1#5$1")]
+[name="Эзелл"]  А, учитывая болезнь, отказ от лечения в больнице имеет смысл... но почему она не оставила завещание...?
+[Dialog]
+[Character]
+[character(name="avg_4036_forcer_1#1$1",name2="char_empty")]
+[delay(time=0.51)]
+[character(name="avg_4036_forcer_1#1$1",name2="avg_npc_352_1#1$1",fadetime=1)]
+[delay(time=1.5)]
+[characteraction(name="right", type="move", xpos=75, fadetime=1,block=false)]
+[delay(time=1)]
+[characteraction(name="right", type="move", xpos=75, fadetime=1,block=false)]
+[delay(time=1)]
+[character]
+[character(name="avg_4036_forcer_1#3$1")]
+[name="Эзелл"]  Хм...? Это ребёнок соседей? Почему она от меня прячется...?
+[Dialog]
+[Character]
+[character(name="avg_npc_352_1#1$1")]
+[Delay(time=0.51)]
+[playsound(key="$rungeneral",channel="run")]
+[characteraction(name="middle", type="move", xpos=250, fadetime=0.9,block=false)]
+[delay(time=1)]
+[stopsound(channel="run")]
+[CameraShake(duration=0.9, ystrength=20, vibrato=30, randomness=50, fadeout=true, block=false)]
+[playsound(key="$bodyfalldown1")]
+[character(fadetime=0.51)]
+[delay(time=1)]
+[character(name="avg_4036_forcer_1#3$1")]
+[name="Эзелл"]  Берегись!
+[Dialog]
+[PlaySound(key="$rungeneral", volume=1)]
+[characteraction(name="middle", type="move", xpos=300, fadetime=1,block=false)]
+[Character(fadetime=0.5)]
+[delay(time=3)] 
+[character(name="avg_4036_forcer_1#9$1")]
+[name="Эзелл"]  Что— она потеряла сознание? Но почему? Она ведь просто споткнулась...
+[Dialog]
+[Character]
+[Delay(time=0.51)]
+[character(name="avg_npc_365_1#1$1",name2="avg_npc_366_1#1$1",fadetime=0.7)]
+[Delay(time=2)]
+[Character]
+[character(name="avg_npc_367_1#1$1",name2="avg_npc_368_1#1$1",fadetime=0.7)]
+[Delay(time=2)]
+[Character]
+[character(name="avg_4036_forcer_1#1$1")]
+[name="Эзелл"]  Кто-нибудь знает, кто родители этого ребёнка?! Она здесь рядом живёт?
+[character(name="avg_npc_368_1#1$1")]
+[name="Обеспокоенный латеранский горожанин"]  Мне она раньше не встречалась. Она без сознания...? А если ударилась головой при падении?
+[character(name="avg_npc_366_1#1$1")]
+[name="Невозмутимый латеранский горожанин"]  Мне она тоже не встречалась. Может, только переехала? Могу спросить в местной управе.
+[character(name="avg_npc_367_1#1$1")]
+[name="Пламенный латеранский горожанин"]  Зачем?! Если она ударилась головой, надо срочно в больницу!
+[name="Пламенный латеранский горожанин"]  Вы, экзекутор, скорее отнесите её туда. Мы живём тут рядом. Если её родители придут искать, мы направим их прямо в больницу к вам.
+[character(name="avg_4036_forcer_1#8$1")]
+[name="Эзелл"]  Отлично, спасибо всем!
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=3)]
+[Character]
+[Background(image="26_g10_laterano_roof",screenadapt="showall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[playsound(key="$d_gen_transmissionget")]
+[delay(time=1)]
+[character(name="avg_npc_365_1#1$1")]
+[name="Латеранский горожанин?"]  Гр-р... Кто бы мог подумать, что Сесилия побежит прямо к нотариусу у собственного дома...
+[playsound(key="$d_gen_transmissionget")]
+[name="Латеранский горожанин?"]  Что теперь, Патия?
+[character]
+[name="Патия"]  Что ещё? Идите за ними, убедитесь, что она в безопасности... и вытащите её из рук Нотариальной палаты!
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[Dialog]
+[Character]
+[Image]
+
